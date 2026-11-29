@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [November 28, 2026]
-## Lesson 366: AVR Assembler Course (Chapter 020: 4-Digit 7-Segment Display)
-This lesson will teach you how to write time-critical execution loops to achieve time-domain multiplexing, using the Persistence of Vision (POV) optical illusion to drive a 4-Digit 7-Segment Display with a minimal number of pins.
+# Today's Tutorial [November 29, 2026]
+## Lesson 367: AVR Assembler Course (Chapter 021: DC Motor with L293D)
+This lesson will teach you how to configure 16-bit Timer Peripherals in Fast PWM Mode to generate high-frequency logic signals that control the speed and direction of a physical DC Motor via an L293D H-Bridge driver.
 
--> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/020/lesson.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/021/lesson.md) to read the lesson and see the code.
 
 <br>
 
