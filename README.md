@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [November 29, 2026]
-## Lesson 367: AVR Assembler Course (Chapter 021: DC Motor with L293D)
-This lesson will teach you how to configure 16-bit Timer Peripherals in Fast PWM Mode to generate high-frequency logic signals that control the speed and direction of a physical DC Motor via an L293D H-Bridge driver.
+# Today's Tutorial [November 30, 2026]
+## Lesson 368: AVR Assembler Course (Chapter 022: Relay Module)
+This lesson will teach you how to use Galvanic Isolation and Electromechanical Relays to safely control high-voltage, high-current appliances using low-voltage logic signals from your ATmega328P.
 
--> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/021/lesson.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/022/lesson.md) to read the lesson and see the code.
 
 <br>
 
