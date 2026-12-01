@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [November 30, 2026]
-## Lesson 368: AVR Assembler Course (Chapter 022: Relay Module)
-This lesson will teach you how to use Galvanic Isolation and Electromechanical Relays to safely control high-voltage, high-current appliances using low-voltage logic signals from your ATmega328P.
+# Today's Tutorial [December 1, 2026]
+## Lesson 369: AVR Assembler Course (Chapter 023: Stepper Motor)
+This lesson will teach you the physics of Stepper Motors and how to write a manual "Wave Drive" sequence algorithm in assembly to control a ULN2003 Darlington Array Driver.
 
--> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/022/lesson.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/023/lesson.md) to read the lesson and see the code.
 
 <br>
 
