@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 1, 2026]
-## Lesson 369: AVR Assembler Course (Chapter 023: Stepper Motor)
-This lesson will teach you the physics of Stepper Motors and how to write a manual "Wave Drive" sequence algorithm in assembly to control a ULN2003 Darlington Array Driver.
+# Today's Tutorial [December 2, 2026]
+## Lesson 370: AVR Assembler Course (Chapter 024: IR Controlled Stepper)
+This final lesson combines hardware interrupts, peripheral polling, and wave-drive sequence algorithms to build a completely wireless, remote-controlled motorized system in pure assembly.
 
--> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/023/lesson.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/024/lesson.md) to read the lesson and see the code.
 
 <br>
 
