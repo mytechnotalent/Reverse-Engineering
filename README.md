@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 2, 2026]
-## Lesson 370: AVR Assembler Course (Chapter 024: IR Controlled Stepper)
-This final lesson combines hardware interrupts, peripheral polling, and wave-drive sequence algorithms to build a completely wireless, remote-controlled motorized system in pure assembly.
+# Today's Tutorial [December 3, 2026]
+## Lesson 371: RP2350 ARM Assembler Course (Chapter 1: What Is a Computer?)
+This lesson will teach you what is a computer with the fundamental model of computation that every computer shares with an intro to the RP2350 and ARM Cortex-M33.
 
--> Click [HERE](https://github.com/mytechnotalent/Assembler/blob/main/lessons/024/lesson.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-01.md) to read the lesson and see the code.
 
 <br>
 
