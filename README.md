@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 4, 2026]
-## Lesson 372: RP2350 ARM Assembler Course (Chapter 2: Chapter 2: Number Systems — Binary, Hexadecimal, and Decimal)
-This lesson will teach the basics of the three main number systems which are decimal, binary and hexadecimal.
+# Today's Tutorial [December 5, 2026]
+## Lesson 373: RP2350 ARM Assembler Course (Chapter 3: Memory — Addresses, Bytes, Words, and Endianness)
+This lesson will teach the basics addresses, bytes, words and endianness within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-02.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-03.md) to read the lesson and see the code.
 
 <br>
 
