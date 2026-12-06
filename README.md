@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 5, 2026]
-## Lesson 373: RP2350 ARM Assembler Course (Chapter 3: Memory — Addresses, Bytes, Words, and Endianness)
-This lesson will teach the basics addresses, bytes, words and endianness within the MCU.
+# Today's Tutorial [December 6, 2026]
+## Lesson 374: RP2350 ARM Assembler Course (Chapter 4: What Is a Register?)
+This lesson will teach the general purpose registers within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-03.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-04.md) to read the lesson and see the code.
 
 <br>
 
