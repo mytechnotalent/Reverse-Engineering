@@ -9,6 +9,12 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 # Join DC540 Discord [HERE](https://discord.gg/TC9V9RCr5U)
 
+<br><br>
+
+<img src="https://github.com/mytechnotalent/Reverse-Engineering/blob/main/190017954-main.jpg?raw=true">
+
+# My Atari 2600 Game - FighterVex [HERE](https://mytechnotalent.itch.io/fightervex)
+
 <br>
 
 # Today's Tutorial [December 7, 2026]
