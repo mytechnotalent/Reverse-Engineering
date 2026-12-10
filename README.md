@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 9, 2026]
-## Lesson 377: RP2350 ARM Assembler Course (Chapter 7: ARM Cortex-M33 ISA Overview)
-This lesson will teach the ARM Cortex-M33 ISA overview within the MCU.
+# Today's Tutorial [December 10, 2026]
+## Lesson 378: RP2350 ARM Assembler Course (Chapter 8: ARM Immediate and Move Instructions)
+This lesson will teach ARM immediate and move instructions within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-07.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-08.md) to read the lesson and see the code.
 
 <br>
 
