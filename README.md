@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 15, 2026]
-## Lesson 383: RP2350 ARM Assembler Course (Chapter 13: Assembler Directives)
-This lesson will teach assembler directives within the MCU.
+# Today's Tutorial [December 16, 2026]
+## Lesson 384: RP2350 ARM Assembler Course (Chapter 14: Labels, Symbols, and the Symbol Table)
+This lesson will teach labels, symbols and the symbol table within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-13.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-14.md) to read the lesson and see the code.
 
 <br>
 
