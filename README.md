@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 16, 2026]
-## Lesson 384: RP2350 ARM Assembler Course (Chapter 14: Labels, Symbols, and the Symbol Table)
-This lesson will teach labels, symbols and the symbol table within the MCU.
+# Today's Tutorial [December 17, 2026]
+## Lesson 385: RP2350 ARM Assembler Course (Chapter 15: Sections, Memory Layout, and the Linker Script)
+This lesson will teach sections, memory layout, and the linker script within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-14.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-15.md) to read the lesson and see the code.
 
 <br>
 
