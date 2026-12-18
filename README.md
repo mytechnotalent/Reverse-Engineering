@@ -3990,7 +3990,7 @@ This lesson will teach read the keyboard and mouse with raylib, understand exact
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-18-input.md) to read the lesson and see the code.
 
 ## Lesson 748: kDOOM Development Course (Preamble 19: Images and Textures)
-This lesson will teach know the difference between a raylib `Image` and a `Texture2D`, upload pixels to the graphics card every frame, and draw them scaled into a rectangle, the way kDOOM shows its 320x200 picture.
+This lesson will teach know the difference between a raylib `Image` and a `Texture2D`, upload truecolor pixels to the graphics card every frame, and draw them scaled into the largest 4:3 rectangle of the window.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-19-images-and-textures.md) to read the lesson and see the code.
 
@@ -4145,7 +4145,7 @@ This lesson will teach write the renderer's public header, the data and constant
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-26-the-frame.md) to read the lesson and see the code.
 
 ## Lesson 779: kDOOM Development Course (Chapter 27: Columns and Light)
-This lesson will teach write the lowest layer of the renderer: read one pixel of a picture, darken it through a colormap (or smear it as fuzz), draw a whole vertical column of a wall or sprite, choose the right light table for a distance, and draw flat 2D patches such as the weapon in your hand.
+This lesson will teach turn palette textures and flats into shaded truecolor samples with nearest, linear, trilinear and anisotropic filtering, build mipmaps, implement sector light modes, dynamic lights and procedural brightmaps, and apply GPU post-processing (bloom, depth ambient occlusion and FXAA).
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-27-columns-and-light.md) to read the lesson and see the code.
 
@@ -4165,7 +4165,7 @@ This lesson will teach draw every monster, item and see-through wall in the righ
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-30-sprites-and-masked-walls.md) to read the lesson and see the code.
 
 ## Lesson 783: kDOOM Development Course (Chapter 31: The Automap)
-This lesson will teach draw a top-down map of every wall the player has seen, in Doom's colours, with a white arrow for the player, into the same 8-bit framebuffer the 3D view uses.
+This lesson will teach draw a top-down map of every wall the player has seen, in Doom's colours, with a white arrow for the player, into the same 32-bit RGBA framebuffer the 3D view uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-31-the-automap.md) to read the lesson and see the code.
 
@@ -4180,7 +4180,7 @@ This lesson will teach tie every module together into a game: load a map and spa
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-33-the-game.md) to read the lesson and see the code.
 
 ## Lesson 786: kDOOM Development Course (Chapter 34: main.c)
-This lesson will teach write the program's entry point: read the command line and `kdoom.cfg`, open the raylib window, poll the keyboard and mouse, run the game at a fixed 35 ticks per second with smooth interpolated drawing, convert the 8-bit framebuffer to colours and show it in the largest 4:3 rectangle of the window.
+This lesson will teach write the program's entry point: read the command line and `kdoom.cfg` video/quality options, create a resizable high-DPI window, pick the dynamic render target, upload the 32-bit RGBA framebuffer, run the GPU post-processing shader, and drive the game at a fixed 35 ticks per second with smooth interpolated drawing.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-34-main-c.md) to read the lesson and see the code.
 
@@ -4359,7 +4359,7 @@ This lesson will teach read the keyboard and mouse with raylib, understand exact
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-18-input.md) to read the lesson and see the code.
 
 ## Lesson 821: kDOOM Hacking Course (Preamble 19: Images and Textures)
-This lesson will teach know the difference between a raylib `Image` and a `Texture2D`, upload pixels to the graphics card every frame, and draw them scaled into a rectangle, the way kDOOM shows its 320x200 picture.
+This lesson will teach know the difference between a raylib `Image` and a `Texture2D`, upload truecolor pixels to the graphics card every frame, and draw them scaled into the largest 4:3 rectangle of the window.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-19-images-and-textures.md) to read the lesson and see the code.
 
@@ -4514,7 +4514,7 @@ This lesson will teach write the renderer's public header, the data and constant
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-26-the-frame.md) to read the lesson and see the code.
 
 ## Lesson 852: kDOOM Hacking Course (Chapter 27: Columns and Light)
-This lesson will teach write the lowest layer of the renderer: read one pixel of a picture, darken it through a colormap (or smear it as fuzz), draw a whole vertical column of a wall or sprite, choose the right light table for a distance, and draw flat 2D patches such as the weapon in your hand.
+This lesson will teach turn palette textures and flats into shaded truecolor samples with nearest, linear, trilinear and anisotropic filtering, build mipmaps, implement sector light modes, dynamic lights and procedural brightmaps, and apply GPU post-processing (bloom, depth ambient occlusion and FXAA).
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-27-columns-and-light.md) to read the lesson and see the code.
 
@@ -4534,7 +4534,7 @@ This lesson will teach draw every monster, item and see-through wall in the righ
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-30-sprites-and-masked-walls.md) to read the lesson and see the code.
 
 ## Lesson 856: kDOOM Hacking Course (Chapter 31: The Automap)
-This lesson will teach draw a top-down map of every wall the player has seen, in Doom's colours, with a white arrow for the player, into the same 8-bit framebuffer the 3D view uses.
+This lesson will teach draw a top-down map of every wall the player has seen, in Doom's colours, with a white arrow for the player, into the same 32-bit RGBA framebuffer the 3D view uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-31-the-automap.md) to read the lesson and see the code.
 
@@ -4549,7 +4549,7 @@ This lesson will teach tie every module together into a game: load a map and spa
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-33-the-game.md) to read the lesson and see the code.
 
 ## Lesson 859: kDOOM Hacking Course (Chapter 34: main.c)
-This lesson will teach write the program's entry point: read the command line and `kdoom.cfg`, open the raylib window, poll the keyboard and mouse, run the game at a fixed 35 ticks per second with smooth interpolated drawing, convert the 8-bit framebuffer to colours and show it in the largest 4:3 rectangle of the window.
+This lesson will teach write the program's entry point: read the command line and `kdoom.cfg` video/quality options, create a resizable high-DPI window, pick the dynamic render target, upload the 32-bit RGBA framebuffer, run the GPU post-processing shader, and drive the game at a fixed 35 ticks per second with smooth interpolated drawing.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-34-main-c.md) to read the lesson and see the code.
 
