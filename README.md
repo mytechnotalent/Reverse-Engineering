@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 18, 2026]
-## Lesson 386: RP2350 ARM Assembler Course (Chapter 16: System Registers and Coprocessor Interface)
-This lesson will teach system registers and coprocessor interface within the MCU.
+# Today's Tutorial [December 19, 2026]
+## Lesson 387: RP2350 ARM Assembler Course (Chapter 17: Bit Manipulation Patterns)
+This lesson will teach bit manipulation patterns within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-16.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-17.md) to read the lesson and see the code.
 
 <br>
 
