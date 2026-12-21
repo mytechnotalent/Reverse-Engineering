@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 20, 2026]
-## Lesson 388: RP2350 ARM Assembler Course (Chapter 18: RP2350 Hardware Architecture)
-This lesson will teach RP2350 hardware architecture within the MCU.
+# Today's Tutorial [December 21, 2026]
+## Lesson 389: RP2350 ARM Assembler Course (Chapter 19: The Linker Script)
+This lesson will teach the linker script within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-18.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-19.md) to read the lesson and see the code.
 
 <br>
 
