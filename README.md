@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 22, 2026]
-## Lesson 390: RP2350 ARM Assembler Course (Chapter 20: The Build System)
-This lesson will teach the build system within the MCU.
+# Today's Tutorial [December 23, 2026]
+## Lesson 391: RP2350 ARM Assembler Course (Chapter 21: image_def.s — The PICOBIN Boot Block)
+This lesson will teach the PICOBIN boot block within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-20.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-21.md) to read the lesson and see the code.
 
 <br>
 
