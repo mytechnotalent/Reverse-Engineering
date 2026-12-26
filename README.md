@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 25, 2026]
-## Lesson 393: RP2350 ARM Assembler Course (Chapter 23: vector_table.s and stack.s — Boot Foundation)
-This lesson will teach the boot foundation within the MCU.
+# Today's Tutorial [December 26, 2026]
+## Lesson 394: RP2350 ARM Assembler Course (Chapter 24: reset_handler.s — The Boot Sequence)
+This lesson will teach the boot sequence within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-23.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-24.md) to read the lesson and see the code.
 
 <br>
 
