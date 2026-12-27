@@ -136,6 +136,8 @@ Assembled by @0xInfection (Twitter)
 ## kENGINE Hacking Course [HERE](#kengine-hacking-course)
 ## kDOOM Development Course [HERE](#kdoom-development-course)
 ## kDOOM Hacking Course [HERE](#kdoom-hacking-course)
+## kGB Development Course [HERE](#kgb-development-course)
+## kGB Hacking Course [HERE](#kgb-hacking-course)
 
 <br>
 
@@ -6157,6 +6159,334 @@ This lesson will teach the kDOOM reference material for the course.
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-14-credits.md) to read the lesson and see the code.
+
+# kGB Development Course
+
+## Lesson 1179: kGB Development Course (Preamble 0: Setup)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
+
+## Lesson 1180: kGB Development Course (Preamble 1: What Is the Game Boy?)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-01-what-is-the-game-boy.md) to read the lesson and see the code.
+
+## Lesson 1181: kGB Development Course (Preamble 2: Binary and Hexadecimal)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-02-binary-and-hexadecimal.md) to read the lesson and see the code.
+
+## Lesson 1182: kGB Development Course (Preamble 3: The Sharp SM83 CPU)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-03-the-sharp-sm83-cpu.md) to read the lesson and see the code.
+
+## Lesson 1183: kGB Development Course (Preamble 4: The Memory Map)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-04-the-memory-map.md) to read the lesson and see the code.
+
+## Lesson 1184: kGB Development Course (Preamble 5: SM83 Assembly Basics)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-05-sm83-assembly-basics.md) to read the lesson and see the code.
+
+## Lesson 1185: kGB Development Course (Preamble 6: The RGBDS Toolchain)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-06-the-rgbds-toolchain.md) to read the lesson and see the code.
+
+## Lesson 1186: kGB Development Course (Preamble 7: Tiles, Sprites and Palettes)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-07-tiles-sprites-and-palettes.md) to read the lesson and see the code.
+
+## Lesson 1187: kGB Development Course (Preamble 8: Interrupts and the Game Loop)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-08-interrupts-and-the-game-loop.md) to read the lesson and see the code.
+
+## Lesson 1188: kGB Development Course (Preamble 9: The Code Style)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-09-the-code-style.md) to read the lesson and see the code.
+
+## Lesson 1189: kGB Development Course (Chapter 1: The Project Skeleton)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-01-the-project-skeleton.md) to read the lesson and see the code.
+
+## Lesson 1190: kGB Development Course (Chapter 2: hardware.inc)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-02-hardware-inc.md) to read the lesson and see the code.
+
+## Lesson 1191: kGB Development Course (Chapter 3: constants.inc)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-03-constants-inc.md) to read the lesson and see the code.
+
+## Lesson 1192: kGB Development Course (Chapter 4: The Cartridge Header)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-04-the-cartridge-header.md) to read the lesson and see the code.
+
+## Lesson 1193: kGB Development Course (Chapter 5: OAM DMA)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-05-oam-dma.md) to read the lesson and see the code.
+
+## Lesson 1194: kGB Development Course (Chapter 6: Reading the Joypad)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-06-reading-the-joypad.md) to read the lesson and see the code.
+
+## Lesson 1195: kGB Development Course (Chapter 7: Random Numbers)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-07-random-numbers.md) to read the lesson and see the code.
+
+## Lesson 1196: kGB Development Course (Chapter 8: Collision Math)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-08-collision-math.md) to read the lesson and see the code.
+
+## Lesson 1197: kGB Development Course (Chapter 9: The Level Table)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-09-the-level-table.md) to read the lesson and see the code.
+
+## Lesson 1198: kGB Development Course (Chapter 10: Game State)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-10-game-state.md) to read the lesson and see the code.
+
+## Lesson 1199: kGB Development Course (Chapter 11: The Player)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-11-the-player.md) to read the lesson and see the code.
+
+## Lesson 1200: kGB Development Course (Chapter 12: Enemies)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-12-enemies.md) to read the lesson and see the code.
+
+## Lesson 1201: kGB Development Course (Chapter 13: Bullets)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-13-bullets.md) to read the lesson and see the code.
+
+## Lesson 1202: kGB Development Course (Chapter 14: Win and Lose)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-14-win-and-lose.md) to read the lesson and see the code.
+
+## Lesson 1203: kGB Development Course (Chapter 15: The Password System)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-15-the-password-system.md) to read the lesson and see the code.
+
+## Lesson 1204: kGB Development Course (Chapter 16: The Demo Self-Check)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-16-the-demo-self-check.md) to read the lesson and see the code.
+
+## Lesson 1205: kGB Development Course (Chapter 17: The HUD and Font)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-17-the-hud-and-font.md) to read the lesson and see the code.
+
+## Lesson 1206: kGB Development Course (Chapter 18: Video)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-18-video.md) to read the lesson and see the code.
+
+## Lesson 1207: kGB Development Course (Chapter 19: Sprites)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-19-sprites.md) to read the lesson and see the code.
+
+## Lesson 1208: kGB Development Course (Chapter 20: Tiles)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-20-tiles.md) to read the lesson and see the code.
+
+## Lesson 1209: kGB Development Course (Chapter 21: main.asm and the Complete Game)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-21-main-asm-and-the-complete-game.md) to read the lesson and see the code.
+
+## Lesson 1210: kGB Development Course (Appendix 1: SM83 Instruction Reference)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-1-sm83-instruction-reference.md) to read the lesson and see the code.
+
+## Lesson 1211: kGB Development Course (Appendix 2: Hardware Register Reference)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-2-hardware-register-reference.md) to read the lesson and see the code.
+
+## Lesson 1212: kGB Development Course (Appendix 3: The RGBDS Toolchain Reference)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-3-the-rgbds-toolchain-reference.md) to read the lesson and see the code.
+
+## Lesson 1213: kGB Development Course (Appendix 4: The Game Boy Memory Map)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-4-the-game-boy-memory-map.md) to read the lesson and see the code.
+
+## Lesson 1214: kGB Development Course (Appendix 5: Testing with PyBoy)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-5-testing-with-pyboy.md) to read the lesson and see the code.
+
+## Lesson 1215: kGB Development Course (Appendix 6: Debugging with mGBA)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-6-debugging-with-mgba.md) to read the lesson and see the code.
+
+## Lesson 1216: kGB Development Course (Appendix 7: The Code Style)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-7-the-code-style.md) to read the lesson and see the code.
+
+## Lesson 1217: kGB Development Course (Appendix 8: Troubleshooting)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-8-troubleshooting.md) to read the lesson and see the code.
+
+## Lesson 1218: kGB Development Course (Appendix 9: Glossary)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-9-glossary.md) to read the lesson and see the code.
+
+## Lesson 1219: kGB Development Course (Appendix 10: Sources)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-10-sources.md) to read the lesson and see the code.
+
+# kGB Hacking Course
+
+## Lesson 1220: kGB Hacking Course (Preamble 0: Setup)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
+
+## Lesson 1221: kGB Hacking Course (Preamble 1: What Is the Game Boy?)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-01-what-is-the-game-boy.md) to read the lesson and see the code.
+
+## Lesson 1222: kGB Hacking Course (Preamble 2: Binary and Hexadecimal)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-02-binary-and-hexadecimal.md) to read the lesson and see the code.
+
+## Lesson 1223: kGB Hacking Course (Preamble 3: The Sharp SM83 CPU)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-03-the-sharp-sm83-cpu.md) to read the lesson and see the code.
+
+## Lesson 1224: kGB Hacking Course (Preamble 4: The Memory Map)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-04-the-memory-map.md) to read the lesson and see the code.
+
+## Lesson 1225: kGB Hacking Course (Preamble 5: Reading SM83 Assembly)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-05-reading-sm83-assembly.md) to read the lesson and see the code.
+
+## Lesson 1226: kGB Hacking Course (Preamble 6: The ROM File and the Cartridge Header)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-06-the-rom-file-and-the-cartridge-header.md) to read the lesson and see the code.
+
+## Lesson 1227: kGB Hacking Course (Preamble 7: Static vs Dynamic Analysis)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-07-static-vs-dynamic-analysis.md) to read the lesson and see the code.
+
+## Lesson 1228: kGB Hacking Course (Preamble 8: The Code Style You Will See)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-08-the-code-style-you-will-see.md) to read the lesson and see the code.
+
+## Lesson 1229: kGB Hacking Course (Preamble 9: Your Toolkit: PyBoy and mGBA)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-09-your-toolkit-pyboy-and-mgba.md) to read the lesson and see the code.
+
+## Lesson 1230: kGB Hacking Course (Chapter 1: First Contact: Loading the ROM)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-01-first-contact-loading-the-rom.md) to read the lesson and see the code.
+
+## Lesson 1231: kGB Hacking Course (Chapter 2: The Header and the Entry Point)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-02-the-header-and-the-entry-point.md) to read the lesson and see the code.
+
+## Lesson 1232: kGB Hacking Course (Chapter 3: Mapping WRAM)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-03-mapping-wram.md) to read the lesson and see the code.
+
+## Lesson 1233: kGB Hacking Course (Chapter 4: Finding the Game Loop)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-04-finding-the-game-loop.md) to read the lesson and see the code.
+
+## Lesson 1234: kGB Hacking Course (Chapter 5: The Joypad Handler)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-05-the-joypad-handler.md) to read the lesson and see the code.
+
+## Lesson 1235: kGB Hacking Course (Chapter 6: The RNG)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-06-the-rng.md) to read the lesson and see the code.
+
+## Lesson 1236: kGB Hacking Course (Chapter 7: Collision Detection)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-07-collision-detection.md) to read the lesson and see the code.
+
+## Lesson 1237: kGB Hacking Course (Chapter 8: The Level Table)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-08-the-level-table.md) to read the lesson and see the code.
+
+## Lesson 1238: kGB Hacking Course (Chapter 9: State Initialization)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-09-state-initialization.md) to read the lesson and see the code.
+
+## Lesson 1239: kGB Hacking Course (Chapter 10: Player Movement)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-10-player-movement.md) to read the lesson and see the code.
+
+## Lesson 1240: kGB Hacking Course (Chapter 11: Enemy AI)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-11-enemy-ai.md) to read the lesson and see the code.
+
+## Lesson 1241: kGB Hacking Course (Chapter 12: Bullets and Scoring)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-12-bullets-and-scoring.md) to read the lesson and see the code.
+
+## Lesson 1242: kGB Hacking Course (Chapter 13: Win and Lose Logic)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-13-win-and-lose-logic.md) to read the lesson and see the code.
+
+## Lesson 1243: kGB Hacking Course (Chapter 14: Cracking the Password System)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-14-cracking-the-password-system.md) to read the lesson and see the code.
+
+## Lesson 1244: kGB Hacking Course (Chapter 15: Forging a Valid Password)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-15-forging-a-valid-password.md) to read the lesson and see the code.
+
+## Lesson 1245: kGB Hacking Course (Chapter 16: The Demo Self-Check as a Measurement Tool)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-16-the-demo-self-check-as-a-measurement-tool.md) to read the lesson and see the code.
+
+## Lesson 1246: kGB Hacking Course (Chapter 17: Patch: Infinite Health)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-17-patch-infinite-health.md) to read the lesson and see the code.
+
+## Lesson 1247: kGB Hacking Course (Chapter 18: Patch: Rewriting the Level Table)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-18-patch-rewriting-the-level-table.md) to read the lesson and see the code.
+
+## Lesson 1248: kGB Hacking Course (Chapter 19: The HUD, Font and On-Screen Text)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-19-the-hud-font-and-on-screen-text.md) to read the lesson and see the code.
+
+## Lesson 1249: kGB Hacking Course (Chapter 20: A Complete Map of kGB)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-20-a-complete-map-of-kgb.md) to read the lesson and see the code.
+
+## Lesson 1250: kGB Hacking Course (Appendix 1: SM83 Instruction Reference)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-1-sm83-instruction-reference.md) to read the lesson and see the code.
+
+## Lesson 1251: kGB Hacking Course (Appendix 2: Hardware Register Reference)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-2-hardware-register-reference.md) to read the lesson and see the code.
+
+## Lesson 1252: kGB Hacking Course (Appendix 3: The RGBDS Toolchain Reference)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-3-the-rgbds-toolchain-reference.md) to read the lesson and see the code.
+
+## Lesson 1253: kGB Hacking Course (Appendix 4: The Game Boy Memory Map)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-4-the-game-boy-memory-map.md) to read the lesson and see the code.
+
+## Lesson 1254: kGB Hacking Course (Appendix 5: Analysis with PyBoy)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-5-analysis-with-pyboy.md) to read the lesson and see the code.
+
+## Lesson 1255: kGB Hacking Course (Appendix 6: Debugging with mGBA)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-6-debugging-with-mgba.md) to read the lesson and see the code.
+
+## Lesson 1256: kGB Hacking Course (Appendix 7: The Code Style)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-7-the-code-style.md) to read the lesson and see the code.
+
+## Lesson 1257: kGB Hacking Course (Appendix 8: Troubleshooting)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-8-troubleshooting.md) to read the lesson and see the code.
+
+## Lesson 1258: kGB Hacking Course (Appendix 9: Glossary)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-9-glossary.md) to read the lesson and see the code.
+
+## Lesson 1259: kGB Hacking Course (Appendix 10: Sources)
+
+-> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-10-sources.md) to read the lesson and see the code.
 
 <br>
 
