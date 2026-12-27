@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 26, 2026]
-## Lesson 394: RP2350 ARM Assembler Course (Chapter 24: reset_handler.s — The Boot Sequence)
-This lesson will teach the boot sequence within the MCU.
+# Today's Tutorial [December 27, 2026]
+## Lesson 395: RP2350 ARM Assembler Course (Chapter 25: xosc.s — Crystal Oscillator and Clock Configuration)
+This lesson will teach the crystal oscillator and clock configuration within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-24.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-25.md) to read the lesson and see the code.
 
 <br>
 
