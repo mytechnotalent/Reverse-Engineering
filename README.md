@@ -138,6 +138,9 @@ Assembled by @0xInfection (Twitter)
 ## kDOOM Hacking Course [HERE](#kdoom-hacking-course)
 ## kGB Development Course [HERE](#kgb-development-course)
 ## kGB Hacking Course [HERE](#kgb-hacking-course)
+## Hacking Atari Course [HERE](#hacking-atari-course)
+## Assembler from Zero (Linux Edition) Course [HERE](#assembler-from-zero-linux-edition-course)
+## Assembler from Zero (Windows Edition) Course [HERE](#assembler-from-zero-windows-edition-course)
 
 <br>
 
@@ -6487,6 +6490,1052 @@ This lesson will teach the kDOOM reference material for the course.
 ## Lesson 1259: kGB Hacking Course (Appendix 10: Sources)
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-10-sources.md) to read the lesson and see the code.
+
+# Hacking Atari Course
+
+## Lesson 1260: Hacking Atari Course (Week 1: Chapter 1: Hello, Atari)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK01/WEEK01.md) to read the lesson and see the code.
+
+## Lesson 1261: Hacking Atari Course (Week 2: Chapter 2: Counting like a computer)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK02/WEEK02.md) to read the lesson and see the code.
+
+## Lesson 1262: Hacking Atari Course (Week 3: Chapter 3: Inside the 6507 (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK03/WEEK03.md) to read the lesson and see the code.
+
+## Lesson 1263: Hacking Atari Course (Week 4: Chapter 3: Inside the 6507 (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK04/WEEK04.md) to read the lesson and see the code.
+
+## Lesson 1264: Hacking Atari Course (Week 5: Chapter 4: Your first ROM (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK05/WEEK05.md) to read the lesson and see the code.
+
+## Lesson 1265: Hacking Atari Course (Week 6: Chapter 4: Your first ROM (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK06/WEEK06.md) to read the lesson and see the code.
+
+## Lesson 1266: Hacking Atari Course (Week 7: Chapter 5: Moving data (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK07/WEEK07.md) to read the lesson and see the code.
+
+## Lesson 1267: Hacking Atari Course (Week 8: Chapter 5: Moving data (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK08/WEEK08.md) to read the lesson and see the code.
+
+## Lesson 1268: Hacking Atari Course (Week 9: Chapter 6: Adding and subtracting (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK09/WEEK09.md) to read the lesson and see the code.
+
+## Lesson 1269: Hacking Atari Course (Week 10: Chapter 6: Adding and subtracting (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK10/WEEK10.md) to read the lesson and see the code.
+
+## Lesson 1270: Hacking Atari Course (Week 11: Chapter 7: Decisions and loops (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK11/WEEK11.md) to read the lesson and see the code.
+
+## Lesson 1271: Hacking Atari Course (Week 12: Chapter 7: Decisions and loops (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK12/WEEK12.md) to read the lesson and see the code.
+
+## Lesson 1272: Hacking Atari Course (Week 13: Chapter 8: Bits and shifts (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK13/WEEK13.md) to read the lesson and see the code.
+
+## Lesson 1273: Hacking Atari Course (Week 14: Chapter 8: Bits and shifts (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK14/WEEK14.md) to read the lesson and see the code.
+
+## Lesson 1274: Hacking Atari Course (Week 15: Chapter 9: Tables and addressing modes (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK15/WEEK15.md) to read the lesson and see the code.
+
+## Lesson 1275: Hacking Atari Course (Week 16: Chapter 9: Tables and addressing modes (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK16/WEEK16.md) to read the lesson and see the code.
+
+## Lesson 1276: Hacking Atari Course (Week 17: Chapter 10: Subroutines and the stack (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK17/WEEK17.md) to read the lesson and see the code.
+
+## Lesson 1277: Hacking Atari Course (Week 18: Chapter 10: Subroutines and the stack (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK18/WEEK18.md) to read the lesson and see the code.
+
+## Lesson 1278: Hacking Atari Course (Week 19: Chapter 11: Cycles, interrupts and the rest (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK19/WEEK19.md) to read the lesson and see the code.
+
+## Lesson 1279: Hacking Atari Course (Week 20: Chapter 11: Cycles, interrupts and the rest (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK20/WEEK20.md) to read the lesson and see the code.
+
+## Lesson 1280: Hacking Atari Course (Week 21: Chapter 12: How a TV frame works (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK21/WEEK21.md) to read the lesson and see the code.
+
+## Lesson 1281: Hacking Atari Course (Week 22: Chapter 12: How a TV frame works (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK22/WEEK22.md) to read the lesson and see the code.
+
+## Lesson 1282: Hacking Atari Course (Week 23: Chapter 13: Drawing a room)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK23/WEEK23.md) to read the lesson and see the code.
+
+## Lesson 1283: Hacking Atari Course (Week 24: Chapter 14: Drawing the keeper)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK24/WEEK24.md) to read the lesson and see the code.
+
+## Lesson 1284: Hacking Atari Course (Week 25: Chapter 15: Placing sprites)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK25/WEEK25.md) to read the lesson and see the code.
+
+## Lesson 1285: Hacking Atari Course (Week 26: Chapter 16: The complete kernel (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK26/WEEK26.md) to read the lesson and see the code.
+
+## Lesson 1286: Hacking Atari Course (Week 27: Chapter 16: The complete kernel (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK27/WEEK27.md) to read the lesson and see the code.
+
+## Lesson 1287: Hacking Atari Course (Week 28: Chapter 17: Joystick and walking)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK28/WEEK28.md) to read the lesson and see the code.
+
+## Lesson 1288: Hacking Atari Course (Week 29: Chapter 18: Walls)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK29/WEEK29.md) to read the lesson and see the code.
+
+## Lesson 1289: Hacking Atari Course (Week 30: Chapter 19: Eight rooms)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK30/WEEK30.md) to read the lesson and see the code.
+
+## Lesson 1290: Hacking Atari Course (Week 31: Chapter 20: Picking up items)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK31/WEEK31.md) to read the lesson and see the code.
+
+## Lesson 1291: Hacking Atari Course (Week 32: Chapter 21: Sharing one sprite)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK32/WEEK32.md) to read the lesson and see the code.
+
+## Lesson 1292: Hacking Atari Course (Week 33: Chapter 22: Gates and keys)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK33/WEEK33.md) to read the lesson and see the code.
+
+## Lesson 1293: Hacking Atari Course (Week 34: Chapter 23: The crab)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK34/WEEK34.md) to read the lesson and see the code.
+
+## Lesson 1294: Hacking Atari Course (Week 35: Chapter 24: Shots)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK35/WEEK35.md) to read the lesson and see the code.
+
+## Lesson 1295: Hacking Atari Course (Week 36: Chapter 25: The eel (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK36/WEEK36.md) to read the lesson and see the code.
+
+## Lesson 1296: Hacking Atari Course (Week 37: Chapter 25: The eel (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK37/WEEK37.md) to read the lesson and see the code.
+
+## Lesson 1297: Hacking Atari Course (Week 38: Chapter 26: Sound effects)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK38/WEEK38.md) to read the lesson and see the code.
+
+## Lesson 1298: Hacking Atari Course (Week 39: Chapter 27: The lamp and the winning song)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK39/WEEK39.md) to read the lesson and see the code.
+
+## Lesson 1299: Hacking Atari Course (Week 40: Chapter 28: The full game)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK40/WEEK40.md) to read the lesson and see the code.
+
+## Lesson 1300: Hacking Atari Course (Week 41: Chapter 29: An empty stage)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK41/WEEK41.md) to read the lesson and see the code.
+
+## Lesson 1301: Hacking Atari Course (Week 42: Chapter 30: The ship)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK42/WEEK42.md) to read the lesson and see the code.
+
+## Lesson 1302: Hacking Atari Course (Week 43: Chapter 31: The laser)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK43/WEEK43.md) to read the lesson and see the code.
+
+## Lesson 1303: Hacking Atari Course (Week 44: Chapter 32: The swarm)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK44/WEEK44.md) to read the lesson and see the code.
+
+## Lesson 1304: Hacking Atari Course (Week 45: Chapter 33: The swarm marches)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK45/WEEK45.md) to read the lesson and see the code.
+
+## Lesson 1305: Hacking Atari Course (Week 46: Chapter 34: Direct hits (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK46/WEEK46.md) to read the lesson and see the code.
+
+## Lesson 1306: Hacking Atari Course (Week 47: Chapter 34: Direct hits (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK47/WEEK47.md) to read the lesson and see the code.
+
+## Lesson 1307: Hacking Atari Course (Week 48: Chapter 35: Bombs and lives (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK48/WEEK48.md) to read the lesson and see the code.
+
+## Lesson 1308: Hacking Atari Course (Week 49: Chapter 35: Bombs and lives (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK49/WEEK49.md) to read the lesson and see the code.
+
+## Lesson 1309: Hacking Atari Course (Week 50: Chapter 36: The score)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK50/WEEK50.md) to read the lesson and see the code.
+
+## Lesson 1310: Hacking Atari Course (Week 51: Chapter 37: Waves and noise)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK51/WEEK51.md) to read the lesson and see the code.
+
+## Lesson 1311: Hacking Atari Course (Week 52: Chapter 38: Daemonfall, the full game)
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK52/WEEK52.md) to read the lesson and see the code.
+
+# Assembler from Zero (Linux Edition) Course
+
+## Lesson 1312: Assembler from Zero (Linux Edition) Course (Week 1: Chapter 1: Your workshop)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK001/WEEK001.md) to read the lesson and see the code.
+
+## Lesson 1313: Assembler from Zero (Linux Edition) Course (Week 2: Chapter 2: Electricity and switches)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK002/WEEK002.md) to read the lesson and see the code.
+
+## Lesson 1314: Assembler from Zero (Linux Edition) Course (Week 3: Chapter 3: Binary: counting with two digits)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK003/WEEK003.md) to read the lesson and see the code.
+
+## Lesson 1315: Assembler from Zero (Linux Edition) Course (Week 4: Chapter 4: Hex: binary for people)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK004/WEEK004.md) to read the lesson and see the code.
+
+## Lesson 1316: Assembler from Zero (Linux Edition) Course (Week 5: Chapter 5: Gates: switches that decide (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK005/WEEK005.md) to read the lesson and see the code.
+
+## Lesson 1317: Assembler from Zero (Linux Edition) Course (Week 6: Chapter 5: Gates: switches that decide (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK006/WEEK006.md) to read the lesson and see the code.
+
+## Lesson 1318: Assembler from Zero (Linux Edition) Course (Week 7: Chapter 6: A machine that adds)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK007/WEEK007.md) to read the lesson and see the code.
+
+## Lesson 1319: Assembler from Zero (Linux Edition) Course (Week 8: Chapter 7: A machine that remembers)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK008/WEEK008.md) to read the lesson and see the code.
+
+## Lesson 1320: Assembler from Zero (Linux Edition) Course (Week 9: Chapter 8: Memory, byte by byte)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK009/WEEK009.md) to read the lesson and see the code.
+
+## Lesson 1321: Assembler from Zero (Linux Edition) Course (Week 10: Chapter 9: The processor, step by step (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK010/WEEK010.md) to read the lesson and see the code.
+
+## Lesson 1322: Assembler from Zero (Linux Edition) Course (Week 11: Chapter 9: The processor, step by step (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK011/WEEK011.md) to read the lesson and see the code.
+
+## Lesson 1323: Assembler from Zero (Linux Edition) Course (Week 12: Chapter 10: Why memory is slow and processors are fast)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK012/WEEK012.md) to read the lesson and see the code.
+
+## Lesson 1324: Assembler from Zero (Linux Edition) Course (Week 13: Chapter 11: Linux, memory and your program (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK013/WEEK013.md) to read the lesson and see the code.
+
+## Lesson 1325: Assembler from Zero (Linux Edition) Course (Week 14: Chapter 11: Linux, memory and your program (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK014/WEEK014.md) to read the lesson and see the code.
+
+## Lesson 1326: Assembler from Zero (Linux Edition) Course (Week 15: Chapter 12: Your first program (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK015/WEEK015.md) to read the lesson and see the code.
+
+## Lesson 1327: Assembler from Zero (Linux Edition) Course (Week 16: Chapter 12: Your first program (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK016/WEEK016.md) to read the lesson and see the code.
+
+## Lesson 1328: Assembler from Zero (Linux Edition) Course (Week 17: Chapter 13: Every register and all of its names)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK017/WEEK017.md) to read the lesson and see the code.
+
+## Lesson 1329: Assembler from Zero (Linux Edition) Course (Week 18: Chapter 14: How an instruction becomes bytes)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK018/WEEK018.md) to read the lesson and see the code.
+
+## Lesson 1330: Assembler from Zero (Linux Edition) Course (Week 19: Chapter 15: Adding and subtracting)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK019/WEEK019.md) to read the lesson and see the code.
+
+## Lesson 1331: Assembler from Zero (Linux Edition) Course (Week 20: Chapter 16: Numbers below zero)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK020/WEEK020.md) to read the lesson and see the code.
+
+## Lesson 1332: Assembler from Zero (Linux Edition) Course (Week 21: Chapter 17: Flags: what the processor remembers about a result (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK021/WEEK021.md) to read the lesson and see the code.
+
+## Lesson 1333: Assembler from Zero (Linux Edition) Course (Week 22: Chapter 17: Flags: what the processor remembers about a result (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK022/WEEK022.md) to read the lesson and see the code.
+
+## Lesson 1334: Assembler from Zero (Linux Edition) Course (Week 23: Chapter 18: Looking inside with the debugger)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK023/WEEK023.md) to read the lesson and see the code.
+
+## Lesson 1335: Assembler from Zero (Linux Edition) Course (Week 24: Chapter 19: Reading and writing memory (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK024/WEEK024.md) to read the lesson and see the code.
+
+## Lesson 1336: Assembler from Zero (Linux Edition) Course (Week 25: Chapter 19: Reading and writing memory (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK025/WEEK025.md) to read the lesson and see the code.
+
+## Lesson 1337: Assembler from Zero (Linux Edition) Course (Week 26: Chapter 20: Multiplying and dividing (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK026/WEEK026.md) to read the lesson and see the code.
+
+## Lesson 1338: Assembler from Zero (Linux Edition) Course (Week 27: Chapter 20: Multiplying and dividing (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK027/WEEK027.md) to read the lesson and see the code.
+
+## Lesson 1339: Assembler from Zero (Linux Edition) Course (Week 28: Chapter 21: Bits: and, or, xor, not and shifts (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK028/WEEK028.md) to read the lesson and see the code.
+
+## Lesson 1340: Assembler from Zero (Linux Edition) Course (Week 29: Chapter 21: Bits: and, or, xor, not and shifts (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK029/WEEK029.md) to read the lesson and see the code.
+
+## Lesson 1341: Assembler from Zero (Linux Edition) Course (Week 30: Chapter 22: Comparing and jumping (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK030/WEEK030.md) to read the lesson and see the code.
+
+## Lesson 1342: Assembler from Zero (Linux Edition) Course (Week 31: Chapter 22: Comparing and jumping (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK031/WEEK031.md) to read the lesson and see the code.
+
+## Lesson 1343: Assembler from Zero (Linux Edition) Course (Week 32: Chapter 23: Loops)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK032/WEEK032.md) to read the lesson and see the code.
+
+## Lesson 1344: Assembler from Zero (Linux Edition) Course (Week 33: Chapter 24: The stack, byte by byte (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK033/WEEK033.md) to read the lesson and see the code.
+
+## Lesson 1345: Assembler from Zero (Linux Edition) Course (Week 34: Chapter 24: The stack, byte by byte (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK034/WEEK034.md) to read the lesson and see the code.
+
+## Lesson 1346: Assembler from Zero (Linux Edition) Course (Week 35: Chapter 25: Functions: call and ret)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK035/WEEK035.md) to read the lesson and see the code.
+
+## Lesson 1347: Assembler from Zero (Linux Edition) Course (Week 36: Chapter 26: Frames: where a function keeps its things (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK036/WEEK036.md) to read the lesson and see the code.
+
+## Lesson 1348: Assembler from Zero (Linux Edition) Course (Week 37: Chapter 26: Frames: where a function keeps its things (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK037/WEEK037.md) to read the lesson and see the code.
+
+## Lesson 1349: Assembler from Zero (Linux Edition) Course (Week 38: Chapter 27: The rules for calling Linux (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK038/WEEK038.md) to read the lesson and see the code.
+
+## Lesson 1350: Assembler from Zero (Linux Edition) Course (Week 39: Chapter 27: The rules for calling Linux (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK039/WEEK039.md) to read the lesson and see the code.
+
+## Lesson 1351: Assembler from Zero (Linux Edition) Course (Week 40: Chapter 28: Text on the screen)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK040/WEEK040.md) to read the lesson and see the code.
+
+## Lesson 1352: Assembler from Zero (Linux Edition) Course (Week 41: Chapter 29: Input from the keyboard)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK041/WEEK041.md) to read the lesson and see the code.
+
+## Lesson 1353: Assembler from Zero (Linux Edition) Course (Week 42: Chapter 30: Functions that call themselves)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK042/WEEK042.md) to read the lesson and see the code.
+
+## Lesson 1354: Assembler from Zero (Linux Edition) Course (Week 43: Chapter 31: Project: guess the number)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK043/WEEK043.md) to read the lesson and see the code.
+
+## Lesson 1355: Assembler from Zero (Linux Edition) Course (Week 44: Chapter 32: Finding mistakes like a professional)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK044/WEEK044.md) to read the lesson and see the code.
+
+## Lesson 1356: Assembler from Zero (Linux Edition) Course (Week 45: Chapter 33: Project: a text adventure (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK045/WEEK045.md) to read the lesson and see the code.
+
+## Lesson 1357: Assembler from Zero (Linux Edition) Course (Week 46: Chapter 33: Project: a text adventure (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK046/WEEK046.md) to read the lesson and see the code.
+
+## Lesson 1358: Assembler from Zero (Linux Edition) Course (Week 47: Chapter 34: Lists of numbers)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK047/WEEK047.md) to read the lesson and see the code.
+
+## Lesson 1359: Assembler from Zero (Linux Edition) Course (Week 48: Chapter 35: Text: ASCII, UTF-8 and UTF-16)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK048/WEEK048.md) to read the lesson and see the code.
+
+## Lesson 1360: Assembler from Zero (Linux Edition) Course (Week 49: Chapter 36: Structs: things with several parts)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK049/WEEK049.md) to read the lesson and see the code.
+
+## Lesson 1361: Assembler from Zero (Linux Edition) Course (Week 50: Chapter 37: Pages: asking Linux for memory)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK050/WEEK050.md) to read the lesson and see the code.
+
+## Lesson 1362: Assembler from Zero (Linux Edition) Course (Week 51: Chapter 38: The heap)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK051/WEEK051.md) to read the lesson and see the code.
+
+## Lesson 1363: Assembler from Zero (Linux Edition) Course (Week 52: Chapter 39: Build your own heap (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK052/WEEK052.md) to read the lesson and see the code.
+
+## Lesson 1364: Assembler from Zero (Linux Edition) Course (Week 53: Chapter 39: Build your own heap (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK053/WEEK053.md) to read the lesson and see the code.
+
+## Lesson 1365: Assembler from Zero (Linux Edition) Course (Week 54: Chapter 40: Reading and writing files)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK054/WEEK054.md) to read the lesson and see the code.
+
+## Lesson 1366: Assembler from Zero (Linux Edition) Course (Week 55: Chapter 41: Linked lists, trees and hash tables (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK055/WEEK055.md) to read the lesson and see the code.
+
+## Lesson 1367: Assembler from Zero (Linux Edition) Course (Week 56: Chapter 41: Linked lists, trees and hash tables (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK056/WEEK056.md) to read the lesson and see the code.
+
+## Lesson 1368: Assembler from Zero (Linux Edition) Course (Week 57: Chapter 42: Sorting, searching and speed (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK057/WEEK057.md) to read the lesson and see the code.
+
+## Lesson 1369: Assembler from Zero (Linux Edition) Course (Week 58: Chapter 42: Sorting, searching and speed (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK058/WEEK058.md) to read the lesson and see the code.
+
+## Lesson 1370: Assembler from Zero (Linux Edition) Course (Week 59: Chapter 43: Numbers with a point, bit by bit (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK059/WEEK059.md) to read the lesson and see the code.
+
+## Lesson 1371: Assembler from Zero (Linux Edition) Course (Week 60: Chapter 43: Numbers with a point, bit by bit (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK060/WEEK060.md) to read the lesson and see the code.
+
+## Lesson 1372: Assembler from Zero (Linux Edition) Course (Week 61: Chapter 44: Many numbers at once: SSE (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK061/WEEK061.md) to read the lesson and see the code.
+
+## Lesson 1373: Assembler from Zero (Linux Edition) Course (Week 62: Chapter 44: Many numbers at once: SSE (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK062/WEEK062.md) to read the lesson and see the code.
+
+## Lesson 1374: Assembler from Zero (Linux Edition) Course (Week 63: Chapter 45: Several things at once: threads (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK063/WEEK063.md) to read the lesson and see the code.
+
+## Lesson 1375: Assembler from Zero (Linux Edition) Course (Week 64: Chapter 45: Several things at once: threads (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK064/WEEK064.md) to read the lesson and see the code.
+
+## Lesson 1376: Assembler from Zero (Linux Edition) Course (Week 65: Chapter 46: Inside a program file)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK065/WEEK065.md) to read the lesson and see the code.
+
+## Lesson 1377: Assembler from Zero (Linux Edition) Course (Week 66: Chapter 47: A window with raylib (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK066/WEEK066.md) to read the lesson and see the code.
+
+## Lesson 1378: Assembler from Zero (Linux Edition) Course (Week 67: Chapter 47: A window with raylib (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK067/WEEK067.md) to read the lesson and see the code.
+
+## Lesson 1379: Assembler from Zero (Linux Edition) Course (Week 68: Chapter 48: Time, keys and movement)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK068/WEEK068.md) to read the lesson and see the code.
+
+## Lesson 1380: Assembler from Zero (Linux Edition) Course (Week 69: Chapter 49: Project: a 2D game (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK069/WEEK069.md) to read the lesson and see the code.
+
+## Lesson 1381: Assembler from Zero (Linux Edition) Course (Week 70: Chapter 49: Project: a 2D game (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK070/WEEK070.md) to read the lesson and see the code.
+
+## Lesson 1382: Assembler from Zero (Linux Edition) Course (Week 71: Chapter 50: The plan of the engine)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK071/WEEK071.md) to read the lesson and see the code.
+
+## Lesson 1383: Assembler from Zero (Linux Edition) Course (Week 72: Chapter 51: Angles, sine and cosine from zero (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK072/WEEK072.md) to read the lesson and see the code.
+
+## Lesson 1384: Assembler from Zero (Linux Edition) Course (Week 73: Chapter 51: Angles, sine and cosine from zero (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK073/WEEK073.md) to read the lesson and see the code.
+
+## Lesson 1385: Assembler from Zero (Linux Edition) Course (Week 74: Chapter 52: Vectors: arrows made of numbers)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK074/WEEK074.md) to read the lesson and see the code.
+
+## Lesson 1386: Assembler from Zero (Linux Edition) Course (Week 75: Chapter 53: How 3D becomes a flat picture (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK075/WEEK075.md) to read the lesson and see the code.
+
+## Lesson 1387: Assembler from Zero (Linux Edition) Course (Week 76: Chapter 53: How 3D becomes a flat picture (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK076/WEEK076.md) to read the lesson and see the code.
+
+## Lesson 1388: Assembler from Zero (Linux Edition) Course (Week 77: Chapter 54: The WAD file and its lumps)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK077/WEEK077.md) to read the lesson and see the code.
+
+## Lesson 1389: Assembler from Zero (Linux Edition) Course (Week 78: Chapter 55: The map: points, lines, sides and sectors (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK078/WEEK078.md) to read the lesson and see the code.
+
+## Lesson 1390: Assembler from Zero (Linux Edition) Course (Week 79: Chapter 55: The map: points, lines, sides and sectors (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK079/WEEK079.md) to read the lesson and see the code.
+
+## Lesson 1391: Assembler from Zero (Linux Edition) Course (Week 80: Chapter 56: Colors, patches and textures)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK080/WEEK080.md) to read the lesson and see the code.
+
+## Lesson 1392: Assembler from Zero (Linux Edition) Course (Week 81: Chapter 57: Walls (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK081/WEEK081.md) to read the lesson and see the code.
+
+## Lesson 1393: Assembler from Zero (Linux Edition) Course (Week 82: Chapter 57: Walls (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK082/WEEK082.md) to read the lesson and see the code.
+
+## Lesson 1394: Assembler from Zero (Linux Edition) Course (Week 83: Chapter 58: Floors and ceilings (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK083/WEEK083.md) to read the lesson and see the code.
+
+## Lesson 1395: Assembler from Zero (Linux Edition) Course (Week 84: Chapter 58: Floors and ceilings (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK084/WEEK084.md) to read the lesson and see the code.
+
+## Lesson 1396: Assembler from Zero (Linux Edition) Course (Week 85: Chapter 59: Light and shaders)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK085/WEEK085.md) to read the lesson and see the code.
+
+## Lesson 1397: Assembler from Zero (Linux Edition) Course (Week 86: Chapter 60: Looking and walking)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK086/WEEK086.md) to read the lesson and see the code.
+
+## Lesson 1398: Assembler from Zero (Linux Edition) Course (Week 87: Chapter 61: Walls that stop you, and stairs)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK087/WEEK087.md) to read the lesson and see the code.
+
+## Lesson 1399: Assembler from Zero (Linux Edition) Course (Week 88: Chapter 62: Doors and lifts (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK088/WEEK088.md) to read the lesson and see the code.
+
+## Lesson 1400: Assembler from Zero (Linux Edition) Course (Week 89: Chapter 62: Doors and lifts (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK089/WEEK089.md) to read the lesson and see the code.
+
+## Lesson 1401: Assembler from Zero (Linux Edition) Course (Week 90: Chapter 63: Things: pictures that face you (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK090/WEEK090.md) to read the lesson and see the code.
+
+## Lesson 1402: Assembler from Zero (Linux Edition) Course (Week 91: Chapter 63: Things: pictures that face you (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK091/WEEK091.md) to read the lesson and see the code.
+
+## Lesson 1403: Assembler from Zero (Linux Edition) Course (Week 92: Chapter 64: A weapon)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK092/WEEK092.md) to read the lesson and see the code.
+
+## Lesson 1404: Assembler from Zero (Linux Edition) Course (Week 93: Chapter 65: An enemy that thinks (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK093/WEEK093.md) to read the lesson and see the code.
+
+## Lesson 1405: Assembler from Zero (Linux Edition) Course (Week 94: Chapter 65: An enemy that thinks (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK094/WEEK094.md) to read the lesson and see the code.
+
+## Lesson 1406: Assembler from Zero (Linux Edition) Course (Week 95: Chapter 66: Health, damage and the end of a level)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK095/WEEK095.md) to read the lesson and see the code.
+
+## Lesson 1407: Assembler from Zero (Linux Edition) Course (Week 96: Chapter 67: Sound and music)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK096/WEEK096.md) to read the lesson and see the code.
+
+## Lesson 1408: Assembler from Zero (Linux Edition) Course (Week 97: Chapter 68: A tour of the real FighterVex)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK097/WEEK097.md) to read the lesson and see the code.
+
+## Lesson 1409: Assembler from Zero (Linux Edition) Course (Week 98: Chapter 69: Ultimate Doom Builder, OTEX and Freedoom)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK098/WEEK098.md) to read the lesson and see the code.
+
+## Lesson 1410: Assembler from Zero (Linux Edition) Course (Week 99: Chapter 70: A first room)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK099/WEEK099.md) to read the lesson and see the code.
+
+## Lesson 1411: Assembler from Zero (Linux Edition) Course (Week 100: Chapter 71: A second room, a door and stairs (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK100/WEEK100.md) to read the lesson and see the code.
+
+## Lesson 1412: Assembler from Zero (Linux Edition) Course (Week 101: Chapter 71: A second room, a door and stairs (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK101/WEEK101.md) to read the lesson and see the code.
+
+## Lesson 1413: Assembler from Zero (Linux Edition) Course (Week 102: Chapter 72: Items, an enemy, light and the exit (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK102/WEEK102.md) to read the lesson and see the code.
+
+## Lesson 1414: Assembler from Zero (Linux Edition) Course (Week 103: Chapter 72: Items, an enemy, light and the exit (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK103/WEEK103.md) to read the lesson and see the code.
+
+## Lesson 1415: Assembler from Zero (Linux Edition) Course (Week 104: Chapter 73: Testing the map in your own engine)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK104/WEEK104.md) to read the lesson and see the code.
+
+# Assembler from Zero (Windows Edition) Course
+
+## Lesson 1416: Assembler from Zero (Windows Edition) Course (Week 1: Chapter 1: Your workshop)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK001/WEEK001.md) to read the lesson and see the code.
+
+## Lesson 1417: Assembler from Zero (Windows Edition) Course (Week 2: Chapter 2: Electricity and switches)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK002/WEEK002.md) to read the lesson and see the code.
+
+## Lesson 1418: Assembler from Zero (Windows Edition) Course (Week 3: Chapter 3: Binary: counting with two digits)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK003/WEEK003.md) to read the lesson and see the code.
+
+## Lesson 1419: Assembler from Zero (Windows Edition) Course (Week 4: Chapter 4: Hex: binary for people)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK004/WEEK004.md) to read the lesson and see the code.
+
+## Lesson 1420: Assembler from Zero (Windows Edition) Course (Week 5: Chapter 5: Gates: switches that decide (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK005/WEEK005.md) to read the lesson and see the code.
+
+## Lesson 1421: Assembler from Zero (Windows Edition) Course (Week 6: Chapter 5: Gates: switches that decide (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK006/WEEK006.md) to read the lesson and see the code.
+
+## Lesson 1422: Assembler from Zero (Windows Edition) Course (Week 7: Chapter 6: A machine that adds)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK007/WEEK007.md) to read the lesson and see the code.
+
+## Lesson 1423: Assembler from Zero (Windows Edition) Course (Week 8: Chapter 7: A machine that remembers)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK008/WEEK008.md) to read the lesson and see the code.
+
+## Lesson 1424: Assembler from Zero (Windows Edition) Course (Week 9: Chapter 8: Memory, byte by byte)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK009/WEEK009.md) to read the lesson and see the code.
+
+## Lesson 1425: Assembler from Zero (Windows Edition) Course (Week 10: Chapter 9: The processor, step by step (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK010/WEEK010.md) to read the lesson and see the code.
+
+## Lesson 1426: Assembler from Zero (Windows Edition) Course (Week 11: Chapter 9: The processor, step by step (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK011/WEEK011.md) to read the lesson and see the code.
+
+## Lesson 1427: Assembler from Zero (Windows Edition) Course (Week 12: Chapter 10: Why memory is slow and processors are fast)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK012/WEEK012.md) to read the lesson and see the code.
+
+## Lesson 1428: Assembler from Zero (Windows Edition) Course (Week 13: Chapter 11: Windows, memory and your program (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK013/WEEK013.md) to read the lesson and see the code.
+
+## Lesson 1429: Assembler from Zero (Windows Edition) Course (Week 14: Chapter 11: Windows, memory and your program (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK014/WEEK014.md) to read the lesson and see the code.
+
+## Lesson 1430: Assembler from Zero (Windows Edition) Course (Week 15: Chapter 12: Your first program (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK015/WEEK015.md) to read the lesson and see the code.
+
+## Lesson 1431: Assembler from Zero (Windows Edition) Course (Week 16: Chapter 12: Your first program (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK016/WEEK016.md) to read the lesson and see the code.
+
+## Lesson 1432: Assembler from Zero (Windows Edition) Course (Week 17: Chapter 13: Every register and all of its names)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK017/WEEK017.md) to read the lesson and see the code.
+
+## Lesson 1433: Assembler from Zero (Windows Edition) Course (Week 18: Chapter 14: How an instruction becomes bytes)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK018/WEEK018.md) to read the lesson and see the code.
+
+## Lesson 1434: Assembler from Zero (Windows Edition) Course (Week 19: Chapter 15: Adding and subtracting)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK019/WEEK019.md) to read the lesson and see the code.
+
+## Lesson 1435: Assembler from Zero (Windows Edition) Course (Week 20: Chapter 16: Numbers below zero)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK020/WEEK020.md) to read the lesson and see the code.
+
+## Lesson 1436: Assembler from Zero (Windows Edition) Course (Week 21: Chapter 17: Flags: what the processor remembers about a result (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK021/WEEK021.md) to read the lesson and see the code.
+
+## Lesson 1437: Assembler from Zero (Windows Edition) Course (Week 22: Chapter 17: Flags: what the processor remembers about a result (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK022/WEEK022.md) to read the lesson and see the code.
+
+## Lesson 1438: Assembler from Zero (Windows Edition) Course (Week 23: Chapter 18: Looking inside with the debugger)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK023/WEEK023.md) to read the lesson and see the code.
+
+## Lesson 1439: Assembler from Zero (Windows Edition) Course (Week 24: Chapter 19: Reading and writing memory (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK024/WEEK024.md) to read the lesson and see the code.
+
+## Lesson 1440: Assembler from Zero (Windows Edition) Course (Week 25: Chapter 19: Reading and writing memory (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK025/WEEK025.md) to read the lesson and see the code.
+
+## Lesson 1441: Assembler from Zero (Windows Edition) Course (Week 26: Chapter 20: Multiplying and dividing (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK026/WEEK026.md) to read the lesson and see the code.
+
+## Lesson 1442: Assembler from Zero (Windows Edition) Course (Week 27: Chapter 20: Multiplying and dividing (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK027/WEEK027.md) to read the lesson and see the code.
+
+## Lesson 1443: Assembler from Zero (Windows Edition) Course (Week 28: Chapter 21: Bits: and, or, xor, not and shifts (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK028/WEEK028.md) to read the lesson and see the code.
+
+## Lesson 1444: Assembler from Zero (Windows Edition) Course (Week 29: Chapter 21: Bits: and, or, xor, not and shifts (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK029/WEEK029.md) to read the lesson and see the code.
+
+## Lesson 1445: Assembler from Zero (Windows Edition) Course (Week 30: Chapter 22: Comparing and jumping (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK030/WEEK030.md) to read the lesson and see the code.
+
+## Lesson 1446: Assembler from Zero (Windows Edition) Course (Week 31: Chapter 22: Comparing and jumping (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK031/WEEK031.md) to read the lesson and see the code.
+
+## Lesson 1447: Assembler from Zero (Windows Edition) Course (Week 32: Chapter 23: Loops)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK032/WEEK032.md) to read the lesson and see the code.
+
+## Lesson 1448: Assembler from Zero (Windows Edition) Course (Week 33: Chapter 24: The stack, byte by byte (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK033/WEEK033.md) to read the lesson and see the code.
+
+## Lesson 1449: Assembler from Zero (Windows Edition) Course (Week 34: Chapter 24: The stack, byte by byte (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK034/WEEK034.md) to read the lesson and see the code.
+
+## Lesson 1450: Assembler from Zero (Windows Edition) Course (Week 35: Chapter 25: Functions: call and ret)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK035/WEEK035.md) to read the lesson and see the code.
+
+## Lesson 1451: Assembler from Zero (Windows Edition) Course (Week 36: Chapter 26: Frames: where a function keeps its things (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK036/WEEK036.md) to read the lesson and see the code.
+
+## Lesson 1452: Assembler from Zero (Windows Edition) Course (Week 37: Chapter 26: Frames: where a function keeps its things (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK037/WEEK037.md) to read the lesson and see the code.
+
+## Lesson 1453: Assembler from Zero (Windows Edition) Course (Week 38: Chapter 27: The rules for calling Windows (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK038/WEEK038.md) to read the lesson and see the code.
+
+## Lesson 1454: Assembler from Zero (Windows Edition) Course (Week 39: Chapter 27: The rules for calling Windows (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK039/WEEK039.md) to read the lesson and see the code.
+
+## Lesson 1455: Assembler from Zero (Windows Edition) Course (Week 40: Chapter 28: Text on the screen)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK040/WEEK040.md) to read the lesson and see the code.
+
+## Lesson 1456: Assembler from Zero (Windows Edition) Course (Week 41: Chapter 29: Input from the keyboard)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK041/WEEK041.md) to read the lesson and see the code.
+
+## Lesson 1457: Assembler from Zero (Windows Edition) Course (Week 42: Chapter 30: Functions that call themselves)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK042/WEEK042.md) to read the lesson and see the code.
+
+## Lesson 1458: Assembler from Zero (Windows Edition) Course (Week 43: Chapter 31: Project: guess the number)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK043/WEEK043.md) to read the lesson and see the code.
+
+## Lesson 1459: Assembler from Zero (Windows Edition) Course (Week 44: Chapter 32: Finding mistakes like a professional)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK044/WEEK044.md) to read the lesson and see the code.
+
+## Lesson 1460: Assembler from Zero (Windows Edition) Course (Week 45: Chapter 33: Project: a text adventure (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK045/WEEK045.md) to read the lesson and see the code.
+
+## Lesson 1461: Assembler from Zero (Windows Edition) Course (Week 46: Chapter 33: Project: a text adventure (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK046/WEEK046.md) to read the lesson and see the code.
+
+## Lesson 1462: Assembler from Zero (Windows Edition) Course (Week 47: Chapter 34: Lists of numbers)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK047/WEEK047.md) to read the lesson and see the code.
+
+## Lesson 1463: Assembler from Zero (Windows Edition) Course (Week 48: Chapter 35: Text: ASCII, UTF-8 and UTF-16)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK048/WEEK048.md) to read the lesson and see the code.
+
+## Lesson 1464: Assembler from Zero (Windows Edition) Course (Week 49: Chapter 36: Structs: things with several parts)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK049/WEEK049.md) to read the lesson and see the code.
+
+## Lesson 1465: Assembler from Zero (Windows Edition) Course (Week 50: Chapter 37: Pages: asking Windows for memory)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK050/WEEK050.md) to read the lesson and see the code.
+
+## Lesson 1466: Assembler from Zero (Windows Edition) Course (Week 51: Chapter 38: The heap)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK051/WEEK051.md) to read the lesson and see the code.
+
+## Lesson 1467: Assembler from Zero (Windows Edition) Course (Week 52: Chapter 39: Build your own heap (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK052/WEEK052.md) to read the lesson and see the code.
+
+## Lesson 1468: Assembler from Zero (Windows Edition) Course (Week 53: Chapter 39: Build your own heap (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK053/WEEK053.md) to read the lesson and see the code.
+
+## Lesson 1469: Assembler from Zero (Windows Edition) Course (Week 54: Chapter 40: Reading and writing files)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK054/WEEK054.md) to read the lesson and see the code.
+
+## Lesson 1470: Assembler from Zero (Windows Edition) Course (Week 55: Chapter 41: Linked lists, trees and hash tables (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK055/WEEK055.md) to read the lesson and see the code.
+
+## Lesson 1471: Assembler from Zero (Windows Edition) Course (Week 56: Chapter 41: Linked lists, trees and hash tables (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK056/WEEK056.md) to read the lesson and see the code.
+
+## Lesson 1472: Assembler from Zero (Windows Edition) Course (Week 57: Chapter 42: Sorting, searching and speed (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK057/WEEK057.md) to read the lesson and see the code.
+
+## Lesson 1473: Assembler from Zero (Windows Edition) Course (Week 58: Chapter 42: Sorting, searching and speed (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK058/WEEK058.md) to read the lesson and see the code.
+
+## Lesson 1474: Assembler from Zero (Windows Edition) Course (Week 59: Chapter 43: Numbers with a point, bit by bit (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK059/WEEK059.md) to read the lesson and see the code.
+
+## Lesson 1475: Assembler from Zero (Windows Edition) Course (Week 60: Chapter 43: Numbers with a point, bit by bit (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK060/WEEK060.md) to read the lesson and see the code.
+
+## Lesson 1476: Assembler from Zero (Windows Edition) Course (Week 61: Chapter 44: Many numbers at once: SSE (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK061/WEEK061.md) to read the lesson and see the code.
+
+## Lesson 1477: Assembler from Zero (Windows Edition) Course (Week 62: Chapter 44: Many numbers at once: SSE (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK062/WEEK062.md) to read the lesson and see the code.
+
+## Lesson 1478: Assembler from Zero (Windows Edition) Course (Week 63: Chapter 45: Several things at once: threads (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK063/WEEK063.md) to read the lesson and see the code.
+
+## Lesson 1479: Assembler from Zero (Windows Edition) Course (Week 64: Chapter 45: Several things at once: threads (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK064/WEEK064.md) to read the lesson and see the code.
+
+## Lesson 1480: Assembler from Zero (Windows Edition) Course (Week 65: Chapter 46: Inside a program file)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK065/WEEK065.md) to read the lesson and see the code.
+
+## Lesson 1481: Assembler from Zero (Windows Edition) Course (Week 66: Chapter 47: A window with raylib (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK066/WEEK066.md) to read the lesson and see the code.
+
+## Lesson 1482: Assembler from Zero (Windows Edition) Course (Week 67: Chapter 47: A window with raylib (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK067/WEEK067.md) to read the lesson and see the code.
+
+## Lesson 1483: Assembler from Zero (Windows Edition) Course (Week 68: Chapter 48: Time, keys and movement)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK068/WEEK068.md) to read the lesson and see the code.
+
+## Lesson 1484: Assembler from Zero (Windows Edition) Course (Week 69: Chapter 49: Project: a 2D game (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK069/WEEK069.md) to read the lesson and see the code.
+
+## Lesson 1485: Assembler from Zero (Windows Edition) Course (Week 70: Chapter 49: Project: a 2D game (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK070/WEEK070.md) to read the lesson and see the code.
+
+## Lesson 1486: Assembler from Zero (Windows Edition) Course (Week 71: Chapter 50: The plan of the engine)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK071/WEEK071.md) to read the lesson and see the code.
+
+## Lesson 1487: Assembler from Zero (Windows Edition) Course (Week 72: Chapter 51: Angles, sine and cosine from zero (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK072/WEEK072.md) to read the lesson and see the code.
+
+## Lesson 1488: Assembler from Zero (Windows Edition) Course (Week 73: Chapter 51: Angles, sine and cosine from zero (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK073/WEEK073.md) to read the lesson and see the code.
+
+## Lesson 1489: Assembler from Zero (Windows Edition) Course (Week 74: Chapter 52: Vectors: arrows made of numbers)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK074/WEEK074.md) to read the lesson and see the code.
+
+## Lesson 1490: Assembler from Zero (Windows Edition) Course (Week 75: Chapter 53: How 3D becomes a flat picture (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK075/WEEK075.md) to read the lesson and see the code.
+
+## Lesson 1491: Assembler from Zero (Windows Edition) Course (Week 76: Chapter 53: How 3D becomes a flat picture (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK076/WEEK076.md) to read the lesson and see the code.
+
+## Lesson 1492: Assembler from Zero (Windows Edition) Course (Week 77: Chapter 54: The WAD file and its lumps)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK077/WEEK077.md) to read the lesson and see the code.
+
+## Lesson 1493: Assembler from Zero (Windows Edition) Course (Week 78: Chapter 55: The map: points, lines, sides and sectors (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK078/WEEK078.md) to read the lesson and see the code.
+
+## Lesson 1494: Assembler from Zero (Windows Edition) Course (Week 79: Chapter 55: The map: points, lines, sides and sectors (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK079/WEEK079.md) to read the lesson and see the code.
+
+## Lesson 1495: Assembler from Zero (Windows Edition) Course (Week 80: Chapter 56: Colors, patches and textures)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK080/WEEK080.md) to read the lesson and see the code.
+
+## Lesson 1496: Assembler from Zero (Windows Edition) Course (Week 81: Chapter 57: Walls (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK081/WEEK081.md) to read the lesson and see the code.
+
+## Lesson 1497: Assembler from Zero (Windows Edition) Course (Week 82: Chapter 57: Walls (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK082/WEEK082.md) to read the lesson and see the code.
+
+## Lesson 1498: Assembler from Zero (Windows Edition) Course (Week 83: Chapter 58: Floors and ceilings (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK083/WEEK083.md) to read the lesson and see the code.
+
+## Lesson 1499: Assembler from Zero (Windows Edition) Course (Week 84: Chapter 58: Floors and ceilings (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK084/WEEK084.md) to read the lesson and see the code.
+
+## Lesson 1500: Assembler from Zero (Windows Edition) Course (Week 85: Chapter 59: Light and shaders)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK085/WEEK085.md) to read the lesson and see the code.
+
+## Lesson 1501: Assembler from Zero (Windows Edition) Course (Week 86: Chapter 60: Looking and walking)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK086/WEEK086.md) to read the lesson and see the code.
+
+## Lesson 1502: Assembler from Zero (Windows Edition) Course (Week 87: Chapter 61: Walls that stop you, and stairs)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK087/WEEK087.md) to read the lesson and see the code.
+
+## Lesson 1503: Assembler from Zero (Windows Edition) Course (Week 88: Chapter 62: Doors and lifts (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK088/WEEK088.md) to read the lesson and see the code.
+
+## Lesson 1504: Assembler from Zero (Windows Edition) Course (Week 89: Chapter 62: Doors and lifts (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK089/WEEK089.md) to read the lesson and see the code.
+
+## Lesson 1505: Assembler from Zero (Windows Edition) Course (Week 90: Chapter 63: Things: pictures that face you (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK090/WEEK090.md) to read the lesson and see the code.
+
+## Lesson 1506: Assembler from Zero (Windows Edition) Course (Week 91: Chapter 63: Things: pictures that face you (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK091/WEEK091.md) to read the lesson and see the code.
+
+## Lesson 1507: Assembler from Zero (Windows Edition) Course (Week 92: Chapter 64: A weapon)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK092/WEEK092.md) to read the lesson and see the code.
+
+## Lesson 1508: Assembler from Zero (Windows Edition) Course (Week 93: Chapter 65: An enemy that thinks (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK093/WEEK093.md) to read the lesson and see the code.
+
+## Lesson 1509: Assembler from Zero (Windows Edition) Course (Week 94: Chapter 65: An enemy that thinks (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK094/WEEK094.md) to read the lesson and see the code.
+
+## Lesson 1510: Assembler from Zero (Windows Edition) Course (Week 95: Chapter 66: Health, damage and the end of a level)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK095/WEEK095.md) to read the lesson and see the code.
+
+## Lesson 1511: Assembler from Zero (Windows Edition) Course (Week 96: Chapter 67: Sound and music)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK096/WEEK096.md) to read the lesson and see the code.
+
+## Lesson 1512: Assembler from Zero (Windows Edition) Course (Week 97: Chapter 68: A tour of the real FighterVex)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK097/WEEK097.md) to read the lesson and see the code.
+
+## Lesson 1513: Assembler from Zero (Windows Edition) Course (Week 98: Chapter 69: Ultimate Doom Builder, OTEX and Freedoom)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK098/WEEK098.md) to read the lesson and see the code.
+
+## Lesson 1514: Assembler from Zero (Windows Edition) Course (Week 99: Chapter 70: A first room)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK099/WEEK099.md) to read the lesson and see the code.
+
+## Lesson 1515: Assembler from Zero (Windows Edition) Course (Week 100: Chapter 71: A second room, a door and stairs (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK100/WEEK100.md) to read the lesson and see the code.
+
+## Lesson 1516: Assembler from Zero (Windows Edition) Course (Week 101: Chapter 71: A second room, a door and stairs (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK101/WEEK101.md) to read the lesson and see the code.
+
+## Lesson 1517: Assembler from Zero (Windows Edition) Course (Week 102: Chapter 72: Items, an enemy, light and the exit (Part 1 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK102/WEEK102.md) to read the lesson and see the code.
+
+## Lesson 1518: Assembler from Zero (Windows Edition) Course (Week 103: Chapter 72: Items, an enemy, light and the exit (Part 2 of 2))
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK103/WEEK103.md) to read the lesson and see the code.
+
+## Lesson 1519: Assembler from Zero (Windows Edition) Course (Week 104: Chapter 73: Testing the map in your own engine)
+
+-> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK104/WEEK104.md) to read the lesson and see the code.
 
 <br>
 
