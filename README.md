@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 28, 2026]
-## Lesson 396: RP2350 ARM Assembler Course (Chapter 26: reset.s — Releasing Peripherals from Reset)
-This lesson will teach releasing peripherals from reset within the MCU.
+# Today's Tutorial [December 29, 2026]
+## Lesson 397: RP2350 ARM Assembler Course (Chapter 27: gpio.s Part 1 — GPIO_Config)
+This lesson will teach GPIO config within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-26.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-27.md) to read the lesson and see the code.
 
 <br>
 
