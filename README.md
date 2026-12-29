@@ -26,7 +26,7 @@ This lesson will teach GPIO config within the MCU.
 
 <br>
 
-# Book
+# The OG Book
 ## Reverse Engineering E-BOOK [HERE](https://0xinfection.github.io/reversing)
 ## Reverse Engineering PDF [HERE](https://0xinfection.github.io/reversing/reversing-for-everyone.pdf)
 Assembled by @0xInfection (Twitter)
