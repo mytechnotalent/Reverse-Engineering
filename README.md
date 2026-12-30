@@ -11,7 +11,7 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 29, 2026]
+# Today's Tutorial [December 30, 2026]
 ## Lesson 397: RP2350 ARM Assembler Course (Chapter 27: gpio.s Part 1 — GPIO_Config)
 This lesson will teach GPIO config within the MCU.
 
