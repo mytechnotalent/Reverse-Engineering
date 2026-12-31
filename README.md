@@ -11,11 +11,11 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 30, 2026]
-## Lesson 397: RP2350 ARM Assembler Course (Chapter 27: gpio.s Part 1 — GPIO_Config)
-This lesson will teach GPIO config within the MCU.
+# Today's Tutorial [December 31, 2026]
+## Lesson 398: RP2350 ARM Assembler Course (Chapter 28: gpio.s Part 2, delay.s, and coprocessor.s — Output Control and Timing)
+This lesson will teach output control and timing within the MCU.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-27.md) to read the lesson and see the code.
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-28.md) to read the lesson and see the code.
 
 <br>
 
