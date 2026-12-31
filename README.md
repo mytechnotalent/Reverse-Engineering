@@ -136,17 +136,17 @@ Assembled by @0xInfection (Twitter)
 ## RP2350 RISC-V Assembler Course [HERE](#rp2350-risc-v-assembler-course)
 ## RP2350 Rust Course [HERE](#rp2350-rust-course)
 ## Reverse Engineering Data Course [HERE](#reverse-engineering-data-course)
+## C from Zero (Mac Edition) Course [HERE](#c-from-zero-mac-edition-course)
 ## MAC Hacking Course [HERE](#mac-hacking-course)
 ## Atari Development Course [HERE](#atari-development-course)
 ## Atari Hacking Course [HERE](#atari-hacking-course)
+## Hacking Atari C Course [HERE](#hacking-atari-c-course)
 ## kENGINE Course [HERE](#kengine-course)
 ## kENGINE Hacking Course [HERE](#kengine-hacking-course)
 ## kDOOM Development Course [HERE](#kdoom-development-course)
 ## kDOOM Hacking Course [HERE](#kdoom-hacking-course)
 ## kGB Development Course [HERE](#kgb-development-course)
 ## kGB Hacking Course [HERE](#kgb-hacking-course)
-## C from Zero (Mac Edition) Course [HERE](#c-from-zero-mac-edition-course)
-## Hacking Atari C Course [HERE](#hacking-atari-c-course)
 ## Hacking Atari Course [HERE](#hacking-atari-course)
 ## Assembler from Zero (Windows Edition) Course [HERE](#assembler-from-zero-windows-edition-course)
 ## Assembler from Zero (Linux Edition) Course [HERE](#assembler-from-zero-linux-edition-course)
@@ -2706,534 +2706,693 @@ This lesson will teach creating a Kaggle project from scratch with EDA and a bin
 
 <br>
 
+# C from Zero (Mac Edition) Course
+
+## Lesson 491: C from Zero (Mac Edition) Course (Week 1: Chapter 1: Your workshop)
+This lesson will teach install Apple's Command Line Tools and check that `cc`, `make` and `lldb` are there, move around the Terminal with `pwd`, `ls` and `cd`, build a three-file C program with `make` and run it, and read a compiler error and stop a running program in the debugger, LLDB.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK001/WEEK001.md) to read the lesson and see the code.
+
+## Lesson 492: C from Zero (Mac Edition) Course (Week 2: Chapter 2: Numbers and words)
+This lesson will teach make a variable and pick the right type for a value: `int`, `float`, `double` or `char`, print any value with `printf` and the right format specifier, do math with `+`, `-`, `*`, `/` and `%`, and say what overflow is and lock a value with `const`.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK002/WEEK002.md) to read the lesson and see the code.
+
+## Lesson 493: C from Zero (Mac Edition) Course (Week 3: Chapter 3: Your own functions)
+This lesson will teach write your own function and name its four parts, call it with different values and hand a value back with `return`, tell a declaration from a definition and say why the header file and its include guard exist, and say how `make` turns three files into one program.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK003/WEEK003.md) to read the lesson and see the code.
+
+## Lesson 494: C from Zero (Mac Edition) Course (Week 4: Chapter 4: Making decisions)
+This lesson will teach make a program choose with `if`, `else` and an `else if` chain, use the six comparison operators and tell `=` from `==`, join conditions with `&&`, `||` and `!` and explain short-circuit evaluation, and read a `switch`, a ternary and real decision code from the finished game.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK004/WEEK004.md) to read the lesson and see the code.
+
+## Lesson 495: C from Zero (Mac Edition) Course (Week 5: Chapter 5: Loops)
+This lesson will teach repeat a block of code with a `while` loop and a `for` loop, use the shortcuts `i++`, `i--`, `+=` and `-=` and count up and down, recognise an infinite loop and use `do ... while`, `break` and `continue`, and say why a game is one loop that runs about 60 times a second.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK005/WEEK005.md) to read the lesson and see the code.
+
+## Lesson 496: C from Zero (Mac Edition) Course (Week 6: Chapter 6: Arrays)
+This lesson will teach declare an array and read and write one element by its index, walk an array with a `for` loop to find a total, the highest value and a count, count its elements with `sizeof(a) / sizeof(a[0])` and pass it to a function, and explain what happens when code goes out of bounds.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK006/WEEK006.md) to read the lesson and see the code.
+
+## Lesson 497: C from Zero (Mac Edition) Course (Week 7: Chapter 7: Structs)
+This lesson will teach define a struct with `typedef` and reach its fields with the dot `.`, nest one struct in another and make an array of structs, pass a struct to a function and say why the original does not change, and read the real `Door`, `Drone`, `Item`, `Player` and `Game` structs of the game.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK007/WEEK007.md) to read the lesson and see the code.
+
+## Lesson 498: C from Zero (Mac Edition) Course (Week 8: Chapter 8: Pointers)
+This lesson will teach get an address with `&` and reach through a pointer with `*`, let a function change the caller's variable with a pointer parameter, use the arrow `->` and mark a pointer `const`, and say what `NULL` is and what happens when you reach through it.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK008/WEEK008.md) to read the lesson and see the code.
+
+## Lesson 499: C from Zero (Mac Edition) Course (Week 9: Chapter 9: Strings)
+This lesson will teach say what a string really is, an array of `char` that ends in a zero byte, tell a `char name[16]` from a `const char *`, measure one with `strlen` and compare two with `strcmp`, and copy a string without an overflow and build text from numbers with `snprintf`.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK009/WEEK009.md) to read the lesson and see the code.
+
+## Lesson 500: C from Zero (Mac Edition) Course (Week 10: Chapter 10: A window and the game loop)
+This lesson will teach say what a library is and read the command that builds a raylib program, open a window and write the game loop, explain frames per second and delta time and why movement is multiplied by `dt`, and draw rectangles, text and numbers and read the keyboard with `IsKeyDown` and `IsKeyPressed`.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK010/WEEK010.md) to read the lesson and see the code.
+
+## Lesson 501: C from Zero (Mac Edition) Course (Week 11: Chapter 11: The 3D camera)
+This lesson will teach name the three axes of the world and use a `Vector3` as a point and a direction, add, subtract, scale, measure and normalize vectors, fill in a `Camera3D` and explain perspective and field of view, and draw cubes, a grid and lines inside `BeginMode3D` and `EndMode3D`.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK011/WEEK011.md) to read the lesson and see the code.
+
+## Lesson 502: C from Zero (Mac Edition) Course (Week 12: Chapter 12: The player)
+This lesson will teach describe a first-person player with a position, a yaw and a pitch, turn an angle into a direction with `sinf` and `cosf` and clamp how far it looks up and down, read the mouse and keyboard and walk with WASD at the same speed on any Mac, and build a fresh `Camera3D` from the player every frame.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK012/WEEK012.md) to read the lesson and see the code.
+
+## Lesson 503: C from Zero (Mac Edition) Course (Week 13: Chapter 13: Meet Blender)
+This lesson will teach install Blender and move, scale and rotate a cube with G, S and R, read and type Location and Dimensions and export a scene to glTF, read a short Python script and run Blender headless to build the level, and load a model in C with `LoadModel` and draw it with `DrawModel`.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK013/WEEK013.md) to read the lesson and see the code.
+
+## Lesson 504: C from Zero (Mac Edition) Course (Week 14: Chapter 14: The level shell)
+This lesson will teach draw the floor plan of the game's four rooms and give every wall and doorway a coordinate, build any box from its low and high edges with `slab` and split a wall round its doorways with `spans`, work a wall through by hand with its lintels and collision records, and build the whole shell with `build_shell.py` and walk it in the C `viewer`.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK014/WEEK014.md) to read the lesson and see the code.
+
+## Lesson 505: C from Zero (Mac Edition) Course (Week 15: Chapter 15: Room finish)
+This lesson will teach name the four mouldings of a finished wall and read `moulding` and `room_finish` line by line, place things in mirrored pairs and build crate stacks and pedestals as collision solids, explain z-fighting and read the code that proves the level has none, and print the level's collision table as C with `print_solids`.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK015/WEEK015.md) to read the lesson and see the code.
+
+## Lesson 506: C from Zero (Mac Edition) Course (Week 16: Chapter 16: Materials and textures)
+This lesson will teach say what a material is and what each of the four PBR maps does to light, turn a folder of CC0 pictures into a Blender material and tint it, explain UV mapping, texel density and why a texture stretches, and round the edges of the trim with `bevel_all` and load the textured level in the C `viewer`.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK016/WEEK016.md) to read the lesson and see the code.
+
+## Lesson 507: C from Zero (Mac Edition) Course (Week 17: Chapter 17: Baked lighting)
+This lesson will teach explain why a game bakes its light and tell direct light from indirect, describe a lightmap and why it needs its own non-overlapping UV set, read every line of the lighting code from `join_level` to `save_light`, and run the real bake with `bake_light.py` and do it by hand in Blender.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK017/WEEK017.md) to read the lesson and see the code.
+
+## Lesson 508: C from Zero (Mac Edition) Course (Week 18: Chapter 18: Loading the level)
+This lesson will teach say what is inside `level.glb` and `lightmap.png` and what raylib turns them into, explain what a shader is and read GLSL and the level's vertex and fragment shaders, explain the baked path and the dynamic four-lamp path and why the lightmap rides in the EMISSION slot, and read the real `world` module that draws the level.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK018/WEEK018.md) to read the lesson and see the code.
+
+## Lesson 509: C from Zero (Mac Edition) Course (Week 19: Chapter 19: Collision)
+This lesson will teach explain why a game collides with boxes, not the picture it draws, describe the player as a circle and a wall as an axis-aligned box, work out by hand where `box_push` moves a player who stepped into a wall and read `box.h` and `box.c`, and add one line to `game_move` and name two things this collision gets wrong.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK019/WEEK019.md) to read the lesson and see the code.
+
+## Lesson 510: C from Zero (Mac Edition) Course (Week 20: Chapter 20: Doors)
+This lesson will teach model a blast door in Blender from three boxes and build it with `build_door` or by hand, describe a door in C with one small `struct`, find the nearest door and toggle it with the E key and slide it smoothly with easing, and make a shut door solid with box collision and draw one model turned into four doorways.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK020/WEEK020.md) to read the lesson and see the code.
+
+## Lesson 511: C from Zero (Mac Edition) Course (Week 21: Chapter 21: Pieces and inventory)
+This lesson will teach model a gear in Blender from two cylinders and eight boxes placed with cosine and sine, build it with `build_item` or by hand and match its numbers to the three pedestals, describe a piece in C and collect it by walking close, and keep an inventory by counting `taken` flags and show `Pieces: 1 / 3` on the HUD.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK021/WEEK021.md) to read the lesson and see the code.
+
+## Lesson 512: C from Zero (Mac Edition) Course (Week 22: Chapter 22: The exit and winning)
+This lesson will teach write the game's win condition as two tests and keep its state as one `int` named `won`, draw the game as a tiny two-state machine, model the exit pillar in Blender with `build_exit` and read the `Z-FIGHT` message crossed panels cause, and make the E key do the nearest useful thing and draw a centered win message.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK022/WEEK022.md) to read the lesson and see the code.
+
+## Lesson 513: C from Zero (Mac Edition) Course (Week 23: Chapter 23: Sound)
+This lesson will teach explain what digital sound is, a list of samples played at a fixed rate, read the four facts of a sound file and work out its size in bytes, start the audio device and load, play and free a `Sound`, and play a footstep every 1.8 meters and give the door, pickup, exit and win each its own sound.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK023/WEEK023.md) to read the lesson and see the code.
+
+## Lesson 514: C from Zero (Mac Edition) Course (Week 24: Chapter 24: The drone model)
+This lesson will teach name the parts of a quadcopter and build round parts with `add_cyl`, `add_ring` and `add_ball`, get perfect symmetry from one function called four times with a sign, explain why a turned cylinder smears its texture and how `own_uv` prevents it, and load `drone.glb` and `rotor.glb` in C and draw one body with four rotors.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK024/WEEK024.md) to read the lesson and see the code.
+
+## Lesson 515: C from Zero (Mac Edition) Course (Week 25: Chapter 25: Drones in the game)
+This lesson will teach describe a flying enemy in C with one small `struct`, place eight drones from one table of mirrored start points, make a drone chase the player by subtract, normalize and scale and stop it 1.5 m short, and make a blocked drone slide round what stopped it, cap the frame step, and count the living drones on the HUD.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK025/WEEK025.md) to read the lesson and see the code.
+
+## Lesson 516: C from Zero (Mac Edition) Course (Week 26: Chapter 26: The shotgun model)
+This lesson will teach model a pump shotgun in Blender from seven boxes and build it with `build_gun` or by hand, say what a viewmodel is and why the gun is not really in the level, place it from the player's forward, right and up vectors and read the matrix that turns it, and draw it last after clearing the depth buffer so no wall cuts it off.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK026/WEEK026.md) to read the lesson and see the code.
+
+## Lesson 517: C from Zero (Mac Edition) Course (Week 27: Chapter 27: Shooting)
+This lesson will teach stop something happening too often with a countdown timer and read the `weapon` module's two timers, work out a dot product by hand and see why the shotgun's reach is a cone, decide a hit with no bullet using `drone_in_cone` and stop a shot at a wall, and catch a mouse click and make the gun kick back and flash.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK027/WEEK027.md) to read the lesson and see the code.
+
+## Lesson 518: C from Zero (Mac Edition) Course (Week 28: Chapter 28: Effects)
+This lesson will teach say what an effect is and build an object pool of slots the game reuses forever, explain why a game avoids asking for new memory inside its loop and what happens when every slot is busy, turn one countdown into a size and a transparency and blend a see-through color, and add a fire blast and a boom with five new lines.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK028/WEEK028.md) to read the lesson and see the code.
+
+## Lesson 519: C from Zero (Mac Edition) Course (Week 29: Chapter 29: Health, score and the HUD)
+This lesson will teach say why a game needs risk, feedback and a clear end, give the player health that a touching drone drains per second and add points for each drone destroyed, end the game when health reaches zero and draw a full HUD with a health bar and a centered message, and write a cheat code as a tiny state machine and reset every value with one function.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK029/WEEK029.md) to read the lesson and see the code.
+
+## Lesson 520: C from Zero (Mac Edition) Course (Week 30: Chapter 30: The whole engine)
+This lesson will teach draw the module map of all 11 `.c` files and name every field of the one `Game` struct, follow the program from `main` to `game_stop` as a call tree over all 47 functions, read `game.h`, `game.c` and `main.c` line by line and trace one frame in LLDB, and play the level to YOU WIN and list what the engine cannot do yet.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK030/WEEK030.md) to read the lesson and see the code.
+
+## Lesson 521: C from Zero (Mac Edition) Course (Week 31: Chapter 31: Make it yours)
+This lesson will teach change a finished game safely in a copy, one small change at a time, use `git` for the first time with `init`, `status`, `diff`, `commit` and `restore` and read a diff, tune the game's numbers and add a drone, a sprint key, a clock and a best time inside the eight-line rule, and add a pause key and a radar and choose where to go next.
+
+-> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK031/WEEK031.md) to read the lesson and see the code.
+
+<br>
+
 # MAC Hacking Course
 
-## Lesson 491: MAC Hacking Course (Chapter 1: Hello World: Your First Dynamic and Static Patch)
+## Lesson 522: MAC Hacking Course (Chapter 1: Hello World: Your First Dynamic and Static Patch)
 This lesson will teach building your first C++ program and patching it with LLDB and Ghidra.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-01-hello-world.md) to read the lesson and see the code.
 
-## Lesson 492: MAC Hacking Course (Chapter 2: C++ Syntax: Syntax)
+## Lesson 523: MAC Hacking Course (Chapter 2: C++ Syntax: Syntax)
 This lesson will teach c++ syntax: syntax with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-02-cpp-syntax-syntax.md) to read the lesson and see the code.
 
-## Lesson 493: MAC Hacking Course (Chapter 3: C++ Syntax: Statements)
+## Lesson 524: MAC Hacking Course (Chapter 3: C++ Syntax: Statements)
 This lesson will teach c++ syntax: statements with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-03-cpp-syntax-statements.md) to read the lesson and see the code.
 
-## Lesson 494: MAC Hacking Course (Chapter 4: C++ Output: Print Text)
+## Lesson 525: MAC Hacking Course (Chapter 4: C++ Output: Print Text)
 This lesson will teach c++ output: print text with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-04-cpp-output-print-text.md) to read the lesson and see the code.
 
-## Lesson 495: MAC Hacking Course (Chapter 5: C++ Output: Print Numbers)
+## Lesson 526: MAC Hacking Course (Chapter 5: C++ Output: Print Numbers)
 This lesson will teach c++ output: print numbers with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-05-cpp-output-print-numbers.md) to read the lesson and see the code.
 
-## Lesson 496: MAC Hacking Course (Chapter 6: C++ Output: New Lines)
+## Lesson 527: MAC Hacking Course (Chapter 6: C++ Output: New Lines)
 This lesson will teach c++ output: new lines with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-06-cpp-output-new-lines.md) to read the lesson and see the code.
 
-## Lesson 497: MAC Hacking Course (Chapter 7: C++ Comments (and Why They Leave No Trace))
+## Lesson 528: MAC Hacking Course (Chapter 7: C++ Comments (and Why They Leave No Trace))
 This lesson will teach c++ comments (and why they leave no trace) with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-07-cpp-comments.md) to read the lesson and see the code.
 
-## Lesson 498: MAC Hacking Course (Chapter 8: C++ Variables: Declare Variables)
+## Lesson 529: MAC Hacking Course (Chapter 8: C++ Variables: Declare Variables)
 This lesson will teach c++ variables: declare variables with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-08-cpp-variables-declare.md) to read the lesson and see the code.
 
-## Lesson 499: MAC Hacking Course (Chapter 9: C++ Variables: Multiple Variables)
+## Lesson 530: MAC Hacking Course (Chapter 9: C++ Variables: Multiple Variables)
 This lesson will teach c++ variables: multiple variables with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-09-cpp-variables-multiple.md) to read the lesson and see the code.
 
-## Lesson 500: MAC Hacking Course (Chapter 10: C++ Variables: Identifiers)
+## Lesson 531: MAC Hacking Course (Chapter 10: C++ Variables: Identifiers)
 This lesson will teach c++ variables: identifiers with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-10-cpp-variables-identifiers.md) to read the lesson and see the code.
 
-## Lesson 501: MAC Hacking Course (Chapter 11: C++ Variables: Constants)
+## Lesson 532: MAC Hacking Course (Chapter 11: C++ Variables: Constants)
 This lesson will teach c++ variables: constants with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-11-cpp-variables-constants.md) to read the lesson and see the code.
 
-## Lesson 502: MAC Hacking Course (Chapter 12: C++ Variables: Real-Life Examples)
+## Lesson 533: MAC Hacking Course (Chapter 12: C++ Variables: Real-Life Examples)
 This lesson will teach c++ variables: real-life examples with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-12-cpp-variables-real-life.md) to read the lesson and see the code.
 
-## Lesson 503: MAC Hacking Course (Chapter 13: C++ User Input)
+## Lesson 534: MAC Hacking Course (Chapter 13: C++ User Input)
 This lesson will teach c++ user input with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-13-cpp-user-input.md) to read the lesson and see the code.
 
-## Lesson 504: MAC Hacking Course (Chapter 14: C++ Data Types: Basic Data Types)
+## Lesson 535: MAC Hacking Course (Chapter 14: C++ Data Types: Basic Data Types)
 This lesson will teach c++ data types: basic data types with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-14-cpp-data-types-basic.md) to read the lesson and see the code.
 
-## Lesson 505: MAC Hacking Course (Chapter 15: C++ Data Types: Numbers)
+## Lesson 536: MAC Hacking Course (Chapter 15: C++ Data Types: Numbers)
 This lesson will teach c++ data types: numbers with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-15-cpp-data-types-numbers.md) to read the lesson and see the code.
 
-## Lesson 506: MAC Hacking Course (Chapter 16: C++ Data Types: Decimal Precision)
+## Lesson 537: MAC Hacking Course (Chapter 16: C++ Data Types: Decimal Precision)
 This lesson will teach c++ data types: decimal precision with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-16-cpp-data-types-decimal-precision.md) to read the lesson and see the code.
 
-## Lesson 507: MAC Hacking Course (Chapter 17: C++ Data Types: Booleans)
+## Lesson 538: MAC Hacking Course (Chapter 17: C++ Data Types: Booleans)
 This lesson will teach c++ data types: booleans with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-17-cpp-data-types-booleans.md) to read the lesson and see the code.
 
-## Lesson 508: MAC Hacking Course (Chapter 18: C++ Data Types: Characters)
+## Lesson 539: MAC Hacking Course (Chapter 18: C++ Data Types: Characters)
 This lesson will teach c++ data types: characters with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-18-cpp-data-types-characters.md) to read the lesson and see the code.
 
-## Lesson 509: MAC Hacking Course (Chapter 19: C++ Data Types: Strings)
+## Lesson 540: MAC Hacking Course (Chapter 19: C++ Data Types: Strings)
 This lesson will teach c++ data types: strings with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-19-cpp-data-types-strings.md) to read the lesson and see the code.
 
-## Lesson 510: MAC Hacking Course (Chapter 20: C++ Data Types: The auto Keyword)
+## Lesson 541: MAC Hacking Course (Chapter 20: C++ Data Types: The auto Keyword)
 This lesson will teach c++ data types: the auto keyword with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-20-cpp-data-types-auto.md) to read the lesson and see the code.
 
-## Lesson 511: MAC Hacking Course (Chapter 21: C++ Data Types: Real-Life Example)
+## Lesson 542: MAC Hacking Course (Chapter 21: C++ Data Types: Real-Life Example)
 This lesson will teach c++ data types: real-life example with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-21-cpp-data-types-real-life.md) to read the lesson and see the code.
 
-## Lesson 512: MAC Hacking Course (Chapter 22: C++ Operators: Operators)
+## Lesson 543: MAC Hacking Course (Chapter 22: C++ Operators: Operators)
 This lesson will teach c++ operators: operators with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-22-cpp-operators-operators.md) to read the lesson and see the code.
 
-## Lesson 513: MAC Hacking Course (Chapter 23: C++ Operators: Arithmetic)
+## Lesson 544: MAC Hacking Course (Chapter 23: C++ Operators: Arithmetic)
 This lesson will teach c++ operators: arithmetic with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-23-cpp-operators-arithmetic.md) to read the lesson and see the code.
 
-## Lesson 514: MAC Hacking Course (Chapter 24: C++ Operators: Assignment)
+## Lesson 545: MAC Hacking Course (Chapter 24: C++ Operators: Assignment)
 This lesson will teach c++ operators: assignment with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-24-cpp-operators-assignment.md) to read the lesson and see the code.
 
-## Lesson 515: MAC Hacking Course (Chapter 25: C++ Operators: Comparison)
+## Lesson 546: MAC Hacking Course (Chapter 25: C++ Operators: Comparison)
 This lesson will teach c++ operators: comparison with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-25-cpp-operators-comparison.md) to read the lesson and see the code.
 
-## Lesson 516: MAC Hacking Course (Chapter 26: C++ Operators: Logical)
+## Lesson 547: MAC Hacking Course (Chapter 26: C++ Operators: Logical)
 This lesson will teach c++ operators: logical with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-26-cpp-operators-logical.md) to read the lesson and see the code.
 
-## Lesson 517: MAC Hacking Course (Chapter 27: C++ Operators: Precedence)
+## Lesson 548: MAC Hacking Course (Chapter 27: C++ Operators: Precedence)
 This lesson will teach c++ operators: precedence with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-27-cpp-operators-precedence.md) to read the lesson and see the code.
 
-## Lesson 518: MAC Hacking Course (Chapter 28: C++ Type Conversion)
+## Lesson 549: MAC Hacking Course (Chapter 28: C++ Type Conversion)
 This lesson will teach c++ type conversion with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-28-cpp-type-conversion.md) to read the lesson and see the code.
 
-## Lesson 519: MAC Hacking Course (Chapter 29: C++ Strings: Strings Intro)
+## Lesson 550: MAC Hacking Course (Chapter 29: C++ Strings: Strings Intro)
 This lesson will teach c++ strings: strings intro with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-29-cpp-strings-intro.md) to read the lesson and see the code.
 
-## Lesson 520: MAC Hacking Course (Chapter 30: C++ Strings: Concatenation)
+## Lesson 551: MAC Hacking Course (Chapter 30: C++ Strings: Concatenation)
 This lesson will teach c++ strings: concatenation with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-30-cpp-strings-concatenation.md) to read the lesson and see the code.
 
-## Lesson 521: MAC Hacking Course (Chapter 31: C++ Strings: Numbers and Strings)
+## Lesson 552: MAC Hacking Course (Chapter 31: C++ Strings: Numbers and Strings)
 This lesson will teach c++ strings: numbers and strings with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-31-cpp-strings-numbers-and-strings.md) to read the lesson and see the code.
 
-## Lesson 522: MAC Hacking Course (Chapter 32: C++ Strings: String Length)
+## Lesson 553: MAC Hacking Course (Chapter 32: C++ Strings: String Length)
 This lesson will teach c++ strings: string length with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-32-cpp-strings-string-length.md) to read the lesson and see the code.
 
-## Lesson 523: MAC Hacking Course (Chapter 33: C++ Strings: Access Strings)
+## Lesson 554: MAC Hacking Course (Chapter 33: C++ Strings: Access Strings)
 This lesson will teach c++ strings: access strings with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-33-cpp-strings-access.md) to read the lesson and see the code.
 
-## Lesson 524: MAC Hacking Course (Chapter 34: C++ Strings: Special Characters)
+## Lesson 555: MAC Hacking Course (Chapter 34: C++ Strings: Special Characters)
 This lesson will teach c++ strings: special characters with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-34-cpp-strings-special-characters.md) to read the lesson and see the code.
 
-## Lesson 525: MAC Hacking Course (Chapter 35: C++ Strings: User Input Strings)
+## Lesson 556: MAC Hacking Course (Chapter 35: C++ Strings: User Input Strings)
 This lesson will teach c++ strings: user input strings with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-35-cpp-strings-user-input.md) to read the lesson and see the code.
 
-## Lesson 526: MAC Hacking Course (Chapter 36: C++ Strings: Omitting Namespace)
+## Lesson 557: MAC Hacking Course (Chapter 36: C++ Strings: Omitting Namespace)
 This lesson will teach c++ strings: omitting namespace with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-36-cpp-strings-omitting-namespace.md) to read the lesson and see the code.
 
-## Lesson 527: MAC Hacking Course (Chapter 37: C++ Strings: C-Style Strings)
+## Lesson 558: MAC Hacking Course (Chapter 37: C++ Strings: C-Style Strings)
 This lesson will teach c++ strings: c-style strings with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-37-cpp-strings-c-style-strings.md) to read the lesson and see the code.
 
-## Lesson 528: MAC Hacking Course (Chapter 38: C++ Strings: Convert Strings)
+## Lesson 559: MAC Hacking Course (Chapter 38: C++ Strings: Convert Strings)
 This lesson will teach c++ strings: convert strings with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-38-cpp-strings-convert-strings.md) to read the lesson and see the code.
 
-## Lesson 529: MAC Hacking Course (Chapter 39: C++ Math)
+## Lesson 560: MAC Hacking Course (Chapter 39: C++ Math)
 This lesson will teach c++ math with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-39-cpp-math.md) to read the lesson and see the code.
 
-## Lesson 530: MAC Hacking Course (Chapter 40: C++ Booleans: Boolean Values)
+## Lesson 561: MAC Hacking Course (Chapter 40: C++ Booleans: Boolean Values)
 This lesson will teach c++ booleans: boolean values with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-40-cpp-booleans-values.md) to read the lesson and see the code.
 
-## Lesson 531: MAC Hacking Course (Chapter 41: C++ Booleans: Boolean Expressions)
+## Lesson 562: MAC Hacking Course (Chapter 41: C++ Booleans: Boolean Expressions)
 This lesson will teach c++ booleans: boolean expressions with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-41-cpp-booleans-expressions.md) to read the lesson and see the code.
 
-## Lesson 532: MAC Hacking Course (Chapter 42: C++ Booleans: Real-Life Example)
+## Lesson 563: MAC Hacking Course (Chapter 42: C++ Booleans: Real-Life Example)
 This lesson will teach c++ booleans: real-life example with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-42-cpp-booleans-real-life.md) to read the lesson and see the code.
 
-## Lesson 533: MAC Hacking Course (Chapter 43: C++ If...Else: if)
+## Lesson 564: MAC Hacking Course (Chapter 43: C++ If...Else: if)
 This lesson will teach c++ if...else: if with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-43-cpp-if-else-if.md) to read the lesson and see the code.
 
-## Lesson 534: MAC Hacking Course (Chapter 44: C++ If...Else: else)
+## Lesson 565: MAC Hacking Course (Chapter 44: C++ If...Else: else)
 This lesson will teach c++ if...else: else with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-44-cpp-if-else-else.md) to read the lesson and see the code.
 
-## Lesson 535: MAC Hacking Course (Chapter 45: C++ If...Else: else if)
+## Lesson 566: MAC Hacking Course (Chapter 45: C++ If...Else: else if)
 This lesson will teach c++ if...else: else if with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-45-cpp-if-else-else-if.md) to read the lesson and see the code.
 
-## Lesson 536: MAC Hacking Course (Chapter 46: C++ If...Else: Short hand if..else)
+## Lesson 567: MAC Hacking Course (Chapter 46: C++ If...Else: Short hand if..else)
 This lesson will teach c++ if...else: short hand if..else with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-46-cpp-if-else-short-hand.md) to read the lesson and see the code.
 
-## Lesson 537: MAC Hacking Course (Chapter 47: C++ If...Else: Nested if)
+## Lesson 568: MAC Hacking Course (Chapter 47: C++ If...Else: Nested if)
 This lesson will teach c++ if...else: nested if with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-47-cpp-if-else-nested.md) to read the lesson and see the code.
 
-## Lesson 538: MAC Hacking Course (Chapter 48: C++ If...Else: Logical Operators)
+## Lesson 569: MAC Hacking Course (Chapter 48: C++ If...Else: Logical Operators)
 This lesson will teach c++ if...else: logical operators with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-48-cpp-if-else-logical.md) to read the lesson and see the code.
 
-## Lesson 539: MAC Hacking Course (Chapter 49: C++ If...Else: Real-Life Examples)
+## Lesson 570: MAC Hacking Course (Chapter 49: C++ If...Else: Real-Life Examples)
 This lesson will teach c++ if...else: real-life examples with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-49-cpp-if-else-real-life.md) to read the lesson and see the code.
 
-## Lesson 540: MAC Hacking Course (Chapter 50: C++ Switch)
+## Lesson 571: MAC Hacking Course (Chapter 50: C++ Switch)
 This lesson will teach c++ switch with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-50-cpp-switch.md) to read the lesson and see the code.
 
-## Lesson 541: MAC Hacking Course (Chapter 51: C++ While Loop: While Loop)
+## Lesson 572: MAC Hacking Course (Chapter 51: C++ While Loop: While Loop)
 This lesson will teach c++ while loop: while loop with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-51-cpp-while-loop-while.md) to read the lesson and see the code.
 
-## Lesson 542: MAC Hacking Course (Chapter 52: C++ While Loop: Do/While Loop)
+## Lesson 573: MAC Hacking Course (Chapter 52: C++ While Loop: Do/While Loop)
 This lesson will teach c++ while loop: do/while loop with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-52-cpp-while-loop-do-while.md) to read the lesson and see the code.
 
-## Lesson 543: MAC Hacking Course (Chapter 53: C++ While Loop: Real-Life Examples)
+## Lesson 574: MAC Hacking Course (Chapter 53: C++ While Loop: Real-Life Examples)
 This lesson will teach c++ while loop: real-life examples with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-53-cpp-while-loop-real-life.md) to read the lesson and see the code.
 
-## Lesson 544: MAC Hacking Course (Chapter 54: C++ For Loop: For Loop)
+## Lesson 575: MAC Hacking Course (Chapter 54: C++ For Loop: For Loop)
 This lesson will teach c++ for loop: for loop with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-54-cpp-for-loop-for.md) to read the lesson and see the code.
 
-## Lesson 545: MAC Hacking Course (Chapter 55: C++ For Loop: Nested Loops)
+## Lesson 576: MAC Hacking Course (Chapter 55: C++ For Loop: Nested Loops)
 This lesson will teach c++ for loop: nested loops with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-55-cpp-for-loop-nested.md) to read the lesson and see the code.
 
-## Lesson 546: MAC Hacking Course (Chapter 56: C++ For Loop: The foreach Loop)
+## Lesson 577: MAC Hacking Course (Chapter 56: C++ For Loop: The foreach Loop)
 This lesson will teach c++ for loop: the foreach loop with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-56-cpp-for-loop-foreach.md) to read the lesson and see the code.
 
-## Lesson 547: MAC Hacking Course (Chapter 57: C++ For Loop: Real-Life Examples)
+## Lesson 578: MAC Hacking Course (Chapter 57: C++ For Loop: Real-Life Examples)
 This lesson will teach c++ for loop: real-life examples with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-57-cpp-for-loop-real-life.md) to read the lesson and see the code.
 
-## Lesson 548: MAC Hacking Course (Chapter 58: C++ Break/Continue)
+## Lesson 579: MAC Hacking Course (Chapter 58: C++ Break/Continue)
 This lesson will teach c++ break/continue with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-58-cpp-break-continue.md) to read the lesson and see the code.
 
-## Lesson 549: MAC Hacking Course (Chapter 59: C++ Arrays: Arrays)
+## Lesson 580: MAC Hacking Course (Chapter 59: C++ Arrays: Arrays)
 This lesson will teach c++ arrays: arrays with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-59-cpp-arrays-arrays.md) to read the lesson and see the code.
 
-## Lesson 550: MAC Hacking Course (Chapter 60: C++ Arrays: Arrays and Loops)
+## Lesson 581: MAC Hacking Course (Chapter 60: C++ Arrays: Arrays and Loops)
 This lesson will teach c++ arrays: arrays and loops with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-60-cpp-arrays-loops.md) to read the lesson and see the code.
 
-## Lesson 551: MAC Hacking Course (Chapter 61: C++ Arrays: Omit Array Size)
+## Lesson 582: MAC Hacking Course (Chapter 61: C++ Arrays: Omit Array Size)
 This lesson will teach c++ arrays: omit array size with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-61-cpp-arrays-omit-size.md) to read the lesson and see the code.
 
-## Lesson 552: MAC Hacking Course (Chapter 62: C++ Arrays: Get Array Size)
+## Lesson 583: MAC Hacking Course (Chapter 62: C++ Arrays: Get Array Size)
 This lesson will teach c++ arrays: get array size with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-62-cpp-arrays-size.md) to read the lesson and see the code.
 
-## Lesson 553: MAC Hacking Course (Chapter 63: C++ Arrays: Real-Life Example)
+## Lesson 584: MAC Hacking Course (Chapter 63: C++ Arrays: Real-Life Example)
 This lesson will teach c++ arrays: real-life example with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-63-cpp-arrays-real-life.md) to read the lesson and see the code.
 
-## Lesson 554: MAC Hacking Course (Chapter 64: C++ Arrays: Multidimensional Arrays)
+## Lesson 585: MAC Hacking Course (Chapter 64: C++ Arrays: Multidimensional Arrays)
 This lesson will teach c++ arrays: multidimensional arrays with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-64-cpp-arrays-multidimensional.md) to read the lesson and see the code.
 
-## Lesson 555: MAC Hacking Course (Chapter 65: C++ Structures)
+## Lesson 586: MAC Hacking Course (Chapter 65: C++ Structures)
 This lesson will teach c++ structures with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-65-cpp-structures.md) to read the lesson and see the code.
 
-## Lesson 556: MAC Hacking Course (Chapter 66: C++ Enums)
+## Lesson 587: MAC Hacking Course (Chapter 66: C++ Enums)
 This lesson will teach c++ enums with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-66-cpp-enums.md) to read the lesson and see the code.
 
-## Lesson 557: MAC Hacking Course (Chapter 67: C++ References: Create References)
+## Lesson 588: MAC Hacking Course (Chapter 67: C++ References: Create References)
 This lesson will teach c++ references: create references with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-67-cpp-references-create.md) to read the lesson and see the code.
 
-## Lesson 558: MAC Hacking Course (Chapter 68: C++ References: Memory Address)
+## Lesson 589: MAC Hacking Course (Chapter 68: C++ References: Memory Address)
 This lesson will teach c++ references: memory address with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-68-cpp-references-memory-address.md) to read the lesson and see the code.
 
-## Lesson 559: MAC Hacking Course (Chapter 69: C++ Pointers: Create Pointers)
+## Lesson 590: MAC Hacking Course (Chapter 69: C++ Pointers: Create Pointers)
 This lesson will teach c++ pointers: create pointers with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-69-cpp-pointers-create.md) to read the lesson and see the code.
 
-## Lesson 560: MAC Hacking Course (Chapter 70: C++ Pointers: Dereferencing)
+## Lesson 591: MAC Hacking Course (Chapter 70: C++ Pointers: Dereferencing)
 This lesson will teach c++ pointers: dereferencing with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-70-cpp-pointers-dereferencing.md) to read the lesson and see the code.
 
-## Lesson 561: MAC Hacking Course (Chapter 71: C++ Pointers: Modify Pointers)
+## Lesson 592: MAC Hacking Course (Chapter 71: C++ Pointers: Modify Pointers)
 This lesson will teach c++ pointers: modify pointers with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-71-cpp-pointers-modify.md) to read the lesson and see the code.
 
-## Lesson 562: MAC Hacking Course (Chapter 72: C++ Memory Management: Memory Management)
+## Lesson 593: MAC Hacking Course (Chapter 72: C++ Memory Management: Memory Management)
 This lesson will teach c++ memory management: memory management with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-72-cpp-memory-management.md) to read the lesson and see the code.
 
-## Lesson 563: MAC Hacking Course (Chapter 73: C++ Memory Management: new and delete)
+## Lesson 594: MAC Hacking Course (Chapter 73: C++ Memory Management: new and delete)
 This lesson will teach c++ memory management: new and delete with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-73-cpp-memory-new-delete.md) to read the lesson and see the code.
 
-## Lesson 564: MAC Hacking Course (Chapter 74: C++ Memory Management: Smart Pointers)
+## Lesson 595: MAC Hacking Course (Chapter 74: C++ Memory Management: Smart Pointers)
 This lesson will teach c++ memory management: smart pointers with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-74-cpp-memory-smart-pointers.md) to read the lesson and see the code.
 
-## Lesson 565: MAC Hacking Course (Chapter 75: C++ Functions)
+## Lesson 596: MAC Hacking Course (Chapter 75: C++ Functions)
 This lesson will teach c++ functions with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-75-cpp-functions.md) to read the lesson and see the code.
 
-## Lesson 566: MAC Hacking Course (Chapter 76: C++ Function Parameters: Parameters/Arguments)
+## Lesson 597: MAC Hacking Course (Chapter 76: C++ Function Parameters: Parameters/Arguments)
 This lesson will teach c++ function parameters: parameters/arguments with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-76-cpp-function-parameters-arguments.md) to read the lesson and see the code.
 
-## Lesson 567: MAC Hacking Course (Chapter 77: C++ Function Parameters: Default Parameter)
+## Lesson 598: MAC Hacking Course (Chapter 77: C++ Function Parameters: Default Parameter)
 This lesson will teach c++ function parameters: default parameter with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-77-cpp-function-default-parameter.md) to read the lesson and see the code.
 
-## Lesson 568: MAC Hacking Course (Chapter 78: C++ Function Parameters: Multiple Parameters)
+## Lesson 599: MAC Hacking Course (Chapter 78: C++ Function Parameters: Multiple Parameters)
 This lesson will teach c++ function parameters: multiple parameters with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-78-cpp-function-multiple-parameters.md) to read the lesson and see the code.
 
-## Lesson 569: MAC Hacking Course (Chapter 79: C++ Function Parameters: Return Values)
+## Lesson 600: MAC Hacking Course (Chapter 79: C++ Function Parameters: Return Values)
 This lesson will teach c++ function parameters: return values with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-79-cpp-function-return-values.md) to read the lesson and see the code.
 
-## Lesson 570: MAC Hacking Course (Chapter 80: C++ Function Parameters: Pass By Reference)
+## Lesson 601: MAC Hacking Course (Chapter 80: C++ Function Parameters: Pass By Reference)
 This lesson will teach c++ function parameters: pass by reference with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-80-cpp-function-pass-by-reference.md) to read the lesson and see the code.
 
-## Lesson 571: MAC Hacking Course (Chapter 81: C++ Function Parameters: Pass Arrays)
+## Lesson 602: MAC Hacking Course (Chapter 81: C++ Function Parameters: Pass Arrays)
 This lesson will teach c++ function parameters: pass arrays with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-81-cpp-function-pass-arrays.md) to read the lesson and see the code.
 
-## Lesson 572: MAC Hacking Course (Chapter 82: C++ Function Parameters: Pass Structures)
+## Lesson 603: MAC Hacking Course (Chapter 82: C++ Function Parameters: Pass Structures)
 This lesson will teach c++ function parameters: pass structures with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-82-cpp-function-pass-structures.md) to read the lesson and see the code.
 
-## Lesson 573: MAC Hacking Course (Chapter 83: C++ Function Parameters: Real-Life Example)
+## Lesson 604: MAC Hacking Course (Chapter 83: C++ Function Parameters: Real-Life Example)
 This lesson will teach c++ function parameters: real-life example with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-83-cpp-function-real-life.md) to read the lesson and see the code.
 
-## Lesson 574: MAC Hacking Course (Chapter 84: C++ Function Overloading)
+## Lesson 605: MAC Hacking Course (Chapter 84: C++ Function Overloading)
 This lesson will teach c++ function overloading with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-84-cpp-function-overloading.md) to read the lesson and see the code.
 
-## Lesson 575: MAC Hacking Course (Chapter 85: C++ Scope)
+## Lesson 606: MAC Hacking Course (Chapter 85: C++ Scope)
 This lesson will teach c++ scope with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-85-cpp-scope.md) to read the lesson and see the code.
 
-## Lesson 576: MAC Hacking Course (Chapter 86: C++ Recursion)
+## Lesson 607: MAC Hacking Course (Chapter 86: C++ Recursion)
 This lesson will teach c++ recursion with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-86-cpp-recursion.md) to read the lesson and see the code.
 
-## Lesson 577: MAC Hacking Course (Chapter 87: C++ Lambda)
+## Lesson 608: MAC Hacking Course (Chapter 87: C++ Lambda)
 This lesson will teach c++ lambda with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-87-cpp-lambda.md) to read the lesson and see the code.
 
-## Lesson 578: MAC Hacking Course (Chapter 88: C++ OOP)
+## Lesson 609: MAC Hacking Course (Chapter 88: C++ OOP)
 This lesson will teach c++ oop with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-88-cpp-oop.md) to read the lesson and see the code.
 
-## Lesson 579: MAC Hacking Course (Chapter 89: C++ Classes/Objects)
+## Lesson 610: MAC Hacking Course (Chapter 89: C++ Classes/Objects)
 This lesson will teach c++ classes/objects with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-89-cpp-classes-objects.md) to read the lesson and see the code.
 
-## Lesson 580: MAC Hacking Course (Chapter 90: C++ Class Methods)
+## Lesson 611: MAC Hacking Course (Chapter 90: C++ Class Methods)
 This lesson will teach c++ class methods with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-90-cpp-class-methods.md) to read the lesson and see the code.
 
-## Lesson 581: MAC Hacking Course (Chapter 91: C++ Constructors: Constructors)
+## Lesson 612: MAC Hacking Course (Chapter 91: C++ Constructors: Constructors)
 This lesson will teach c++ constructors: constructors with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-91-cpp-constructors.md) to read the lesson and see the code.
 
-## Lesson 582: MAC Hacking Course (Chapter 92: C++ Constructors: Constructor Overloading)
+## Lesson 613: MAC Hacking Course (Chapter 92: C++ Constructors: Constructor Overloading)
 This lesson will teach c++ constructors: constructor overloading with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-92-cpp-constructor-overloading.md) to read the lesson and see the code.
 
-## Lesson 583: MAC Hacking Course (Chapter 93: C++ Destructors)
+## Lesson 614: MAC Hacking Course (Chapter 93: C++ Destructors)
 This lesson will teach c++ destructors with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-93-cpp-destructors.md) to read the lesson and see the code.
 
-## Lesson 584: MAC Hacking Course (Chapter 94: C++ The this Pointer)
+## Lesson 615: MAC Hacking Course (Chapter 94: C++ The this Pointer)
 This lesson will teach c++ the this pointer with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-94-cpp-this-pointer.md) to read the lesson and see the code.
 
-## Lesson 585: MAC Hacking Course (Chapter 95: C++ Access Specifiers)
+## Lesson 616: MAC Hacking Course (Chapter 95: C++ Access Specifiers)
 This lesson will teach c++ access specifiers with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-95-cpp-access-specifiers.md) to read the lesson and see the code.
 
-## Lesson 586: MAC Hacking Course (Chapter 96: C++ Encapsulation)
+## Lesson 617: MAC Hacking Course (Chapter 96: C++ Encapsulation)
 This lesson will teach c++ encapsulation with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-96-cpp-encapsulation.md) to read the lesson and see the code.
 
-## Lesson 587: MAC Hacking Course (Chapter 97: C++ Friend Functions)
+## Lesson 618: MAC Hacking Course (Chapter 97: C++ Friend Functions)
 This lesson will teach c++ friend functions with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-97-cpp-friend-functions.md) to read the lesson and see the code.
 
-## Lesson 588: MAC Hacking Course (Chapter 98: C++ Inheritance: Inheritance)
+## Lesson 619: MAC Hacking Course (Chapter 98: C++ Inheritance: Inheritance)
 This lesson will teach c++ inheritance: inheritance with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-98-cpp-inheritance.md) to read the lesson and see the code.
 
-## Lesson 589: MAC Hacking Course (Chapter 99: C++ Inheritance: Multilevel Inheritance)
+## Lesson 620: MAC Hacking Course (Chapter 99: C++ Inheritance: Multilevel Inheritance)
 This lesson will teach c++ inheritance: multilevel inheritance with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-99-cpp-multilevel-inheritance.md) to read the lesson and see the code.
 
-## Lesson 590: MAC Hacking Course (Chapter 100: C++ Inheritance: Multiple Inheritance)
+## Lesson 621: MAC Hacking Course (Chapter 100: C++ Inheritance: Multiple Inheritance)
 This lesson will teach c++ inheritance: multiple inheritance with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-100-cpp-multiple-inheritance.md) to read the lesson and see the code.
 
-## Lesson 591: MAC Hacking Course (Chapter 101: C++ Inheritance: Access Specifiers)
+## Lesson 622: MAC Hacking Course (Chapter 101: C++ Inheritance: Access Specifiers)
 This lesson will teach c++ inheritance: access specifiers with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-101-cpp-inheritance-access.md) to read the lesson and see the code.
 
-## Lesson 592: MAC Hacking Course (Chapter 102: C++ Polymorphism: Polymorphism)
+## Lesson 623: MAC Hacking Course (Chapter 102: C++ Polymorphism: Polymorphism)
 This lesson will teach c++ polymorphism: polymorphism with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-102-cpp-polymorphism.md) to read the lesson and see the code.
 
-## Lesson 593: MAC Hacking Course (Chapter 103: C++ Polymorphism: Virtual Functions)
+## Lesson 624: MAC Hacking Course (Chapter 103: C++ Polymorphism: Virtual Functions)
 This lesson will teach c++ polymorphism: virtual functions with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-103-cpp-virtual-functions.md) to read the lesson and see the code.
 
-## Lesson 594: MAC Hacking Course (Chapter 104: C++ Polymorphism: Abstract Classes)
+## Lesson 625: MAC Hacking Course (Chapter 104: C++ Polymorphism: Abstract Classes)
 This lesson will teach c++ polymorphism: abstract classes with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-104-cpp-abstract-classes.md) to read the lesson and see the code.
 
-## Lesson 595: MAC Hacking Course (Chapter 105: C++ Operator Overload)
+## Lesson 626: MAC Hacking Course (Chapter 105: C++ Operator Overload)
 This lesson will teach c++ operator overload with LLDB and Ghidra reverse engineering exercises.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-105-cpp-operator-overload.md) to read the lesson and see the code.
 
-## Lesson 596: MAC Hacking Course (Final Chapter: Reverse Engineering the Top-Down Game)
+## Lesson 627: MAC Hacking Course (Final Chapter: Reverse Engineering the Top-Down Game)
 This lesson will teach reverse engineering the top-down game and applying clean invincibility with LLDB and Ghidra.
 
 -> Click [HERE](https://github.com/mytechnotalent/MAC-Hacking/blob/main/CHAPTERS/chapter-106-final-game.md) to read the lesson and see the code.
@@ -3242,447 +3401,447 @@ This lesson will teach reverse engineering the top-down game and applying clean 
 
 # Atari Development Course
 
-## Lesson 597: Atari Development Course (Setup: Build Your Atari 2600 Lab)
+## Lesson 628: Atari Development Course (Setup: Build Your Atari 2600 Lab)
 This lesson will teach installing and verifying DASM, Stella, and Make, then building the first ROM.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
 
-## Lesson 598: Atari Development Course (Preamble 1: What Is an Atari 2600?)
+## Lesson 629: Atari Development Course (Preamble 1: What Is an Atari 2600?)
 This lesson will teach understand the three chips inside the console, the 4K memory map, and why the 2600 has no frame buffer.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-01-what-is-a-2600.md) to read the lesson and see the code.
 
-## Lesson 599: Atari Development Course (Preamble 2: The 6507 CPU)
+## Lesson 630: Atari Development Course (Preamble 2: The 6507 CPU)
 This lesson will teach know the registers, flags, addressing modes, and cycle counts of the 6507 well enough to read any line of 6502 assembly in this book.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-02-the-6507-cpu.md) to read the lesson and see the code.
 
-## Lesson 600: Atari Development Course (Preamble 3: The 6532 RIOT)
+## Lesson 631: Atari Development Course (Preamble 3: The 6532 RIOT)
 This lesson will teach know the 6532's three gifts - 128 bytes of RAM, the interval timer, and the switch ports - well enough to read every `TIM64T` and `SWCHA` in the game.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-03-the-6532-riot.md) to read the lesson and see the code.
 
-## Lesson 601: Atari Development Course (Preamble 4: The TIA)
+## Lesson 632: Atari Development Course (Preamble 4: The TIA)
 This lesson will teach know the TIA's objects - playfield, players, missiles, ball - and its senses - color, collision, sound, input - as the one chip that turns registers into a picture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-04-the-tia.md) to read the lesson and see the code.
 
-## Lesson 602: Atari Development Course (Preamble 5: Binary and Hexadecimal)
+## Lesson 633: Atari Development Course (Preamble 5: Binary and Hexadecimal)
 This lesson will teach read and write bits, bytes, binary, and hexadecimal fluently - the 2600's only two languages for numbers.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-05-binary-and-hexadecimal.md) to read the lesson and see the code.
 
-## Lesson 603: Atari Development Course (Preamble 6: The Memory Map)
+## Lesson 634: Atari Development Course (Preamble 6: The Memory Map)
 This lesson will teach know the 2600's 8K address space - what lives at every address the game touches, and why the TIA's registers repeat.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-06-the-memory-map.md) to read the lesson and see the code.
 
-## Lesson 604: Atari Development Course (Preamble 7: The TV Signal)
+## Lesson 635: Atari Development Course (Preamble 7: The TV Signal)
 This lesson will teach know the NTSC picture's arithmetic - 228 clocks, 76 cycles, 262 lines - and where VSYNC, VBLANK, the picture, and overscan fall in it.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-07-the-tv-signal.md) to read the lesson and see the code.
 
-## Lesson 605: Atari Development Course (Preamble 8: DASM)
+## Lesson 636: Atari Development Course (Preamble 8: DASM)
 This lesson will teach know the assembler the whole book builds with - its directives, labels, and the way a source file becomes a 4K cartridge.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-08-dasm.md) to read the lesson and see the code.
 
-## Lesson 606: Atari Development Course (Preamble 9: The Template)
+## Lesson 637: Atari Development Course (Preamble 9: The Template)
 This lesson will teach know the standard 2600 starting file - `processor 6502`, `vcs.h`, `macro.h`, and `CLEAN_START` - that every example ROM in the book begins from.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-09-the-template.md) to read the lesson and see the code.
 
-## Lesson 607: Atari Development Course (Preamble 10: The Frame Loop)
+## Lesson 638: Atari Development Course (Preamble 10: The Frame Loop)
 This lesson will teach know the game's outermost loop - `NextFrame` - and the four regions it drives, line by line.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-10-the-frame-loop.md) to read the lesson and see the code.
 
-## Lesson 608: Atari Development Course (Preamble 11: WSYNC)
+## Lesson 639: Atari Development Course (Preamble 11: WSYNC)
 This lesson will teach know the one register that gives the CPU a clock - what writing `WSYNC` does, when the CPU wakes, and how the 76-cycle budget follows.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-11-wsync.md) to read the lesson and see the code.
 
-## Lesson 609: Atari Development Course (Preamble 12: The Kernel)
+## Lesson 640: Atari Development Course (Preamble 12: The Kernel)
 This lesson will teach know what a kernel is, why the 2600 demands one, and the two-line habit that makes the game's kernel possible.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-12-the-kernel.md) to read the lesson and see the code.
 
-## Lesson 610: Atari Development Course (Preamble 13: Stella)
+## Lesson 641: Atari Development Course (Preamble 13: Stella)
 This lesson will teach know the emulator the whole book runs on - launching a ROM, the debugger, and the way this book proves its timing claims.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-13-stella.md) to read the lesson and see the code.
 
-## Lesson 611: Atari Development Course (Preamble 14: Color)
+## Lesson 642: Atari Development Course (Preamble 14: Color)
 This lesson will teach know the TIA's color byte - 16 hues, 8 luminances, 128 colors - and the four registers that spend it.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-14-color.md) to read the lesson and see the code.
 
-## Lesson 612: Atari Development Course (Preamble 15: Playfield Basics)
+## Lesson 643: Atari Development Course (Preamble 15: Playfield Basics)
 This lesson will teach know the playfield - its three pattern registers, its 20 bits, and the CTRLPF switches that shape it.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-15-playfield-basics.md) to read the lesson and see the code.
 
-## Lesson 613: Atari Development Course (Preamble 16: Player Basics)
+## Lesson 644: Atari Development Course (Preamble 16: Player Basics)
 This lesson will teach know the player objects - `GRP0` and `GRP1` - how their eight bits become eight pixels, and how color, size, and copies shape them.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-16-player-basics.md) to read the lesson and see the code.
 
-## Lesson 614: Atari Development Course (Preamble 17: Missiles and the Ball)
+## Lesson 645: Atari Development Course (Preamble 17: Missiles and the Ball)
 This lesson will teach know the TIA's one-bit objects - the two missiles and the ball - and the width and color rules the game's shot and bomb follow.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-17-missiles-and-the-ball.md) to read the lesson and see the code.
 
-## Lesson 615: Atari Development Course (Preamble 18: Horizontal Positioning)
+## Lesson 646: Atari Development Course (Preamble 18: Horizontal Positioning)
 This lesson will teach know how a 2600 object lands at a column - the reset strobes, the fine-motion registers, and the `HMOVE` that applies them.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-18-horizontal-positioning.md) to read the lesson and see the code.
 
-## Lesson 616: Atari Development Course (Preamble 19: Collisions)
+## Lesson 647: Atari Development Course (Preamble 19: Collisions)
 This lesson will teach know the TIA's fifteen collision latches, how they are read, and why the game tests coordinates instead.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-19-collisions.md) to read the lesson and see the code.
 
-## Lesson 617: Atari Development Course (Preamble 20: Sound)
+## Lesson 648: Atari Development Course (Preamble 20: Sound)
 This lesson will teach know the TIA's two audio circuits - the three registers that drive each, and how the game's four sounds are configured.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-20-sound.md) to read the lesson and see the code.
 
-## Lesson 618: Atari Development Course (Preamble 21: Input)
+## Lesson 649: Atari Development Course (Preamble 21: Input)
 This lesson will teach know the console's two input paths - the joysticks through `SWCHA`, the buttons through `INPT4`/`INPT5` - and the one byte the game condenses them into.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-21-input.md) to read the lesson and see the code.
 
-## Lesson 619: Atari Development Course (Preamble 22: The Timer)
+## Lesson 650: Atari Development Course (Preamble 22: The Timer)
 This lesson will teach know the RIOT's interval timer - the four scales, the read-back, and the two windows the game frames its picture with.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-22-the-timer.md) to read the lesson and see the code.
 
-## Lesson 620: Atari Development Course (Preamble 23: The Stack)
+## Lesson 651: Atari Development Course (Preamble 23: The Stack)
 This lesson will teach know the 6502's stack - how `JSR` and `RTS` use it, what a push costs, and where it lives on the 2600.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-23-the-stack.md) to read the lesson and see the code.
 
-## Lesson 621: Atari Development Course (Preamble 24: Branches)
+## Lesson 652: Atari Development Course (Preamble 24: Branches)
 This lesson will teach know all eight branch instructions, which flags each tests, and what a taken branch costs in the kernel.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-24-branches.md) to read the lesson and see the code.
 
-## Lesson 622: Atari Development Course (Preamble 25: Arithmetic)
+## Lesson 653: Atari Development Course (Preamble 25: Arithmetic)
 This lesson will teach know the 6502's arithmetic - `ADC` and `SBC`, the carry and borrow, the counters, and the decimal mode that runs the score.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-25-arithmetic.md) to read the lesson and see the code.
 
-## Lesson 623: Atari Development Course (Preamble 26: Logic)
+## Lesson 654: Atari Development Course (Preamble 26: Logic)
 This lesson will teach know the 6502's bit logic - `AND`, `ORA`, `EOR`, and `BIT` - the four tools behind every mask, merge, and toggle in the game.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-26-logic.md) to read the lesson and see the code.
 
-## Lesson 624: Atari Development Course (Preamble 27: Shifts and Rotates)
+## Lesson 655: Atari Development Course (Preamble 27: Shifts and Rotates)
 This lesson will teach know the 6502's four bit-movers - `ASL`, `LSR`, `ROL`, `ROR` - and the game's three shift-powered tricks.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-27-shifts-and-rotates.md) to read the lesson and see the code.
 
-## Lesson 625: Atari Development Course (Preamble 28: Indexed Addressing)
+## Lesson 656: Atari Development Course (Preamble 28: Indexed Addressing)
 This lesson will teach know the 6502's indexed forms - `n,X`, `n,Y`, and `(n),Y` - and why the kernel's sprite reads use the indirect one.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-28-indexed-addressing.md) to read the lesson and see the code.
 
-## Lesson 626: Atari Development Course (Preamble 29: Tables)
+## Lesson 657: Atari Development Course (Preamble 29: Tables)
 This lesson will teach know the 2600's favorite data structure - the lookup table - and the three table families the game's data is made of.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-29-tables.md) to read the lesson and see the code.
 
-## Lesson 627: Atari Development Course (Preamble 30: Macros)
+## Lesson 658: Atari Development Course (Preamble 30: Macros)
 This lesson will teach know what a DASM macro is, which ones the game uses, and how to read a macro call as the instructions it expands into.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-30-macros.md) to read the lesson and see the code.
 
-## Lesson 628: Atari Development Course (Preamble 31: The Build)
+## Lesson 659: Atari Development Course (Preamble 31: The Build)
 This lesson will teach know the build the whole book repeats - the Makefile, the symbol dump, the ROM size, and the verification loop.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-31-the-build.md) to read the lesson and see the code.
 
-## Lesson 629: Atari Development Course (Preamble 32: Checkpoint: First ROM)
+## Lesson 660: Atari Development Course (Preamble 32: Checkpoint: First ROM)
 This lesson will teach prove the foundations in one act - build the book's first ROM and confirm it is a complete, 262-line frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/preamble-32-checkpoint-first-rom.md) to read the lesson and see the code.
 
-## Lesson 630: Atari Development Course (Chapter 1: Your First ROM)
+## Lesson 661: Atari Development Course (Chapter 1: Your First ROM)
 This lesson will teach build a complete, 262-line Atari 2600 ROM that fills the screen with one solid color.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-01-first-rom.md) to read the lesson and see the code.
 
-## Lesson 631: Atari Development Course (Chapter 2: The Frame)
+## Lesson 662: Atari Development Course (Chapter 2: The Frame)
 This lesson will teach prove that you control the frame by changing the background color halfway down the screen.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-02-the-frame.md) to read the lesson and see the code.
 
-## Lesson 632: Atari Development Course (Chapter 3: The Playfield)
+## Lesson 663: Atari Development Course (Chapter 3: The Playfield)
 This lesson will teach draw the first piece of the picture - a green stripe on the blue background - using the 20-bit playfield register.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-03-playfield.md) to read the lesson and see the code.
 
-## Lesson 633: Atari Development Course (Chapter 4: CTRLPF)
+## Lesson 664: Atari Development Course (Chapter 4: CTRLPF)
 This lesson will teach control the playfield's five switches - reflect, score mode, priority, and ball size - and use score mode to color each half of the screen differently.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-04-ctrlf.md) to read the lesson and see the code.
 
-## Lesson 634: Atari Development Course (Chapter 5: The First Sprite)
+## Lesson 665: Atari Development Course (Chapter 5: The First Sprite)
 This lesson will teach draw the first player sprite - a four-pixel block - and understand why it appears where it does.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-05-first-sprite.md) to read the lesson and see the code.
 
-## Lesson 635: Atari Development Course (Chapter 6: RESP0)
+## Lesson 666: Atari Development Course (Chapter 6: RESP0)
 This lesson will teach put the sprite exactly where you want it, using the player's position counter and the `RESP0` reset strobe.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-06-resp0.md) to read the lesson and see the code.
 
-## Lesson 636: Atari Development Course (Chapter 7: HMP0 and HMOVE)
+## Lesson 667: Atari Development Course (Chapter 7: HMP0 and HMOVE)
 This lesson will teach move the sprite three pixels left of its coarse position, using the horizontal motion register and the `HMOVE` strobe.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-07-hmp0-hmove.md) to read the lesson and see the code.
 
-## Lesson 637: Atari Development Course (Chapter 8: SetObjectXPos)
+## Lesson 668: Atari Development Course (Chapter 8: SetObjectXPos)
 This lesson will teach replace the hand-rolled positioning with the game's real routine - `SetObjectXPos` - which turns any X position into a coarse reset plus a fine motion value.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-08-setobjectxpos.md) to read the lesson and see the code.
 
-## Lesson 638: Atari Development Course (Chapter 9: The Two-Line Habit)
+## Lesson 669: Atari Development Course (Chapter 9: The Two-Line Habit)
 This lesson will teach update the TIA every two scanlines instead of every line, and add the game's first RAM variable to make it possible.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-09-two-line-habit.md) to read the lesson and see the code.
 
-## Lesson 639: Atari Development Course (Chapter 10: VDELP0)
+## Lesson 670: Atari Development Course (Chapter 10: VDELP0)
 This lesson will teach recover single-line vertical motion with the vertical delay register, using the game's real ship graphic drawn row by row.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-10-vdelp0.md) to read the lesson and see the code.
 
-## Lesson 640: Atari Development Course (Chapter 11: NUSIZ0)
+## Lesson 671: Atari Development Course (Chapter 11: NUSIZ0)
 This lesson will teach draw three copies of the ship per scanline, using the number-size register `NUSIZ0`.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-11-nusiz0.md) to read the lesson and see the code.
 
-## Lesson 641: Atari Development Course (Chapter 12: The HUD Idea)
+## Lesson 672: Atari Development Course (Chapter 12: The HUD Idea)
 This lesson will teach reserve the top of the screen for a HUD and draw the lives bars on its right side, using the playfield.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-12-hud-idea.md) to read the lesson and see the code.
 
-## Lesson 642: Atari Development Course (Chapter 13: DrawHudLine)
+## Lesson 673: Atari Development Course (Chapter 13: DrawHudLine)
 This lesson will teach replace the simplified HUD with the game's real pieces - the precomputed HUD arrays, `PrepareHud`, and `DrawHudLine` verbatim.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-13-drawhudline.md) to read the lesson and see the code.
 
-## Lesson 643: Atari Development Course (Chapter 14: The Digits Table)
+## Lesson 674: Atari Development Course (Chapter 14: The Digits Table)
 This lesson will teach draw the score on the left half of the HUD, using the game's digit table and BCD score bytes.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-14-digits-table.md) to read the lesson and see the code.
 
-## Lesson 644: Atari Development Course (Chapter 15: Rev4)
+## Lesson 675: Atari Development Course (Chapter 15: Rev4)
 This lesson will teach draw the hundreds digit with `PF0`, and learn why it needs its own bit-reversal table.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-15-rev4.md) to read the lesson and see the code.
 
-## Lesson 645: Atari Development Course (Chapter 16: PrepareHud)
+## Lesson 676: Atari Development Course (Chapter 16: PrepareHud)
 This lesson will teach assemble the complete `PrepareHud` routine, verbatim from the finished game, and trace the whole HUD pipeline from score bytes to screen.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-16-preparehud.md) to read the lesson and see the code.
 
-## Lesson 646: Atari Development Course (Chapter 17: The Playfield Bands)
+## Lesson 677: Atari Development Course (Chapter 17: The Playfield Bands)
 This lesson will teach replace the hardcoded stripe with the game's data-driven playfield: bands of pattern and color, loaded through a level pointer.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-17-playfield-bands.md) to read the lesson and see the code.
 
-## Lesson 647: Atari Development Course (Chapter 18: The Band Loop)
+## Lesson 678: Atari Development Course (Chapter 18: The Band Loop)
 This lesson will teach draw every band in the kernel - each for its row count, with its own pattern and color - using the game's band state machine.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-18-band-loop.md) to read the lesson and see the code.
 
-## Lesson 648: Atari Development Course (Chapter 19: The Player Window)
+## Lesson 679: Atari Development Course (Chapter 19: The Player Window)
 This lesson will teach draw the ship only inside its own eight-row window, using a pointer to the sprite data and the game's row test.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-19-player-window.md) to read the lesson and see the code.
 
-## Lesson 649: Atari Development Course (Chapter 20: The Enemy Sprite)
+## Lesson 680: Atari Development Course (Chapter 20: The Enemy Sprite)
 This lesson will teach draw the enemy with `GRP1`, using the enemy's own row window and pointer, so both players appear on screen at once.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-20-enemy-sprite.md) to read the lesson and see the code.
 
-## Lesson 650: Atari Development Course (Chapter 21: SelectSprites)
+## Lesson 681: Atari Development Course (Chapter 21: SelectSprites)
 This lesson will teach build the game's real `SelectSprites` routine, which picks the ship, the explosion frames, or a blank for each player every frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-21-selectsprites.md) to read the lesson and see the code.
 
-## Lesson 651: Atari Development Course (Chapter 22: The Shot)
+## Lesson 682: Atari Development Course (Chapter 22: The Shot)
 This lesson will teach draw the player's missile and move it up the screen three rows per frame with the game's `UpdateShot` routine.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-22-the-shot.md) to read the lesson and see the code.
 
-## Lesson 652: Atari Development Course (Chapter 23: The Fire Button)
+## Lesson 683: Atari Development Course (Chapter 23: The Fire Button)
 This lesson will teach read the fire button and launch the shot on demand with the game's `ReadInput` and `UpdateFire` routines.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-23-the-fire-button.md) to read the lesson and see the code.
 
-## Lesson 653: Atari Development Course (Chapter 24: The Joystick)
+## Lesson 684: Atari Development Course (Chapter 24: The Joystick)
 This lesson will teach move the ship left and right with the joystick using the game's `UpdatePlayer` routine.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-24-the-joystick.md) to read the lesson and see the code.
 
-## Lesson 654: Atari Development Course (Chapter 25: The Enemy Position)
+## Lesson 685: Atari Development Course (Chapter 25: The Enemy Position)
 This lesson will teach give the enemy its own horizontal position, placed by the vertical blank through `SetObjectXPos`.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-25-the-enemy-position.md) to read the lesson and see the code.
 
-## Lesson 655: Atari Development Course (Chapter 26: UpdateRandom)
+## Lesson 686: Atari Development Course (Chapter 26: UpdateRandom)
 This lesson will teach build the game's random generator - an 8-bit linear-feedback shift register that steps once per frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-26-updaterandom.md) to read the lesson and see the code.
 
-## Lesson 656: Atari Development Course (Chapter 27: The 84 Enemy Types)
+## Lesson 687: Atari Development Course (Chapter 27: The 84 Enemy Types)
 This lesson will teach replace the single enemy sprite with the game's table of 84 enemy types and select one by its index.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-27-the-84-enemy-types.md) to read the lesson and see the code.
 
-## Lesson 657: Atari Development Course (Chapter 28: SpawnEnemy)
+## Lesson 688: Atari Development Course (Chapter 28: SpawnEnemy)
 This lesson will teach spawn the enemy at a computed position with a computed type, using the game's `SpawnEnemy` and `SpawnWave` routines.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-28-spawnenemy.md) to read the lesson and see the code.
 
-## Lesson 658: Atari Development Course (Chapter 29: CheckEnemyHit)
+## Lesson 689: Atari Development Course (Chapter 29: CheckEnemyHit)
 This lesson will teach detect a shot hit with a distance test, score it in BCD, blow up the enemy, and spawn the next one.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-29-checkenemyhit.md) to read the lesson and see the code.
 
-## Lesson 659: Atari Development Course (Chapter 30: UpdateEnemies)
+## Lesson 690: Atari Development Course (Chapter 30: UpdateEnemies)
 This lesson will teach make the enemy move - weaving across the screen, dropping bombs, and exploding when it reaches the ground.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-30-updateenemies.md) to read the lesson and see the code.
 
-## Lesson 660: Atari Development Course (Chapter 31: The Bomb)
+## Lesson 691: Atari Development Course (Chapter 31: The Bomb)
 This lesson will teach draw and move the enemy's bomb, and let it kill the player - explosion, life lost, respawn.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-31-the-bomb.md) to read the lesson and see the code.
 
-## Lesson 661: Atari Development Course (Chapter 32: The Game Over State)
+## Lesson 692: Atari Development Course (Chapter 32: The Game Over State)
 This lesson will teach close the game's life cycle - the start gate, game over, and fire-to-restart - with the game's `Initialize`, `GameOverInput`, and `VerticalBlank` routines.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-32-game-over.md) to read the lesson and see the code.
 
-## Lesson 662: Atari Development Course (Chapter 33: The Shot Sound)
+## Lesson 693: Atari Development Course (Chapter 33: The Shot Sound)
 This lesson will teach give the shot a voice - the game's `PlayPlayerShotSound` and the `UpdateSound` tick that advances every sound.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-33-the-shot-sound.md) to read the lesson and see the code.
 
-## Lesson 663: Atari Development Course (Chapter 34: The Explosion and Bomb Sounds)
+## Lesson 694: Atari Development Course (Chapter 34: The Explosion and Bomb Sounds)
 This lesson will teach complete the game's voice - the player explosion, the enemy explosion, and the bomb drop - and wire them into the events that cause them.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-34-explosion-bomb-sounds.md) to read the lesson and see the code.
 
-## Lesson 664: Atari Development Course (Chapter 35: The Finished Frame)
+## Lesson 695: Atari Development Course (Chapter 35: The Finished Frame)
 This lesson will teach finish the frame - convert the visible picture into the game's `VisibleFrame` subroutine and adopt the game's 37/29 line budget.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-35-the-finished-frame.md) to read the lesson and see the code.
 
-## Lesson 665: Atari Development Course (Final Chapter: The Complete Game)
+## Lesson 696: Atari Development Course (Final Chapter: The Complete Game)
 This lesson will teach assembling the whole game in its own order and proving the result byte-identical to the shipped 4K cartridge.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/chapter-36-the-complete-game.md) to read the lesson and see the code.
 
-## Lesson 666: Atari Development Course (Appendix 01: The 6502 Instruction Dictionary)
+## Lesson 697: Atari Development Course (Appendix 01: The 6502 Instruction Dictionary)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-01-instruction-dictionary.md) to read the lesson and see the code.
 
-## Lesson 667: Atari Development Course (Appendix 02: Addressing Modes)
+## Lesson 698: Atari Development Course (Appendix 02: Addressing Modes)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-02-addressing-modes.md) to read the lesson and see the code.
 
-## Lesson 668: Atari Development Course (Appendix 03: The TIA Register Map)
+## Lesson 699: Atari Development Course (Appendix 03: The TIA Register Map)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-03-tia-register-map.md) to read the lesson and see the code.
 
-## Lesson 669: Atari Development Course (Appendix 04: The RIOT Register Map)
+## Lesson 700: Atari Development Course (Appendix 04: The RIOT Register Map)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-04-riot-register-map.md) to read the lesson and see the code.
 
-## Lesson 670: Atari Development Course (Appendix 05: The NTSC Palette)
+## Lesson 701: Atari Development Course (Appendix 05: The NTSC Palette)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-05-ntsc-palette.md) to read the lesson and see the code.
 
-## Lesson 671: Atari Development Course (Appendix 06: Timing Tables)
+## Lesson 702: Atari Development Course (Appendix 06: Timing Tables)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-06-timing-tables.md) to read the lesson and see the code.
 
-## Lesson 672: Atari Development Course (Appendix 07: The Sprite Format)
+## Lesson 703: Atari Development Course (Appendix 07: The Sprite Format)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-07-sprite-format.md) to read the lesson and see the code.
 
-## Lesson 673: Atari Development Course (Appendix 08: The Playfield Format)
+## Lesson 704: Atari Development Course (Appendix 08: The Playfield Format)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-08-playfield-format.md) to read the lesson and see the code.
 
-## Lesson 674: Atari Development Course (Appendix 09: Sound Recipes)
+## Lesson 705: Atari Development Course (Appendix 09: Sound Recipes)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-09-sound-recipes.md) to read the lesson and see the code.
 
-## Lesson 675: Atari Development Course (Appendix 10: Debugging)
+## Lesson 706: Atari Development Course (Appendix 10: Debugging)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-10-debugging.md) to read the lesson and see the code.
 
-## Lesson 676: Atari Development Course (Appendix 11: Troubleshooting)
+## Lesson 707: Atari Development Course (Appendix 11: Troubleshooting)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-11-troubleshooting.md) to read the lesson and see the code.
 
-## Lesson 677: Atari Development Course (Appendix 12: The ROM Budget)
+## Lesson 708: Atari Development Course (Appendix 12: The ROM Budget)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-12-rom-budget.md) to read the lesson and see the code.
 
-## Lesson 678: Atari Development Course (Appendix 13: Code Style)
+## Lesson 709: Atari Development Course (Appendix 13: Code Style)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-13-code-style.md) to read the lesson and see the code.
 
-## Lesson 679: Atari Development Course (Appendix 14: Glossary)
+## Lesson 710: Atari Development Course (Appendix 14: Glossary)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-14-glossary.md) to read the lesson and see the code.
 
-## Lesson 680: Atari Development Course (Appendix 15: Sources)
+## Lesson 711: Atari Development Course (Appendix 15: Sources)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-15-sources.md) to read the lesson and see the code.
 
-## Lesson 681: Atari Development Course (Appendix 16: Cheat Sheet)
+## Lesson 712: Atari Development Course (Appendix 16: Cheat Sheet)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-16-cheat-sheet.md) to read the lesson and see the code.
 
-## Lesson 682: Atari Development Course (Appendix 17: Exercises Index)
+## Lesson 713: Atari Development Course (Appendix 17: Exercises Index)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-17-exercises-index.md) to read the lesson and see the code.
 
-## Lesson 683: Atari Development Course (Appendix 18: Chapter Index)
+## Lesson 714: Atari Development Course (Appendix 18: Chapter Index)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-18-chapter-index.md) to read the lesson and see the code.
 
-## Lesson 684: Atari Development Course (Appendix 19: The Follow-On)
+## Lesson 715: Atari Development Course (Appendix 19: The Follow-On)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-19-the-follow-on.md) to read the lesson and see the code.
 
-## Lesson 685: Atari Development Course (Appendix 20: Credits)
+## Lesson 716: Atari Development Course (Appendix 20: Credits)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Development/blob/main/CHAPTERS/appendix-20-credits.md) to read the lesson and see the code.
@@ -3691,1501 +3850,1845 @@ This lesson will teach the Atari 2600 reference material for the course.
 
 # Atari Hacking Course
 
-## Lesson 686: Atari Hacking Course (Setup: Install Ghidra, Stella, and Python)
+## Lesson 717: Atari Hacking Course (Setup: Install Ghidra, Stella, and Python)
 This lesson will teach install and verify the tools, confirm the reference ROM, and run the book's first verification.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
 
-## Lesson 687: Atari Hacking Course (Preamble 1: What Is an Atari 2600?)
+## Lesson 718: Atari Hacking Course (Preamble 1: What Is an Atari 2600?)
 This lesson will teach know the three chips and the address space well enough to read a disassembly without guessing.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-01-what-is-a-2600.md) to read the lesson and see the code.
 
-## Lesson 688: Atari Hacking Course (Preamble 2: The 6507)
+## Lesson 719: Atari Hacking Course (Preamble 2: The 6507)
 This lesson will teach read 6502 machine code in a disassembler and know what each field of a listing means.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-02-the-6507.md) to read the lesson and see the code.
 
-## Lesson 689: Atari Hacking Course (Preamble 3: The TIA and RIOT)
+## Lesson 720: Atari Hacking Course (Preamble 3: The TIA and RIOT)
 This lesson will teach recognize the hardware registers that appear in SimpleInvaders' disassembly and know what each access tells you about the code.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-03-the-tia-and-riot.md) to read the lesson and see the code.
 
-## Lesson 690: Atari Hacking Course (Preamble 4: The ROM Image)
+## Lesson 721: Atari Hacking Course (Preamble 4: The ROM Image)
 This lesson will teach treat a `.bin` file as an address space, not a mystery, and never patch the wrong byte.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-04-the-rom-image.md) to read the lesson and see the code.
 
-## Lesson 691: Atari Hacking Course (Preamble 5: Ghidra)
+## Lesson 722: Atari Hacking Course (Preamble 5: Ghidra)
 This lesson will teach import the ROM into Ghidra, disassemble it as 6502, name what you find, and export the result from the command line.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-05-ghidra.md) to read the lesson and see the code.
 
-## Lesson 692: Atari Hacking Course (Preamble 6: Stella)
+## Lesson 723: Atari Hacking Course (Preamble 6: Stella)
 This lesson will teach use Stella's debugger to test every static claim against the running machine.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-06-stella.md) to read the lesson and see the code.
 
-## Lesson 693: Atari Hacking Course (Preamble 7: The Reverse-Engineering Method)
+## Lesson 724: Atari Hacking Course (Preamble 7: The Reverse-Engineering Method)
 This lesson will teach turn "I think this routine does X" into evidence you can show another person.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-07-reverse-engineering-method.md) to read the lesson and see the code.
 
-## Lesson 694: Atari Hacking Course (Preamble 8: Patching Discipline)
+## Lesson 725: Atari Hacking Course (Preamble 8: Patching Discipline)
 This lesson will teach make every hack small, checked, and reproducible.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-08-patching-discipline.md) to read the lesson and see the code.
 
-## Lesson 695: Atari Hacking Course (Preamble 9: The Tools of the Book)
+## Lesson 726: Atari Hacking Course (Preamble 9: The Tools of the Book)
 This lesson will teach know where everything lives and how to rebuild every artifact.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/preamble-09-tools-of-the-book.md) to read the lesson and see the code.
 
-## Lesson 696: Atari Hacking Course (Chapter 1: First Look at the ROM)
+## Lesson 727: Atari Hacking Course (Chapter 1: First Look at the ROM)
 This lesson will teach open the unknown 4K image, find its entry point, draw the first map of code and data, and import it into Ghidra.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-01-first-look.md) to read the lesson and see the code.
 
-## Lesson 697: Atari Hacking Course (Chapter 2: The Frame)
+## Lesson 728: Atari Hacking Course (Chapter 2: The Frame)
 This lesson will teach recover the five routines that own the 262-line frame and prove the boundary between them from the machine code.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-02-the-frame.md) to read the lesson and see the code.
 
-## Lesson 698: Atari Hacking Course (Chapter 3: Naming the Routines)
+## Lesson 729: Atari Hacking Course (Chapter 3: Naming the Routines)
 This lesson will teach recover all 28 functions, give each a defensible name, and apply the labels inside Ghidra.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-03-naming-the-routines.md) to read the lesson and see the code.
 
-## Lesson 699: Atari Hacking Course (Chapter 4: The RAM Map)
+## Lesson 730: Atari Hacking Course (Chapter 4: The RAM Map)
 This lesson will teach map every variable SimpleInvaders keeps in `$80-$F4` from instruction operands alone, and prove where the stack can live safely.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-04-the-ram-map.md) to read the lesson and see the code.
 
-## Lesson 700: Atari Hacking Course (Chapter 5: The Code/Data Boundary)
+## Lesson 731: Atari Hacking Course (Chapter 5: The Code/Data Boundary)
 This lesson will teach separate data from code at `$F6FC` and identify every table, sprite record, pointer, and pad byte in the cartridge.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-05-the-code-data-boundary.md) to read the lesson and see the code.
 
-## Lesson 701: Atari Hacking Course (Chapter 6: The Player Path)
+## Lesson 732: Atari Hacking Course (Chapter 6: The Player Path)
 This lesson will teach read the input, movement, shot, and scoring routines from the disassembly and connect each instruction to a variable in the RAM map.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-06-the-player-path.md) to read the lesson and see the code.
 
-## Lesson 702: Atari Hacking Course (Chapter 7: The Enemy and Game State Path)
+## Lesson 733: Atari Hacking Course (Chapter 7: The Enemy and Game State Path)
 This lesson will teach recover the game state machine, the random generator, the enemy spawn and movement, the bomb, the lives mechanic, and the sound timers.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-07-the-enemy-and-game-state-path.md) to read the lesson and see the code.
 
-## Lesson 703: Atari Hacking Course (Chapter 8: The Screen Path)
+## Lesson 734: Atari Hacking Course (Chapter 8: The Screen Path)
 This lesson will teach read the routines that turn state into a picture: vertical blank preparation, sprite selection, HUD preparation, object positioning, and the visible kernel.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-08-the-screen-path.md) to read the lesson and see the code.
 
-## Lesson 704: Atari Hacking Course (Chapter 9: The Recovered Analysis)
+## Lesson 735: Atari Hacking Course (Chapter 9: The Recovered Analysis)
 This lesson will teach make the whole recovery reproducible from the command line, understand every output the recovery script writes, and prepare the symbol file that Stella and the patch chapters will use.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-09-the-recovered-analysis.md) to read the lesson and see the code.
 
-## Lesson 705: Atari Hacking Course (Chapter 10: Hack 01: Infinite Lives)
+## Lesson 736: Atari Hacking Course (Chapter 10: Hack 01: Infinite Lives)
 This lesson will teach find the single instruction that removes a life, erase it safely, and prove the new behavior in Stella.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-10-hack-01-infinite-lives.md) to read the lesson and see the code.
 
-## Lesson 706: Atari Hacking Course (Chapter 11: Hack 02: Invincible)
+## Lesson 737: Atari Hacking Course (Chapter 11: Hack 02: Invincible)
 This lesson will teach stop the bomb collision call instead of stopping the life decrement, and understand the difference between the two hacks.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-11-hack-02-invincible.md) to read the lesson and see the code.
 
-## Lesson 707: Atari Hacking Course (Chapter 12: Hack 03: One-Life Run)
+## Lesson 738: Atari Hacking Course (Chapter 12: Hack 03: One-Life Run)
 This lesson will teach change a single immediate byte in `Initialize`, prove the HUD handles it, and learn why values above three do not.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-12-hack-03-one-life-run.md) to read the lesson and see the code.
 
-## Lesson 708: Atari Hacking Course (Chapter 13: Hack 04: Auto-Fire)
+## Lesson 739: Atari Hacking Course (Chapter 13: Hack 04: Auto-Fire)
 This lesson will teach erase the fire-button test in `UpdateFire` so the ship fires whenever the shot slot is free.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-13-hack-04-auto-fire.md) to read the lesson and see the code.
 
-## Lesson 709: Atari Hacking Course (Chapter 14: Hack 05: Laser Shield)
+## Lesson 740: Atari Hacking Course (Chapter 14: Hack 05: Laser Shield)
 This lesson will teach remove both gates in `UpdateFire` and understand the resulting pinned shot as a shield near the ship.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-14-hack-05-laser-shield.md) to read the lesson and see the code.
 
-## Lesson 710: Atari Hacking Course (Chapter 15: Hack 06: Hyper Shot)
+## Lesson 741: Atari Hacking Course (Chapter 15: Hack 06: Hyper Shot)
 This lesson will teach make the shot climb 8 rows per frame instead of 3, and adjust the top-row guard so the faster step never underflows.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-15-hack-06-hyper-shot.md) to read the lesson and see the code.
 
-## Lesson 711: Atari Hacking Course (Chapter 16: Hack 07: Sniper Shot)
+## Lesson 742: Atari Hacking Course (Chapter 16: Hack 07: Sniper Shot)
 This lesson will teach widen the horizontal hit test in `CheckEnemyHit` from ten pixels to the full 8-bit range, leaving only the vertical window in charge of hits.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-16-hack-07-sniper-shot.md) to read the lesson and see the code.
 
-## Lesson 712: Atari Hacking Course (Chapter 17: Hack 08: Score x10)
+## Lesson 743: Atari Hacking Course (Chapter 17: Hack 08: Score x10)
 This lesson will teach change the one BCD add that scores a kill so each hit awards ten points instead of one.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-17-hack-08-score-x10.md) to read the lesson and see the code.
 
-## Lesson 713: Atari Hacking Course (Chapter 18: Hack 09: Frozen Enemies)
+## Lesson 744: Atari Hacking Course (Chapter 18: Hack 09: Frozen Enemies)
 This lesson will teach remove the per-frame enemy update call and document every consequence of skipping a whole routine.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-18-hack-09-frozen-enemies.md) to read the lesson and see the code.
 
-## Lesson 714: Atari Hacking Course (Chapter 19: Hack 10: No Bombs)
+## Lesson 745: Atari Hacking Course (Chapter 19: Hack 10: No Bombs)
 This lesson will teach keep the enemies moving but stop them from ever releasing a bomb, by editing the bomb-drop branch instead of the whole update.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-19-hack-10-no-bombs.md) to read the lesson and see the code.
 
-## Lesson 715: Atari Hacking Course (Chapter 20: Hack 11: Blue Ship)
+## Lesson 746: Atari Hacking Course (Chapter 20: Hack 11: Blue Ship)
 This lesson will teach make your first data patch: change the player ship color byte in its 9-byte sprite record and understand the NTSC color encoding.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-20-hack-11-blue-ship.md) to read the lesson and see the code.
 
-## Lesson 716: Atari Hacking Course (Chapter 21: Hack 12: Neon Arena)
+## Lesson 747: Atari Hacking Course (Chapter 21: Hack 12: Neon Arena)
 This lesson will teach edit the level table to build a new arena with a blue background, a cyan line, a green grid, and an orange ground.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-21-hack-12-neon-arena.md) to read the lesson and see the code.
 
-## Lesson 717: Atari Hacking Course (Chapter 22: Capstone: The Deluxe Edition)
+## Lesson 748: Atari Hacking Course (Chapter 22: Capstone: The Deluxe Edition)
 This lesson will teach compose the individual hacks into a final Deluxe ROM, rebuild every hack from the reference binary, and close the book with a verification checklist.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/chapter-22-capstone-deluxe.md) to read the lesson and see the code.
 
-## Lesson 718: Atari Hacking Course (Appendix 01: Ghidra Reference)
+## Lesson 749: Atari Hacking Course (Appendix 01: Ghidra Reference)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-01-ghidra-reference.md) to read the lesson and see the code.
 
-## Lesson 719: Atari Hacking Course (Appendix 02: Stella Reference)
+## Lesson 750: Atari Hacking Course (Appendix 02: Stella Reference)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-02-stella-reference.md) to read the lesson and see the code.
 
-## Lesson 720: Atari Hacking Course (Appendix 03: The Function Map)
+## Lesson 751: Atari Hacking Course (Appendix 03: The Function Map)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-03-function-map.md) to read the lesson and see the code.
 
-## Lesson 721: Atari Hacking Course (Appendix 04: The RAM Map)
+## Lesson 752: Atari Hacking Course (Appendix 04: The RAM Map)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-04-ram-map.md) to read the lesson and see the code.
 
-## Lesson 722: Atari Hacking Course (Appendix 05: The Data Map)
+## Lesson 753: Atari Hacking Course (Appendix 05: The Data Map)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-05-data-map.md) to read the lesson and see the code.
 
-## Lesson 723: Atari Hacking Course (Appendix 06: Undocumented Opcodes)
+## Lesson 754: Atari Hacking Course (Appendix 06: Undocumented Opcodes)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-06-undocumented-opcodes.md) to read the lesson and see the code.
 
-## Lesson 724: Atari Hacking Course (Appendix 07: Patch Reference)
+## Lesson 755: Atari Hacking Course (Appendix 07: Patch Reference)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-07-patch-reference.md) to read the lesson and see the code.
 
-## Lesson 725: Atari Hacking Course (Appendix 08: Opcode Cheat Sheet)
+## Lesson 756: Atari Hacking Course (Appendix 08: Opcode Cheat Sheet)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-08-opcode-cheat-sheet.md) to read the lesson and see the code.
 
-## Lesson 726: Atari Hacking Course (Appendix 09: Glossary)
+## Lesson 757: Atari Hacking Course (Appendix 09: Glossary)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-09-glossary.md) to read the lesson and see the code.
 
-## Lesson 727: Atari Hacking Course (Appendix 10: Sources)
+## Lesson 758: Atari Hacking Course (Appendix 10: Sources)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-10-sources.md) to read the lesson and see the code.
 
-## Lesson 728: Atari Hacking Course (Appendix 11: Troubleshooting)
+## Lesson 759: Atari Hacking Course (Appendix 11: Troubleshooting)
 This lesson will teach the Atari 2600 reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/Atari-Hacking/blob/main/CHAPTERS/appendix-11-troubleshooting.md) to read the lesson and see the code.
 
 <br>
 
+# Hacking Atari C Course
+
+## Lesson 760: Hacking Atari C Course (Week 1: Chapter 1: Hello, Atari C)
+This lesson will teach say what a computer does, in one sentence, name the three chips of the Atari 2600 and their jobs, install all tools, and build a cartridge, start it, and change it.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK01/WEEK01.md) to read the lesson and see the code.
+
+## Lesson 761: Hacking Atari C Course (Week 2: Chapter 2: One step after the other)
+This lesson will teach say where a C program starts, explain what brackets and semicolons are for, stop a program in the debugger, and run a program line by line, and see what changes.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK02/WEEK02.md) to read the lesson and see the code.
+
+## Lesson 762: Hacking Atari C Course (Week 3: Chapter 3: Boxes with names)
+This lesson will teach say what a variable is and where it lives, read a line such as `static unsigned char g_lives;`, copy one variable into another, and name the registers A, X and Y.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK03/WEEK03.md) to read the lesson and see the code.
+
+## Lesson 763: Hacking Atari C Course (Week 4: Chapter 4: Counting like a computer)
+This lesson will teach read a binary number, say why a byte ends at 255, turn hex numbers into normal ones, and find a number in the debugger again.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK04/WEEK04.md) to read the lesson and see the code.
+
+## Lesson 764: Hacking Atari C Course (Week 5: Chapter 5: Plus and minus)
+This lesson will teach change a variable with `+` and `-`, use the short forms `+=`, `-=`, `++` and `--`, say what happens at 255 and at 0, and see how the chip adds.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK05/WEEK05.md) to read the lesson and see the code.
+
+## Lesson 765: Hacking Atari C Course (Week 6: Chapter 6: Big numbers and cold numbers)
+This lesson will teach pick the right type for a number, take a big number apart into two bytes, explain how a byte can hold a number below zero, and say what a second byte costs.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK06/WEEK06.md) to read the lesson and see the code.
+
+## Lesson 766: Hacking Atari C Course (Week 7: Chapter 7: Asking questions)
+This lesson will teach make a program choose with `if` and `else`, compare two numbers, put several lines into one block, and turn a question around in a finished cartridge.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK07/WEEK07.md) to read the lesson and see the code.
+
+## Lesson 767: Hacking Atari C Course (Week 8: Chapter 8: And, or, not)
+This lesson will teach put questions together with `&&`, `||` and `!`, choose one of three ways with `else if`, read a long question aloud, and move a door in a finished cartridge.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK08/WEEK08.md) to read the lesson and see the code.
+
+## Lesson 768: Hacking Atari C Course (Week 9: Chapter 9: Again and again)
+This lesson will teach repeat lines with `for`, repeat as long as something is true with `while`, say how many rounds a loop does, and find out why a loop does not stop.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK09/WEEK09.md) to read the lesson and see the code.
+
+## Lesson 769: Hacking Atari C Course (Week 10: Chapter 10: Eight switches)
+This lesson will teach set, clear and test one bit, say what a mask is, multiply and divide by 2, 4 and 8 with shifts, and tell `&` from `&&`.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK10/WEEK10.md) to read the lesson and see the code.
+
+## Lesson 770: Hacking Atari C Course (Week 11: Chapter 11: Many numbers, one name)
+This lesson will teach make a table and read from it, say what `const` changes, walk through a table with a loop, and explain why writing past the end is dangerous.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK11/WEEK11.md) to read the lesson and see the code.
+
+## Lesson 771: Hacking Atari C Course (Week 12: Chapter 12: Your own commands)
+This lesson will teach write a function and call it, give it a number, and get one back, say what `void` means, and explain how the chip finds its way back.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK12/WEEK12.md) to read the lesson and see the code.
+
+## Lesson 772: Hacking Atari C Course (Week 13: Chapter 13: More than one file)
+This lesson will teach split a program into two C files, write a header, tell the messages of the compiler from those of the linker, and say what `static` hides.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK13/WEEK13.md) to read the lesson and see the code.
+
+## Lesson 773: Hacking Atari C Course (Week 14: Chapter 14: What the compiler makes)
+This lesson will teach say how many cycles fit into one line of the TV, measure a piece of C with the timer, choose the fast way to write something, and doubt a measurement.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK14/WEEK14.md) to read the lesson and see the code.
+
+## Lesson 774: Hacking Atari C Course (Week 15: Chapter 15: The heartbeat of the TV)
+This lesson will teach say what a scanline and a frame are, name the four parts of a frame, explain why every frame needs 262 lines, and read the main loop that every game in this course has.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK15/WEEK15.md) to read the lesson and see the code.
+
+## Lesson 775: Hacking Atari C Course (Week 16: Chapter 16: A rainbow)
+This lesson will teach give every line of the screen a color of its own, let a picture move with the time, and say how many cycles one line of C may take.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK16/WEEK16.md) to read the lesson and see the code.
+
+## Lesson 776: Hacking Atari C Course (Week 17: Chapter 17: Walls of blocks)
+This lesson will teach say what the playfield is, turn a row of blocks into three bytes, draw walls from tables in the ROM, and explain what the mirror does.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK17/WEEK17.md) to read the lesson and see the code.
+
+## Lesson 777: Hacking Atari C Course (Week 18: Chapter 18: A picture that can move)
+This lesson will teach turn a drawing with 8 times 8 pixels into eight bytes, draw a sprite row by row, say what the TIA calls a player, and change the size and the color of a sprite.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK18/WEEK18.md) to read the lesson and see the code.
+
+## Lesson 778: Hacking Atari C Course (Week 19: Chapter 19: To the right column)
+This lesson will teach explain why a sprite is placed with time, say what the rough and the fine move are, call a function that is written in assembly, and move a sprite across the screen.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK19/WEEK19.md) to read the lesson and see the code.
+
+## Lesson 779: Hacking Atari C Course (Week 20: Chapter 20: The joystick)
+This lesson will teach read the four directions of the joystick, explain why a pushed direction is a 0, move a sprite in all four directions, and stop it at the edges of the screen.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK20/WEEK20.md) to read the lesson and see the code.
+
+## Lesson 780: Hacking Atari C Course (Week 21: Chapter 21: Digits)
+This lesson will teach find the right eight bytes for a digit, explain why the bottom row comes first, and count seconds with the frames.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK21/WEEK21.md) to read the lesson and see the code.
+
+## Lesson 781: Hacking Atari C Course (Week 22: Chapter 22: Six in a row)
+This lesson will teach explain how two sprites can show six digits, say what nusiz0 can do besides the size, read an address as two bytes, and use the banner like a tool.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK22/WEEK22.md) to read the lesson and see the code.
+
+## Lesson 782: Hacking Atari C Course (Week 23: Chapter 23: Words)
+This lesson will teach write a word with numbers, add a word to the program, use the loop with `do` and `while`, and explain why small functions are good.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK23/WEEK23.md) to read the lesson and see the code.
+
+## Lesson 783: Hacking Atari C Course (Week 24: Chapter 24: Dice)
+This lesson will teach explain why a computer has no real chance, say how a shift register makes a chain of numbers, get a random number from 1 to 6, and read the button.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK24/WEEK24.md) to read the lesson and see the code.
+
+## Lesson 784: Hacking Atari C Course (Week 25: Chapter 25: Points)
+This lesson will teach say why a normal number is bad for a score, read a decimal byte such as 0x25, add points with a carry, and notice the moment in which a button goes down.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK25/WEEK25.md) to read the lesson and see the code.
+
+## Lesson 785: Hacking Atari C Course (Week 26: Chapter 26: Sounds)
+This lesson will teach name the three registers of a voice, describe a sound with four numbers, explain how a tone can rise, and make a sound of your own.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK26/WEEK26.md) to read the lesson and see the code.
+
+## Lesson 786: Hacking Atari C Course (Week 27: Chapter 27: A song)
+This lesson will teach write a melody as numbers, say what a beat is, explain what the end mark is for, and play a song and an effect at the same time.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK27/WEEK27.md) to read the lesson and see the code.
+
+## Lesson 787: Hacking Atari C Course (Week 28: Chapter 28: A Title and an End)
+This lesson will teach plan a game before you write it, draw several screens with one function, explain why the button must sleep for a second, and make a word blink without a counter of its own.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK28/WEEK28.md) to read the lesson and see the code.
+
+## Lesson 788: Hacking Atari C Course (Week 29: Chapter 29: The Sky and the Ground)
+This lesson will teach explain what a kernel is, divide a screen into lanes, count the cycles of one scanline, and say what happens in which part of a frame.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK29/WEEK29.md) to read the lesson and see the code.
+
+## Lesson 789: Hacking Atari C Course (Week 30: Chapter 30: Stars and Rocks)
+This lesson will teach show more things than the TIA has sprites, keep one number for each lane in a table, store seven answers in one byte, and spread long work over several frames.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK30/WEEK30.md) to read the lesson and see the code.
+
+## Lesson 790: Hacking Atari C Course (Week 31: Chapter 31: The Sky Moves)
+This lesson will teach move something slower than one pixel in a frame, notice when a byte goes over 255, move left and right with the same code, and bring things back on the other side.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK31/WEEK31.md) to read the lesson and see the code.
+
+## Lesson 791: Hacking Atari C Course (Week 32: Chapter 32: Hop!)
+This lesson will teach move the catcher in both directions, stop it at the edges, make its legs move, and turn a held joystick into single hops.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK32/WEEK32.md) to read the lesson and see the code.
+
+## Lesson 792: Hacking Atari C Course (Week 33: Chapter 33: Catch and Crash)
+This lesson will teach ask the TIA if two sprites touch, decide what a touch means, show a hit before the game goes on, and lead the player from the title to the end and back.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK33/WEEK33.md) to read the lesson and see the code.
+
+## Lesson 793: Hacking Atari C Course (Week 34: Chapter 34: Star Catch)
+This lesson will teach make a game harder step by step, describe levels with tables, test a game to its end, and give your cartridge to a friend.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK34/WEEK34.md) to read the lesson and see the code.
+
+## Lesson 794: Hacking Atari C Course (Week 35: Chapter 35: A Maze from Numbers)
+This lesson will teach draw a maze on squared paper and turn it into bytes, explain what a cell is, say why the right half costs nothing, and show another part of a table with one number.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK35/WEEK35.md) to read the lesson and see the code.
+
+## Lesson 795: Hacking Atari C Course (Week 36: Chapter 36: The Runner)
+This lesson will teach store a direction as a number from 0 to 3, move with two small tables, mirror a sprite with one bit, and explain why the kernel works one line ahead.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK36/WEEK36.md) to read the lesson and see the code.
+
+## Lesson 796: Hacking Atari C Course (Week 37: Chapter 37: Walls That Stop You)
+This lesson will teach find the cell in which somebody stands, look up a wall in the bytes of the maze, explain why a turn is only possible exactly on a cell, and remember the wish of the player until it fits.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK37/WEEK37.md) to read the lesson and see the code.
+
+## Lesson 797: Hacking Atari C Course (Week 38: Chapter 38: Coins and a Diamond)
+This lesson will teach use a missile of the TIA as a coin, find a random place that is open, spread work over two frames, and finish a level when everything is collected.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK38/WEEK38.md) to read the lesson and see the code.
+
+## Lesson 798: Hacking Atari C Course (Week 39: Chapter 39: A Guard Goes for a Walk)
+This lesson will teach move a second figure with the same functions, let it choose a way at each corner, explain why the way back is forbidden, and know what a dead end would do.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK39/WEEK39.md) to read the lesson and see the code.
+
+## Lesson 799: Hacking Atari C Course (Week 40: Chapter 40: The Hunt)
+This lesson will teach find the direction to a target, sort four ways, the best one first, explain why a hunter needs some chance, and catch the runner and go on after that.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK40/WEEK40.md) to read the lesson and see the code.
+
+## Lesson 800: Hacking Atari C Course (Week 41: Chapter 41: Two Guards, One Sprite)
+This lesson will teach show two guards with only one sprite, explain where flicker comes from, keep the numbers of several figures in tables, and give each figure a character of its own.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK41/WEEK41.md) to read the lesson and see the code.
+
+## Lesson 801: Hacking Atari C Course (Week 42: Chapter 42: Magic Coins)
+This lesson will teach turn the rules around for some seconds, let the guards run away, warn the player before the time is over, and keep the rules for a touch in one place.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK42/WEEK42.md) to read the lesson and see the code.
+
+## Lesson 802: Hacking Atari C Course (Week 43: Chapter 43: Vault Chase)
+This lesson will teach put several mazes into one table, make guards faster in small steps, write down rules for a good maze, and finish your second game.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK43/WEEK43.md) to read the lesson and see the code.
+
+## Lesson 803: Hacking Atari C Course (Week 44: Chapter 44: The Ship)
+This lesson will teach plan the third game, say which files you can use again, find a sprite in a kernel that counts rows, and explain what happens below the last row.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK44/WEEK44.md) to read the lesson and see the code.
+
+## Lesson 804: Hacking Atari C Course (Week 45: Chapter 45: Fire!)
+This lesson will teach start a shot at the tip of the ship, move it up and end it at the top, hide something by giving it a row that does not exist, and explain a comparison that protects from going below 0.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK45/WEEK45.md) to read the lesson and see the code.
+
+## Lesson 805: Hacking Atari C Course (Week 46: Chapter 46: One Enemy)
+This lesson will teach divide a kernel into parts, place a sprite between two rows, keep the number of rows right, and begin with one before you build many.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK46/WEEK46.md) to read the lesson and see the code.
+
+## Lesson 806: Hacking Atari C Course (Week 47: Chapter 47: Eighteen at Once)
+This lesson will teach show eighteen enemies with one sprite, store who is still there in three bits, turn these bits into copies and columns with tables, and find the lowest enemy.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK47/WEEK47.md) to read the lesson and see the code.
+
+## Lesson 807: Hacking Atari C Course (Week 48: Chapter 48: The March)
+This lesson will teach move a group in steps, find the outer columns that still have somebody, turn around and come down at the edge, and let the number of enemies set the speed.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK48/WEEK48.md) to read the lesson and see the code.
+
+## Lesson 808: Hacking Atari C Course (Week 49: Chapter 49: Hit!)
+This lesson will teach find out which of eighteen enemies was hit, remove one bit from a number, show a burst without a new sprite, and notice when the last one is gone.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK49/WEEK49.md) to read the lesson and see the code.
+
+## Lesson 809: Hacking Atari C Course (Week 50: Chapter 50: They Shoot Back)
+This lesson will teach use the ball as a bomb, show two bombs with one ball, find the lowest enemy in a column, and learn why somebody must look at the screen.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK50/WEEK50.md) to read the lesson and see the code.
+
+## Lesson 810: Hacking Atari C Course (Week 51: Chapter 51: Three Ships)
+This lesson will teach react to a hit by a bomb, show an explosion in three parts, tell apart two ways to lose, and write down what must be put in order again.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK51/WEEK51.md) to read the lesson and see the code.
+
+## Lesson 811: Hacking Atari C Course (Week 52: Chapter 52: The Red Saucer)
+This lesson will teach add something new without changing the kernel, let something come now and then, tell two targets apart that are the same sprite, and explain why a game needs temptations.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK52/WEEK52.md) to read the lesson and see the code.
+
+## Lesson 812: Hacking Atari C Course (Week 53: Chapter 53: Sky Swarm)
+This lesson will teach make each wave harder with three small rules, explain why each rule needs a limit, test a game with your eyes and with a program, and finish your third game.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK53/WEEK53.md) to read the lesson and see the code.
+
+## Lesson 813: Hacking Atari C Course (Week 54: Chapter 54: Drawing a room)
+This lesson will teach say what the playfield is, turn a drawing into the bytes of the playfield, draw a room from tables, and change a room of the game.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK54/WEEK54.md) to read the lesson and see the code.
+
+## Lesson 814: Hacking Atari C Course (Week 55: Chapter 55: The kernel)
+This lesson will teach say what a sprite is and how the TIA places it, explain why the kernel is not written in C, call a function in assembly from C, and tell the kernel what it should draw.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK55/WEEK55.md) to read the lesson and see the code.
+
+## Lesson 815: Hacking Atari C Course (Week 56: Chapter 56: Joystick and walking)
+This lesson will teach read the four directions of the joystick, move the keeper by one pixel in each frame, make the keeper look to the left, and keep the keeper on the screen.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK56/WEEK56.md) to read the lesson and see the code.
+
+## Lesson 816: Hacking Atari C Course (Week 57: Chapter 57: Walls)
+This lesson will teach find the block of the playfield for a pixel, find the right bit in a table, stop the keeper at a wall, and explain why the keeper slides along walls.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK57/WEEK57.md) to read the lesson and see the code.
+
+## Lesson 817: Hacking Atari C Course (Week 58: Chapter 58: Eight rooms)
+This lesson will teach store a map in four small tables, move the keeper from one room into the next, read and change `rooms.txt`, and explain what makes a map fair.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK58/WEEK58.md) to read the lesson and see the code.
+
+## Lesson 818: Hacking Atari C Course (Week 59: Chapter 59: Picking up items)
+This lesson will teach describe a thing in the game with several tables, find out which item the keeper touches, make a button act once for each press, and carry an item from room to room.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK59/WEEK59.md) to read the lesson and see the code.
+
+## Lesson 819: Hacking Atari C Course (Week 60: Chapter 60: Sharing one sprite)
+This lesson will teach explain why old games flicker, let several things take turns, write a loop that goes around in a circle, and hold an item in front of the keeper.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK60/WEEK60.md) to read the lesson and see the code.
+
+## Lesson 820: Hacking Atari C Course (Week 61: Chapter 61: Sound)
+This lesson will teach name the three things that make a tone, play a sound effect from a table, let a sound fade out, and explain how the song player works.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK61/WEEK61.md) to read the lesson and see the code.
+
+## Lesson 821: Hacking Atari C Course (Week 62: Chapter 62: Gates and keys)
+This lesson will teach change the walls of a room while the game runs, check several conditions for a gate, remember which gates are open, and explain why the order of functions matters.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK62/WEEK62.md) to read the lesson and see the code.
+
+## Lesson 822: Hacking Atari C Course (Week 63: Chapter 63: The crab)
+This lesson will teach make an enemy walk back and forth, check if it touches the keeper, give the enemy and the items their turns on the sprite, and animate a picture without a second picture.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK63/WEEK63.md) to read the lesson and see the code.
+
+## Lesson 823: Hacking Atari C Course (Week 64: Chapter 64: The eel)
+This lesson will teach make an enemy follow the player, let it move at half speed or full speed, switch between two pictures, and change the behavior with what the player carries.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK64/WEEK64.md) to read the lesson and see the code.
+
+## Lesson 824: Hacking Atari C Course (Week 65: Chapter 65: Shots)
+This lesson will teach fire a shot and let it fly, use one function for two shots, count the hits of an enemy, and give the player clear signs after a hit.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK65/WEEK65.md) to read the lesson and see the code.
+
+## Lesson 825: Hacking Atari C Course (Week 66: Chapter 66: The lamp and the winning song)
+This lesson will teach decide when the game is won, switch the game into another state, make a color glow, and say which kind of flashing is dangerous.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK66/WEEK66.md) to read the lesson and see the code.
+
+## Lesson 826: Hacking Atari C Course (Week 67: Chapter 67: The full game)
+This lesson will teach say what each file of the game does, read how much ROM and RAM the game needs, find the place of a variable in the RAM, and change a finished program without fear.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK67/WEEK67.md) to read the lesson and see the code.
+
+## Lesson 827: Hacking Atari C Course (Week 68: Chapter 68: Your own game)
+This lesson will teach start a new game from tested parts, draw your own rooms and sprites, change a game in small steps, and know where to go from here.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK68/WEEK68.md) to read the lesson and see the code.
+
+<br>
+
 # kENGINE Course
 
-## Lesson 729: kENGINE Course (Chapter 0x00: Hello, Window)
+## Lesson 828: kENGINE Course (Chapter 0x00: Hello, Window)
 This lesson will teach how to get a window on screen, draw one line of text inside it, and understand the loop that every game in this book is built on.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x00-hello-window.md) to read the lesson and see the code.
 
-## Lesson 730: kENGINE Course (Chapter 0x01: Shapes and Input)
+## Lesson 829: kENGINE Course (Chapter 0x01: Shapes and Input)
 This lesson will teach how to use raylib's 2D drawing primitives and read the keyboard and mouse, by moving a square around a window.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x01-shapes-and-input.md) to read the lesson and see the code.
 
-## Lesson 731: kENGINE Course (Chapter 0x02: Time and Motion)
+## Lesson 830: kENGINE Course (Chapter 0x02: Time and Motion)
 This lesson will teach how to understand why moving by "pixels per frame" is wrong, and fix it with `GetFrameTime()` so motion is measured in pixels per second.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x02-time-and-motion.md) to read the lesson and see the code.
 
-## Lesson 732: kENGINE Course (Chapter 0x03: Data)
+## Lesson 831: kENGINE Course (Chapter 0x03: Data)
 This lesson will teach how a computer stores *many* things instead of one - with structs, arrays, an index and a count - by turning a single square into a small army of them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x03-data.md) to read the lesson and see the code.
 
-## Lesson 733: kENGINE Course (Chapter 0x04: Modules and the Build)
+## Lesson 832: kENGINE Course (Chapter 0x04: Modules and the Build)
 This lesson will teach how to understand what actually happens when several `.c` and `.h` files become one executable, and what `static` means to the linker.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x04-modules-and-the-build.md) to read the lesson and see the code.
 
-## Lesson 734: kENGINE Course (Chapter 0x05: Debugging with lldb)
+## Lesson 833: kENGINE Course (Chapter 0x05: Debugging with lldb)
 This lesson will teach how to catch a crash, find out where it happened, inspect the program's memory and fix the bug, and then step through working code to watch it think.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x05-debugging-with-lldb.md) to read the lesson and see the code.
 
-## Lesson 735: kENGINE Course (Chapter 0x06: Text and Fonts)
+## Lesson 834: kENGINE Course (Chapter 0x06: Text and Fonts)
 This lesson will teach what a string is in memory, how a font turns characters into pixels, and how to measure and draw text.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x06-text-and-fonts.md) to read the lesson and see the code.
 
-## Lesson 736: kENGINE Course (Chapter 0x07: Textures and Images)
+## Lesson 835: kENGINE Course (Chapter 0x07: Textures and Images)
 This lesson will teach how to understand the two kinds of picture in a game - an `Image` in CPU memory and a `Texture2D` on the GPU - by painting pixels by hand, uploading them, cropping them and sampling them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x07-textures-and-images.md) to read the lesson and see the code.
 
-## Lesson 737: kENGINE Course (Chapter 0x08: Sprite Animation)
+## Lesson 836: kENGINE Course (Chapter 0x08: Sprite Animation)
 This lesson will teach how to animate a 2D sprite from a sheet of frames, driven by time instead of frame rate, and learn the animation state that every actor in the game will carry.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x08-sprite-animation.md) to read the lesson and see the code.
 
-## Lesson 738: kENGINE Course (Chapter 0x09: Audio Basics)
+## Lesson 837: kENGINE Course (Chapter 0x09: Audio Basics)
 This lesson will teach how to understand what a sound is to a computer, generate one from math, play it through raylib's audio device, and tell the difference between a fully loaded sound and a streamed music track.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x09-audio-basics.md) to read the lesson and see the code.
 
-## Lesson 739: kENGINE Course (Chapter 0x0A: Input Mapping)
+## Lesson 838: kENGINE Course (Chapter 0x0A: Input Mapping)
 This lesson will teach how to stop hardcoding keys. Turn raw keyboard input into named actions - `ACTION_UP`, `ACTION_LEFT` - stored in a table that can be rebound at run time, and keep the mapping logic pure enough to test without a window.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x0A-input-mapping.md) to read the lesson and see the code.
 
-## Lesson 740: kENGINE Course (Chapter 0x0B: Fixed Timestep)
+## Lesson 839: kENGINE Course (Chapter 0x0B: Fixed Timestep)
 This lesson will teach how to separate simulation from rendering. Simulate in equal slices with an accumulator, render smoothly in between, and keep a slow frame from spiraling out of control.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x0B-fixed-timestep.md) to read the lesson and see the code.
 
-## Lesson 741: kENGINE Course (Chapter 0x0C: Math: Vectors)
+## Lesson 840: kENGINE Course (Chapter 0x0C: Math: Vectors)
 This lesson will teach the one piece of math every 2D game runs on - the vector - by moving a player, chasing it with seekers, and drawing a vision cone.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x0C-math-vectors.md) to read the lesson and see the code.
 
-## Lesson 742: kENGINE Course (Chapter 0x0D: Math: Matrices)
+## Lesson 841: kENGINE Course (Chapter 0x0D: Math: Matrices)
 This lesson will teach how a grid of numbers transforms points. Build translation, scaling and rotation as 3x3 matrices, multiply them to compose transforms, and see why the order matters.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x0D-math-matrices.md) to read the lesson and see the code.
 
-## Lesson 743: kENGINE Course (Chapter 0x0E: Random and Noise)
+## Lesson 842: kENGINE Course (Chapter 0x0E: Random and Noise)
 This lesson will teach how computers produce random-looking numbers, why the same seed reproduces the same world, and how smooth noise turns those numbers into natural-looking terrain.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x0E-random-and-noise.md) to read the lesson and see the code.
 
-## Lesson 744: kENGINE Course (Chapter 0x0F: Memory Arenas)
+## Lesson 843: kENGINE Course (Chapter 0x0F: Memory Arenas)
 This lesson will teach the memory arena, the allocator game engines use instead of calling `malloc` every frame: one big block, a moving offset, and a reset that frees everything in constant time.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x0F-memory-arenas.md) to read the lesson and see the code.
 
-## Lesson 745: kENGINE Course (Chapter 0x10: Dynamic Arrays)
+## Lesson 844: kENGINE Course (Chapter 0x10: Dynamic Arrays)
 This lesson will teach how to build a container that grows at run time. Track count and capacity, double when full, and learn why the average cost per push stays constant even though some pushes copy everything.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x10-dynamic-arrays.md) to read the lesson and see the code.
 
-## Lesson 746: kENGINE Course (Chapter 0x11: Hash Maps)
+## Lesson 845: kENGINE Course (Chapter 0x11: Hash Maps)
 This lesson will teach how to build a container that finds a value by key in O(1) average time. Hash a string into a slot index, handle collisions with linear probing, grow and rehash when the table fills, and count typed characters with it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x11-hash-maps.md) to read the lesson and see the code.
 
-## Lesson 747: kENGINE Course (Chapter 0x12: Files and Strings)
+## Lesson 846: kENGINE Course (Chapter 0x12: Files and Strings)
 This lesson will teach how to read real data from disk, parse it safely, and display it. You will learn what a file is, how C's standard I/O works, how strings are handled without overrunning buffers, and how to split text into lines in place.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x12-files-and-strings.md) to read the lesson and see the code.
 
-## Lesson 748: kENGINE Course (Chapter 0x13: Logging and Asserts)
+## Lesson 847: kENGINE Course (Chapter 0x13: Logging and Asserts)
 This lesson will teach how to build a small logging system with severities, filtering and a fixed-size ring buffer, and learn when to use `assert`, when it disappears, and when it is the wrong tool entirely.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x13-logging-and-asserts.md) to read the lesson and see the code.
 
-## Lesson 749: kENGINE Course (Chapter 0x14: Config and Command Line)
+## Lesson 848: kENGINE Course (Chapter 0x14: Config and Command Line)
 This lesson will teach how to take settings from three places - built-in defaults, a config file and the command line - apply them in priority order, validate them, and use them to open a window with the chosen size, frame cap and speed.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x14-config-and-command-line.md) to read the lesson and see the code.
 
-## Lesson 750: kENGINE Course (Chapter 0x15: Game States)
+## Lesson 849: kENGINE Course (Chapter 0x15: Game States)
 This lesson will teach how to structure a game as a stack of states - title, playing, paused, game over - where each state has its own update and draw behavior stored in a table of function pointers.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x15-game-states.md) to read the lesson and see the code.
 
-## Lesson 751: kENGINE Course (Chapter 0x16: Scene Management)
+## Lesson 850: kENGINE Course (Chapter 0x16: Scene Management)
 This lesson will teach how to give the game more than one world. A scene owns the entities and resources of one screen or level, loads them on entry, frees them on exit, and switches only at a safe point in the frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x16-scene-management.md) to read the lesson and see the code.
 
-## Lesson 752: kENGINE Course (Chapter 0x17: Save and Load)
+## Lesson 851: kENGINE Course (Chapter 0x17: Save and Load)
 This lesson will teach how to turn the game's state into bytes on disk and back again, with a format that can be validated, versioned and extended.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x17-save-and-load.md) to read the lesson and see the code.
 
-## Lesson 753: kENGINE Course (Chapter 0x18: Profiling Basics)
+## Lesson 852: kENGINE Course (Chapter 0x18: Profiling Basics)
 This lesson will teach how to measure where the frame time goes instead of guessing. Time sections of the loop, keep a rolling window of samples, and read the average, the maximum and how often the frame budget was exceeded.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x18-profiling-basics.md) to read the lesson and see the code.
 
-## Lesson 754: kENGINE Course (Chapter 0x19: Git and Asset Layout)
+## Lesson 853: kENGINE Course (Chapter 0x19: Git and Asset Layout)
 This lesson will teach how to put the project under version control and organize its assets so source and generated files never get mixed up.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x19-git-and-asset-layout.md) to read the lesson and see the code.
 
-## Lesson 755: kENGINE Course (Chapter 0x1A: Aseprite Basics)
+## Lesson 854: kENGINE Course (Chapter 0x1A: Aseprite Basics)
 This lesson will teach Aseprite, the art tool that makes every visual in this game, and how to build the small C tool that reads its palette export.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x1A-aseprite-basics.md) to read the lesson and see the code.
 
-## Lesson 756: kENGINE Course (Chapter 0x1B: Tiled Basics)
+## Lesson 855: kENGINE Course (Chapter 0x1B: Tiled Basics)
 This lesson will teach Tiled, the level editor, and how to read its JSON export with a small JSON parser and a map loader of your own.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x1B-tiled-basics.md) to read the lesson and see the code.
 
-## Lesson 757: kENGINE Course (Chapter 0x1C: LMMS Basics)
+## Lesson 856: kENGINE Course (Chapter 0x1C: LMMS Basics)
 This lesson will teach LMMS, the audio tool, the WAV file it exports, and the C code that reads WAV bytes, plays them through raylib and draws the waveform.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x1C-lmms-basics.md) to read the lesson and see the code.
 
-## Lesson 758: kENGINE Course (Chapter 0x1D: The 3D Camera)
+## Lesson 857: kENGINE Course (Chapter 0x1D: The 3D Camera)
 This lesson will teach how to leave flatland. Represent an eye in 3D with a position, a yaw and a pitch, derive its forward and right directions, move it with `dt`, and hand it to raylib as a `Camera3D` to draw a real 3D scene.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x1D-3d-camera.md) to read the lesson and see the code.
 
-## Lesson 759: kENGINE Course (Chapter 0x1E: First 3D Scene)
+## Lesson 858: kENGINE Course (Chapter 0x1E: First 3D Scene)
 This lesson will teach how to build a real 3D room from a text map, walk through it with a first-person camera, and collide with the walls using axis-separated movement that slides along them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x1E-first-3d-scene.md) to read the lesson and see the code.
 
-## Lesson 760: kENGINE Course (Chapter 0x1F: First Billboard)
+## Lesson 859: kENGINE Course (Chapter 0x1F: First Billboard)
 This lesson will teach how to put 2D sprites inside the room from `0x1E`, always facing the camera - the DOOM trick - and understand the quad math behind it, including how a sprite sheet picks a rotation frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x1F-first-billboard.md) to read the lesson and see the code.
 
-## Lesson 761: kENGINE Course (Chapter 0x20: Engine Skeleton)
+## Lesson 860: kENGINE Course (Chapter 0x20: Engine Skeleton)
 This lesson will teach how to start Part II by turning the scattered modules into one engine: a loop that owns the window and the frame, plus an ordered list of pluggable systems that the game registers into it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x20-engine-skeleton.md) to read the lesson and see the code.
 
-## Lesson 762: kENGINE Course (Chapter 0x21: Asset Manager)
+## Lesson 861: kENGINE Course (Chapter 0x21: Asset Manager)
 This lesson will teach how to load every asset once, share it by name, and unload it when the last user lets go. Reference counting, a generic cache driven by load/release callbacks, and a demo where actors share one texture.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x21-asset-manager.md) to read the lesson and see the code.
 
-## Lesson 763: kENGINE Course (Chapter 0x22: Error Handling)
+## Lesson 862: kENGINE Course (Chapter 0x22: Error Handling)
 This lesson will teach how to make failure explicit. Return an error code from every fallible function, give each code a name and a human message, propagate the first failure, and never leave a caller guessing whether a result is valid.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x22-error-handling.md) to read the lesson and see the code.
 
-## Lesson 764: kENGINE Course (Chapter 0x23: Palette)
+## Lesson 863: kENGINE Course (Chapter 0x23: Palette)
 This lesson will teach how to treat the shared color palette as a real engine resource. Load it from Aseprite's `.gpl` export, find the nearest color, swap entries, blend and tint it - and watch one tint recolor every piece of art at once.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x23-palette.md) to read the lesson and see the code.
 
-## Lesson 765: kENGINE Course (Chapter 0x24: Math Extensions)
+## Lesson 864: kENGINE Course (Chapter 0x24: Math Extensions)
 This lesson will teach how to grow the math toolkit the renderer will lean on - scalar interpolation and remapping, angle wrapping, safe vector normalization, reflection, and ray intersections with a plane and a sphere - all in a tested module.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x24-math-extensions.md) to read the lesson and see the code.
 
-## Lesson 766: kENGINE Course (Chapter 0x25: Render Targets)
+## Lesson 865: kENGINE Course (Chapter 0x25: Render Targets)
 This lesson will teach how to draw into a texture instead of the screen, then draw that texture wherever and however you like.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x25-render-targets.md) to read the lesson and see the code.
 
-## Lesson 767: kENGINE Course (Chapter 0x26: 2D Renderer)
+## Lesson 866: kENGINE Course (Chapter 0x26: 2D Renderer)
 This lesson will teach how to collect sprites for a frame, sort them by layer with a stable order, and draw them through a 2D camera that can pan and zoom.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x26-2d-renderer.md) to read the lesson and see the code.
 
-## Lesson 768: kENGINE Course (Chapter 0x27: UI Widgets)
+## Lesson 867: kENGINE Course (Chapter 0x27: UI Widgets)
 This lesson will teach how to build a button and a slider with immediate-mode UI - widgets as plain functions called every frame, with hot/active tracking, and the interaction logic kept pure enough to test with fake mouse input.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x27-ui-widgets.md) to read the lesson and see the code.
 
-## Lesson 769: kENGINE Course (Chapter 0x28: Debug Draw)
+## Lesson 868: kENGINE Course (Chapter 0x28: Debug Draw)
 This lesson will teach how to build a debug drawing layer - a queue of wireframe lines, boxes, spheres and labels that any system can push into and that draws in two passes, so 3D primitives go through the camera while labels stay in screen space.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x28-debug-draw.md) to read the lesson and see the code.
 
-## Lesson 770: kENGINE Course (Chapter 0x29: Camera System)
+## Lesson 869: kENGINE Course (Chapter 0x29: Camera System)
 This lesson will teach how to give the engine one camera abstraction with several behaviors - orbit around a target, follow behind it - plus smooth motion that looks the same at any frame rate.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x29-camera-system.md) to read the lesson and see the code.
 
-## Lesson 771: kENGINE Course (Chapter 0x2A: Text Input)
+## Lesson 870: kENGINE Course (Chapter 0x2A: Text Input)
 This lesson will teach how to build an editable text buffer with a cursor - insert at the cursor, backspace and delete, home/end - and wire it to the keyboard in a live input field that keeps a history of submitted lines.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x2A-text-input.md) to read the lesson and see the code.
 
-## Lesson 772: kENGINE Course (Chapter 0x2B: Event Queue)
+## Lesson 871: kENGINE Course (Chapter 0x2B: Event Queue)
 This lesson will teach how to decouple the code that discovers something happened from the code that reacts. Producers push tagged events into a bounded ring; consumers pop and dispatch them through a handler table.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x2B-event-queue.md) to read the lesson and see the code.
 
-## Lesson 773: kENGINE Course (Chapter 0x2C: Audio Mixer)
+## Lesson 872: kENGINE Course (Chapter 0x2C: Audio Mixer)
 This lesson will teach how to sum several sound sources into one stereo stream with per-channel gain, constant-power pan, mute and a master fader - clamping to [-1, 1] and reporting the peak.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x2C-audio-mixer.md) to read the lesson and see the code.
 
-## Lesson 774: kENGINE Course (Chapter 0x2D: Shaders)
+## Lesson 873: kENGINE Course (Chapter 0x2D: Shaders)
 This lesson will teach how to write a fragment shader that runs on the GPU for every pixel, feed it uniforms from the game, and apply it to a render target.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x2D-shaders.md) to read the lesson and see the code.
 
-## Lesson 775: kENGINE Course (Chapter 0x2E: Font Packing)
+## Lesson 874: kENGINE Course (Chapter 0x2E: Font Packing)
 This lesson will teach how to understand what happens between a font file and a glyph on screen, and build the two steps in the middle: a packer that fits many differently sized rectangles into one fixed atlas, and a glyph atlas that uses it to store 95 characters and draw text.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x2E-font-packing.md) to read the lesson and see the code.
 
-## Lesson 776: kENGINE Course (Chapter 0x2F: Input Devices)
+## Lesson 875: kENGINE Course (Chapter 0x2F: Input Devices)
 This lesson will teach how to turn keyboard, mouse and gamepad into one logical input state, with the tricky parts - deadzones, rescaling and button edges - in a tested module.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x2F-input-devices.md) to read the lesson and see the code.
 
-## Lesson 777: kENGINE Course (Chapter 0x30: Text Renderer)
+## Lesson 876: kENGINE Course (Chapter 0x30: Text Renderer)
 This lesson will teach how to lay out text before drawing it. Wrap a paragraph to a measured width, respecting spaces, newlines and over-long words, then draw each line with alignment.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x30-text-renderer.md) to read the lesson and see the code.
 
-## Lesson 778: kENGINE Course (Chapter 0x31: Entity Component System)
+## Lesson 877: kENGINE Course (Chapter 0x31: Entity Component System)
 This lesson will teach how to structure a game world as entities (ids), components (data) and systems (behavior). Spawn and destroy entities with reusable slots and generation-checked handles, attach components by bitmask, and run systems that iterate matching entities.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x31-entity-component-system.md) to read the lesson and see the code.
 
-## Lesson 779: kENGINE Course (Chapter 0x32: Scene Graph)
+## Lesson 878: kENGINE Course (Chapter 0x32: Scene Graph)
 This lesson will teach how to represent a hierarchy of objects where each node has a local transform and inherits its parent's.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x32-scene-graph.md) to read the lesson and see the code.
 
-## Lesson 780: kENGINE Course (Chapter 0x33: Spatial Hash)
+## Lesson 879: kENGINE Course (Chapter 0x33: Spatial Hash)
 This lesson will teach how to find neighbors without comparing every pair. Insert points into a hashed grid of chained buckets, query only the cells that overlap a radius, and draw links between nearby dots.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x33-spatial-hash.md) to read the lesson and see the code.
 
-## Lesson 781: kENGINE Course (Chapter 0x34: State Machine)
+## Lesson 880: kENGINE Course (Chapter 0x34: State Machine)
 This lesson will teach how to model behavior as a finite state machine - states, events, transitions and guards - stored in a table instead of a `switch`, and drive an enemy AI that idles, chases, attacks and dies.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x34-state-machine.md) to read the lesson and see the code.
 
-## Lesson 782: kENGINE Course (Chapter 0x35: Behavior Tree)
+## Lesson 881: kENGINE Course (Chapter 0x35: Behavior Tree)
 This lesson will teach how to build composable AI from a tree of nodes - sequences, selectors, inverters and leaves - where each tick returns success, failure or running, and a running child resumes where it left off.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x35-behavior-tree.md) to read the lesson and see the code.
 
-## Lesson 783: kENGINE Course (Chapter 0x36: Pathfinding)
+## Lesson 882: kENGINE Course (Chapter 0x36: Pathfinding)
 This lesson will teach how to flood a grid with distances from a start cell, then reconstruct the shortest path to any reachable goal by walking downhill from it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x36-pathfinding.md) to read the lesson and see the code.
 
-## Lesson 784: kENGINE Course (Chapter 0x37: Particles)
+## Lesson 883: kENGINE Course (Chapter 0x37: Particles)
 This lesson will teach how to manage hundreds of short-lived effects in a fixed pool: spawn, age, apply gravity and drag, recycle dead slots, fade by remaining life.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x37-particles.md) to read the lesson and see the code.
 
-## Lesson 785: kENGINE Course (Chapter 0x38: Animation System)
+## Lesson 884: kENGINE Course (Chapter 0x38: Animation System)
 This lesson will teach how to turn `0x08`'s single animation into a system: a table of named clips, one player that selects and times them, loop/once modes, playback speed and a crossfade weight when switching.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x38-animation-system.md) to read the lesson and see the code.
 
-## Lesson 786: kENGINE Course (Chapter 0x39: Hot Reload)
+## Lesson 885: kENGINE Course (Chapter 0x39: Hot Reload)
 This lesson will teach how to change a file while the program runs and see the result immediately. A tested watcher detects modification-time changes; the game reloads its settings live.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x39-hot-reload.md) to read the lesson and see the code.
 
-## Lesson 787: kENGINE Course (Chapter 0x3A: Unit Testing)
+## Lesson 886: kENGINE Course (Chapter 0x3A: Unit Testing)
 This lesson will teach how to build a tiny test framework - suites, named cases, counted checks - and use it to test a small module.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x3A-unit-testing.md) to read the lesson and see the code.
 
-## Lesson 788: kENGINE Course (Chapter 0x3B: Small 2D Game)
+## Lesson 887: kENGINE Course (Chapter 0x3B: Small 2D Game)
 This lesson will teach how to build a playable game on the engine you made: move, collect coins, dodge enemies that chase you, watch the difficulty ramp, die, restart.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x3B-small-2d-game.md) to read the lesson and see the code.
 
-## Lesson 789: kENGINE Course (Chapter 0x3C: Engine Demo)
+## Lesson 888: kENGINE Course (Chapter 0x3C: Engine Demo)
 This lesson will teach how to prove the engine is reusable by building a second, different game on it: Pong. The engine, the systems list, the event queue, the state machine and the particles are the same files as in `0x3B`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x3C-engine-demo.md) to read the lesson and see the code.
 
-## Lesson 790: kENGINE Course (Chapter 0x3D: Performance Pass)
+## Lesson 889: kENGINE Course (Chapter 0x3D: Performance Pass)
 This lesson will teach how to measure before optimizing. Count all neighbour pairs two ways - the honest O(n²) double loop and the spatial hash from `0x33` - prove they agree with a differential test, and watch the cost diverge as the point count grows.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x3D-performance-pass.md) to read the lesson and see the code.
 
-## Lesson 791: kENGINE Course (Chapter 0x3E: Packaging)
+## Lesson 890: kENGINE Course (Chapter 0x3E: Packaging)
 This lesson will teach how to turn a game executable into a double-clickable macOS `.app` bundle. Build a packaging tool that creates the bundle tree, writes a valid `Info.plist`, and copies the executable with the right permissions, and keep the plist generation and validation in a tested module.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x3E-packaging.md) to read the lesson and see the code.
 
-## Lesson 792: kENGINE Course (Chapter 0x3F: Part II Review)
+## Lesson 891: kENGINE Course (Chapter 0x3F: Part II Review)
 This lesson will teach how to close Part II with a capstone tour. The program switches between four panels - 2D primitives, matrix transforms, a particle fountain and text - each one a module from an earlier lesson working inside the same window and loop.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x3F-part-ii-review.md) to read the lesson and see the code.
 
-## Lesson 793: kENGINE Course (Chapter 0x40: Mesh Basics)
+## Lesson 892: kENGINE Course (Chapter 0x40: Mesh Basics)
 This lesson will teach how to build our own 3D geometry on the CPU - vertices, indices, triangles, normals - upload it to the GPU and draw it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x40-mesh-basics.md) to read the lesson and see the code.
 
-## Lesson 794: kENGINE Course (Chapter 0x41: 3D Quads)
+## Lesson 893: kENGINE Course (Chapter 0x41: 3D Quads)
 This lesson will teach how to build a quad, the wall and floor primitive, from four corners and four texture coordinates, and assemble a textured room you can walk through.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x41-3d-quads.md) to read the lesson and see the code.
 
-## Lesson 795: kENGINE Course (Chapter 0x42: UV Mapping)
+## Lesson 894: kENGINE Course (Chapter 0x42: UV Mapping)
 This lesson will teach how to put textures on surfaces correctly. Compare per-face UVs with world-space planar projection, choose a projection by the dominant normal axis, remap tiling coordinates into an atlas cell, and reason about texel density.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x42-uv-mapping.md) to read the lesson and see the code.
 
-## Lesson 796: kENGINE Course (Chapter 0x43: Texture Sampling)
+## Lesson 895: kENGINE Course (Chapter 0x43: Texture Sampling)
 This lesson will teach how to implement the sampler itself. Given an image and a UV, produce a color - nearest or bilinear - with repeat, clamp and mirror wrapping, and choose a mip level from the texel footprint.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x43-texture-sampling.md) to read the lesson and see the code.
 
-## Lesson 797: kENGINE Course (Chapter 0x44: Sector Lighting)
+## Lesson 896: kENGINE Course (Chapter 0x44: Sector Lighting)
 This lesson will teach how to light a room the classic way - a base light level per sector, attenuated by distance, optionally quantized into colormap bands, and carried in vertex colors.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x44-sector-lighting.md) to read the lesson and see the code.
 
-## Lesson 798: kENGINE Course (Chapter 0x45: Billboards and Sorting)
+## Lesson 897: kENGINE Course (Chapter 0x45: Billboards and Sorting)
 This lesson will teach how to draw many camera-facing sprites in a 3D scene and get the draw order right. Transparent billboards must paint far to near; the list computes distances, sorts stably, and culls what is behind the camera.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x45-billboards-and-sorting.md) to read the lesson and see the code.
 
-## Lesson 799: kENGINE Course (Chapter 0x46: Frustum Culling)
+## Lesson 898: kENGINE Course (Chapter 0x46: Frustum Culling)
 This lesson will teach how to build the frustum, the visible region of a camera bounded by six planes, and reject any object fully outside it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x46-frustum-culling.md) to read the lesson and see the code.
 
-## Lesson 800: kENGINE Course (Chapter 0x47: Fog)
+## Lesson 899: kENGINE Course (Chapter 0x47: Fog)
 This lesson will teach how to fade the world with distance. Implement linear and exponential fog factors, blend object colors toward the fog color, and watch a corridor of pillars dissolve into the background.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x47-fog.md) to read the lesson and see the code.
 
-## Lesson 801: kENGINE Course (Chapter 0x48: 3D Collision)
+## Lesson 900: kENGINE Course (Chapter 0x48: 3D Collision)
 This lesson will teach how to start block 10 with collision in three dimensions. Test box-vs-box overlap, sphere-vs-box contact (including corners), and ray-vs-box with the slab method, then drive a sphere through a field of boxes while a camera ray picks the nearest one.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x48-3d-collision.md) to read the lesson and see the code.
 
-## Lesson 802: kENGINE Course (Chapter 0x49: Raycasts and Picking)
+## Lesson 901: kENGINE Course (Chapter 0x49: Raycasts and Picking)
 This lesson will teach how to turn a screen point into a world ray, hit-test it against spheres and the ground plane, and pick the nearest object.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x49-raycasts-and-picking.md) to read the lesson and see the code.
 
-## Lesson 803: kENGINE Course (Chapter 0x4A: Materials)
+## Lesson 902: kENGINE Course (Chapter 0x4A: Materials)
 This lesson will teach how to treat the state that travels with a draw - shader, texture, blend, culling, tint - as a material, sort draws by it, and measure how many state changes sorting saves.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x4A-materials.md) to read the lesson and see the code.
 
-## Lesson 804: kENGINE Course (Chapter 0x4B: Blend Modes)
+## Lesson 903: kENGINE Course (Chapter 0x4B: Blend Modes)
 This lesson will teach the equation behind transparency, with alpha, additive and multiply blending on the CPU and then on the GPU.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x4B-blend-modes.md) to read the lesson and see the code.
 
-## Lesson 805: kENGINE Course (Chapter 0x4C: Alpha Cutout)
+## Lesson 904: kENGINE Course (Chapter 0x4C: Alpha Cutout)
 This lesson will teach how to compare the three ways to handle transparency: blending, alpha cutout (discard) and ordered dithering.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x4C-alpha-cutout.md) to read the lesson and see the code.
 
-## Lesson 806: kENGINE Course (Chapter 0x4D: Post-processing)
+## Lesson 905: kENGINE Course (Chapter 0x4D: Post-processing)
 This lesson will teach how to treat the finished frame as an image and process it. Render the scene into a target, blur it with two separable passes, then present it through a grade shader with grayscale and vignette controls.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x4D-post-processing.md) to read the lesson and see the code.
 
-## Lesson 807: kENGINE Course (Chapter 0x4E: Depth Buffer)
+## Lesson 906: kENGINE Course (Chapter 0x4E: Depth Buffer)
 This lesson will teach how to understand the depth buffer - one depth per pixel that decides which fragment is visible - by drawing boxes in a deliberately bad order and toggling the depth test.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x4E-depth-buffer.md) to read the lesson and see the code.
 
-## Lesson 808: kENGINE Course (Chapter 0x4F: Color Space)
+## Lesson 907: kENGINE Course (Chapter 0x4F: Color Space)
 This lesson will teach how to stop treating 8-bit color values as light. Convert between sRGB and linear light, interpolate in both, and see why mixing the raw bytes gives less light than it should.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x4F-color-space.md) to read the lesson and see the code.
 
-## Lesson 809: kENGINE Course (Chapter 0x50: Rotation Frames)
+## Lesson 908: kENGINE Course (Chapter 0x50: Rotation Frames)
 This lesson will teach how to show a 2D actor from every angle. Compute the rotation frame from the eye's position, mirror the second half of the frames instead of storing them, and map frames to cells of a sprite sheet.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x50-rotation-frames.md) to read the lesson and see the code.
 
-## Lesson 810: kENGINE Course (Chapter 0x51: Camera Collision)
+## Lesson 909: kENGINE Course (Chapter 0x51: Camera Collision)
 This lesson will teach how to keep a third-person camera out of walls. A boom ("spring arm") extends behind the player, a ray from the player's head finds the nearest wall, and the arm shortens to stay in front of it - at once when pulling in, slowly when extending.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x51-camera-collision.md) to read the lesson and see the code.
 
-## Lesson 811: kENGINE Course (Chapter 0x52: Render Scale)
+## Lesson 910: kENGINE Course (Chapter 0x52: Render Scale)
 This lesson will teach how to trade pixels for frame time. Render the scene into a target sized by a scale factor, present it stretched to the window, and let a controller adjust the scale from the measured frame time.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x52-render-scale.md) to read the lesson and see the code.
 
-## Lesson 812: kENGINE Course (Chapter 0x53: Post FX Chain)
+## Lesson 911: kENGINE Course (Chapter 0x53: Post FX Chain)
 This lesson will teach how to run several post effects in sequence through two ping-pong targets, with a data-driven chain that decides which pass reads and writes where.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x53-post-fx-chain.md) to read the lesson and see the code.
 
-## Lesson 813: kENGINE Course (Chapter 0x54: Vignette and Grain)
+## Lesson 912: kENGINE Course (Chapter 0x54: Vignette and Grain)
 This lesson will teach how to add two cheap filmic touches on the CPU: a radial vignette and animated per-pixel grain from an integer hash.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x54-vignette-and-grain.md) to read the lesson and see the code.
 
-## Lesson 814: kENGINE Course (Chapter 0x55: Debug 3D)
+## Lesson 913: kENGINE Course (Chapter 0x55: Debug 3D)
 This lesson will teach how to see what the engine sees. Project 3D points into screen space with our own math, label objects with their names and distances, draw world axes, and add an x-ray wireframe mode that ignores depth.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x55-debug-3d.md) to read the lesson and see the code.
 
-## Lesson 815: kENGINE Course (Chapter 0x56: Screen Shake)
+## Lesson 914: kENGINE Course (Chapter 0x56: Screen Shake)
 This lesson will teach how to add impact feedback the good way. Events add *trauma*, the visible shake is trauma squared, and the offset comes from smooth noise rather than per-frame randomness - so it decays naturally instead of strobing.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x56-screen-shake.md) to read the lesson and see the code.
 
-## Lesson 816: kENGINE Course (Chapter 0x57: Camera Transitions)
+## Lesson 915: kENGINE Course (Chapter 0x57: Camera Transitions)
 This lesson will teach how to blend smoothly between camera shots. Store shots as position, target and field of view, ease from one to the next over a duration, and sample an interpolated camera every frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x57-camera-transitions.md) to read the lesson and see the code.
 
-## Lesson 817: kENGINE Course (Chapter 0x58: Raycasting Renderer)
+## Lesson 916: kENGINE Course (Chapter 0x58: Raycasting Renderer)
 This lesson will teach how to render a first-person view of a 2D grid the classic way - one ray per screen column, DDA traversal to the wall, perpendicular distance to size the column, and a shaded wall strip.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x58-raycasting-renderer.md) to read the lesson and see the code.
 
-## Lesson 818: kENGINE Course (Chapter 0x59: Sprites in 3D)
+## Lesson 917: kENGINE Course (Chapter 0x59: Sprites in 3D)
 This lesson will teach how to put billboard sprites into the raycaster's world. Keep a wall distance per screen column, project each sprite into the view, sort far to near, and clip each sprite column against the wall behind it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x59-sprites-in-3d.md) to read the lesson and see the code.
 
-## Lesson 819: kENGINE Course (Chapter 0x5A: Door and Lift Animation)
+## Lesson 918: kENGINE Course (Chapter 0x5A: Door and Lift Animation)
 This lesson will teach how to animate a moving height with a real state machine. A door or lift travels between two stops, waits when open, reverses on a new trigger, and answers gameplay questions - how far open, is it blocking.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x5A-door-and-lift-animation.md) to read the lesson and see the code.
 
-## Lesson 820: kENGINE Course (Chapter 0x5B: Sector Elevation)
+## Lesson 919: kENGINE Course (Chapter 0x5B: Sector Elevation)
 This lesson will teach the DOOM world model: cells belong to sectors, and each sector has a floor and ceiling height.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x5B-sector-elevation.md) to read the lesson and see the code.
 
-## Lesson 821: kENGINE Course (Chapter 0x5C: Portal Rendering)
+## Lesson 920: kENGINE Course (Chapter 0x5C: Portal Rendering)
 This lesson will teach how to model the openings that connect sectors and draw a room only where its doorways let you see it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x5C-portal-rendering.md) to read the lesson and see the code.
 
-## Lesson 822: kENGINE Course (Chapter 0x5D: Sprite Lighting)
+## Lesson 921: kENGINE Course (Chapter 0x5D: Sprite Lighting)
 This lesson will teach how to shade a billboard by the light where it stands. Store light levels on a grid, sample them bilinearly at a continuous position, and tint the sprite color by the result.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x5D-sprite-lighting.md) to read the lesson and see the code.
 
-## Lesson 823: kENGINE Course (Chapter 0x5E: Sky and Clouds)
+## Lesson 922: kENGINE Course (Chapter 0x5E: Sky and Clouds)
 This lesson will teach how to draw a sky with depth. All layers turn together with the view, but when you walk, near hills slide past far mountains.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x5E-sky-and-clouds.md) to read the lesson and see the code.
 
-## Lesson 824: kENGINE Course (Chapter 0x5F: 3D Milestone)
+## Lesson 923: kENGINE Course (Chapter 0x5F: 3D Milestone)
 This lesson will teach how to put the 3D lessons together. One small level uses the sectors of `0x5B`, the light of `0x44`, the collision boxes of `0x48`, the picking ray of `0x49` and the sorted sprites of `0x45`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x5F-3d-milestone.md) to read the lesson and see the code.
 
-## Lesson 825: kENGINE Course (Chapter 0x60: Tiled Pipeline)
+## Lesson 924: kENGINE Course (Chapter 0x60: Tiled Pipeline)
 This lesson will teach how to turn Tiled's tile data into pixels. Slice a tileset image into tiles, decode the GID flip flags, and draw a tile grid with per-tile flips and mirroring.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x60-tiled-pipeline.md) to read the lesson and see the code.
 
-## Lesson 826: kENGINE Course (Chapter 0x61: Map Loader)
+## Lesson 925: kENGINE Course (Chapter 0x61: Map Loader)
 This lesson will teach how to load the full Tiled schema into engine data: the sector grid, sector definitions from an object layer's custom properties, the wall, floor and ceiling tiles, named things including the player spawn, and the linedefs - then check it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x61-map-loader.md) to read the lesson and see the code.
 
-## Lesson 827: kENGINE Course (Chapter 0x62: Geometry from Map)
+## Lesson 926: kENGINE Course (Chapter 0x62: Geometry from Map)
 This lesson will teach how to connect the loaded Tiled map to the sector mesh builder. Adapt the map into the sector view the span functions expect, generate flats and walls for every cell, and walk the result.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x62-geometry-from-map.md) to read the lesson and see the code.
 
-## Lesson 828: kENGINE Course (Chapter 0x63: Map Validation)
+## Lesson 927: kENGINE Course (Chapter 0x63: Map Validation)
 This lesson will teach how to check a map before the engine trusts it. A validator runs a set of rules over a loaded map - size, defined sectors, sane heights, a usable spawn, things in bounds, reachable space - and records every problem it finds with its kind and location.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x63-map-validation.md) to read the lesson and see the code.
 
-## Lesson 829: kENGINE Course (Chapter 0x64: Entity Spawning)
+## Lesson 928: kENGINE Course (Chapter 0x64: Entity Spawning)
 This lesson will teach how to turn map objects into live entities. Classify a thing's type by prefix, give each kind a component mask, spawn it into the ECS at its cell, and fill its data.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x64-entity-spawning.md) to read the lesson and see the code.
 
-## Lesson 830: kENGINE Course (Chapter 0x65: Tiled Objects as Entities)
+## Lesson 929: kENGINE Course (Chapter 0x65: Tiled Objects as Entities)
 This lesson will teach how to turn Tiled custom properties into component data. Parse each object's `type`, cell, `hp` and `speed` (with defaults), spawn ECS entities carrying them, and let the velocity component move them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x65-tiled-objects-as-entities.md) to read the lesson and see the code.
 
-## Lesson 831: kENGINE Course (Chapter 0x66: Asset Packing)
+## Lesson 930: kENGINE Course (Chapter 0x66: Asset Packing)
 This lesson will teach how to bundle several assets into one blob with a name directory, then fetch them by name and use them as their real types.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x66-asset-packing.md) to read the lesson and see the code.
 
-## Lesson 832: kENGINE Course (Chapter 0x67: Map Tests)
+## Lesson 931: kENGINE Course (Chapter 0x67: Map Tests)
 This lesson will teach how to build a data-driven test harness for the map pipeline that loads each test map, compares the outcome with the expected one, and counts pass and fail.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x67-map-tests.md) to read the lesson and see the code.
 
-## Lesson 833: kENGINE Course (Chapter 0x68: Sector Floors and Ceilings)
+## Lesson 932: kENGINE Course (Chapter 0x68: Sector Floors and Ceilings)
 This lesson will teach how to make sector heights physical. A body falls under gravity, lands on the floor, stops under the ceiling, and jumps when grounded.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x68-sector-floors-and-ceilings.md) to read the lesson and see the code.
 
-## Lesson 834: kENGINE Course (Chapter 0x69: Sector UVs)
+## Lesson 933: kENGINE Course (Chapter 0x69: Sector UVs)
 This lesson will teach how to texture sector surfaces without visible breaks. Compute wall UVs with U along the wall edge and V from the **absolute world height**, so a texture continues across floor and ceiling steps, and project flats from world xz.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x69-sector-uvs.md) to read the lesson and see the code.
 
-## Lesson 835: kENGINE Course (Chapter 0x6A: Doors as Sectors)
+## Lesson 934: kENGINE Course (Chapter 0x6A: Doors as Sectors)
 This lesson will teach how to make doors real. A door is a sector column whose ceiling moves; the manager drives its mover, reports when anything moved (so geometry can be rebuilt), and answers whether a body fits through.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x6A-doors-as-sectors.md) to read the lesson and see the code.
 
-## Lesson 836: kENGINE Course (Chapter 0x6B: Lifts and Stairs)
+## Lesson 935: kENGINE Course (Chapter 0x6B: Lifts and Stairs)
 This lesson will teach how to move floors. A lift is a moving floor that **carries** whatever stands on it by reporting its height delta each frame; stairs are a sequence of floor heights.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x6B-lifts-and-stairs.md) to read the lesson and see the code.
 
-## Lesson 837: kENGINE Course (Chapter 0x6C: Stairs and Steps)
+## Lesson 936: kENGINE Course (Chapter 0x6C: Stairs and Steps)
 This lesson will teach how to turn height differences into a climbable sequence. Build a run of steps from a count, a first height and a rise, index a height to its step, test climbability against a maximum rise, and block unclimbable upward moves.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x6C-stairs-and-steps.md) to read the lesson and see the code.
 
-## Lesson 838: kENGINE Course (Chapter 0x6D: Sector Triggers)
+## Lesson 937: kENGINE Course (Chapter 0x6D: Sector Triggers)
 This lesson will teach how to wire events to sector effects. A trigger table maps an event kind and a tag to action ids, honoring one-shot flags and a bounded action list.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x6D-sector-triggers.md) to read the lesson and see the code.
 
-## Lesson 839: kENGINE Course (Chapter 0x6E: Trigger Chaining)
+## Lesson 938: kENGINE Course (Chapter 0x6E: Trigger Chaining)
 This lesson will teach how one event starts a sequence of effects, with a chain of actions and delays that advances by elapsed time.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x6E-trigger-chaining.md) to read the lesson and see the code.
 
-## Lesson 840: kENGINE Course (Chapter 0x6F: Secret Areas)
+## Lesson 939: kENGINE Course (Chapter 0x6F: Secret Areas)
 This lesson will teach how to track hidden areas. Mark ids as secret, count each one the first time it is entered, and report a completion fraction.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x6F-secret-areas.md) to read the lesson and see the code.
 
-## Lesson 841: kENGINE Course (Chapter 0x70: Palette Shader)
+## Lesson 940: kENGINE Course (Chapter 0x70: Palette Shader)
 This lesson will teach indexed color on the GPU: store an image as indices, build a 256-entry shaded palette, and let a fragment shader look up the color of each index.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x70-palette-shader.md) to read the lesson and see the code.
 
-## Lesson 842: kENGINE Course (Chapter 0x71: Dither Patterns)
+## Lesson 941: kENGINE Course (Chapter 0x71: Dither Patterns)
 This lesson will teach how to approximate colors a palette lacks by mixing the ones it has, with nearest-color quantization, ordered (Bayer) dithering and Floyd-Steinberg error diffusion.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x71-dither-patterns.md) to read the lesson and see the code.
 
-## Lesson 843: kENGINE Course (Chapter 0x72: Pixel Perfect)
+## Lesson 942: kENGINE Course (Chapter 0x72: Pixel Perfect)
 This lesson will teach how to keep pixel art crisp at any window size. Render the game at its art resolution, upscale by a whole number with nearest filtering, center the result, and snap positions to the art-pixel grid.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x72-pixel-perfect.md) to read the lesson and see the code.
 
-## Lesson 844: kENGINE Course (Chapter 0x73: Sprite Sheets)
+## Lesson 943: kENGINE Course (Chapter 0x73: Sprite Sheets)
 This lesson will teach how to give a sprite sheet its metadata. Describe the atlas (cell size, columns, count), add named tags with a frame range, rate and loop mode, and compute the frame showing at any time.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x73-sprite-sheets.md) to read the lesson and see the code.
 
-## Lesson 845: kENGINE Course (Chapter 0x74: Palette Swap Sprites)
+## Lesson 944: kENGINE Course (Chapter 0x74: Palette Swap Sprites)
 This lesson will teach how to recolor one piece of art into many variants. A remap table maps source indices to destination indices; applying it between the pixel and the palette gives every variant from the same image.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x74-palette-swap-sprites.md) to read the lesson and see the code.
 
-## Lesson 846: kENGINE Course (Chapter 0x75: Aseprite Export)
+## Lesson 945: kENGINE Course (Chapter 0x75: Aseprite Export)
 This lesson will teach how to parse Aseprite's JSON export - frame rectangles, durations and tags - and animate a texture from it with accurate frame timing.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x75-aseprite-export.md) to read the lesson and see the code.
 
-## Lesson 847: kENGINE Course (Chapter 0x76: Palette Cycling)
+## Lesson 946: kENGINE Course (Chapter 0x76: Palette Cycling)
 This lesson will teach how to animate art without touching its pixels. Rotate a range of palette entries over time and every pixel using that range appears to flow - an effect many 1990s games used for lava, water and waterfalls.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x76-palette-cycling.md) to read the lesson and see the code.
 
-## Lesson 848: kENGINE Course (Chapter 0x77: Palette Limits)
+## Lesson 947: kENGINE Course (Chapter 0x77: Palette Limits)
 This lesson will teach how to live with a small palette and know what it costs: match an image to a palette, measure the error, and snap every pixel to its nearest entry.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x77-palette-limits.md) to read the lesson and see the code.
 
-## Lesson 849: kENGINE Course (Chapter 0x78: Camera Follow)
+## Lesson 948: kENGINE Course (Chapter 0x78: Camera Follow)
 This lesson will teach how a camera tracks a target without nailing itself to it, with a dead zone, look-ahead, smoothing and clamping.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x78-camera-follow.md) to read the lesson and see the code.
 
-## Lesson 850: kENGINE Course (Chapter 0x79: Input Buffer)
+## Lesson 949: kENGINE Course (Chapter 0x79: Input Buffer)
 This lesson will teach how to stop losing presses. Buffer recent inputs with short lifetimes and consume them when the action becomes possible - the jump buffer and coyote time that make platforming feel responsive.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x79-input-buffer.md) to read the lesson and see the code.
 
-## Lesson 851: kENGINE Course (Chapter 0x7A: Gamepad Mapping)
+## Lesson 950: kENGINE Course (Chapter 0x7A: Gamepad Mapping)
 This lesson will teach how to merge many devices into one action set. A binding table says where each action's value comes from - a digital key source, a stick axis or a trigger - and duplicates merge by the larger magnitude.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x7A-gamepad-mapping.md) to read the lesson and see the code.
 
-## Lesson 852: kENGINE Course (Chapter 0x7B: Combo Inputs)
+## Lesson 951: kENGINE Course (Chapter 0x7B: Combo Inputs)
 This lesson will teach how to recognize sequences of presses within a time window. Recent actions live in a small history that is forgotten after a pause; a combo matches when its steps are the **newest suffix** of that history.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x7B-combo-inputs.md) to read the lesson and see the code.
 
-## Lesson 853: kENGINE Course (Chapter 0x7C: Particle Emitters)
+## Lesson 952: kENGINE Course (Chapter 0x7C: Particle Emitters)
 This lesson will teach how to shape the way particles leave a source, with a spawn point in a volume and an initial velocity from a seeded generator.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x7C-particle-emitters.md) to read the lesson and see the code.
 
-## Lesson 854: kENGINE Course (Chapter 0x7D: Particle Shapes)
+## Lesson 953: kENGINE Course (Chapter 0x7D: Particle Shapes)
 This lesson will teach how one particle can have several looks: a dot, a motion streak or an expanding ring.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x7D-particle-shapes.md) to read the lesson and see the code.
 
-## Lesson 855: kENGINE Course (Chapter 0x7E: Particle Trails)
+## Lesson 954: kENGINE Course (Chapter 0x7E: Particle Trails)
 This lesson will teach how to leave a ribbon behind a moving point. Keep the recent positions in a bounded ring, filter out points too close together, and turn consecutive points into fading segments - oldest dimmest, newest brightest.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x7E-particle-trails.md) to read the lesson and see the code.
 
-## Lesson 856: kENGINE Course (Chapter 0x7F: Particle Pool Revisit)
+## Lesson 955: kENGINE Course (Chapter 0x7F: Particle Pool Revisit)
 This lesson will teach how to put the block together. A pool of particles, an emitter feeding it at a **rate** with a fractional accumulator, a shape switch for drawing and a ribbon behind the moving source - the ideas of `0x37`, `0x7C`, `0x7D` and `0x7E` in one system.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x7F-particle-pool-revisit.md) to read the lesson and see the code.
 
-## Lesson 857: kENGINE Course (Chapter 0x80: Player Controller)
+## Lesson 956: kENGINE Course (Chapter 0x80: Player Controller)
 This lesson will teach how to turn intent into motion. A command (move, look, jump) is applied to the player's physical state against a height map: slide along walls, step up small ledges, jump and land.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x80-player-controller.md) to read the lesson and see the code.
 
-## Lesson 858: kENGINE Course (Chapter 0x81: Weapon Base)
+## Lesson 957: kENGINE Course (Chapter 0x81: Weapon Base)
 This lesson will teach how to give a weapon its own rules. A weapon is a small state machine: it is ready, it is cooling down between shots, or it is reloading.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x81-weapon-base.md) to read the lesson and see the code.
 
-## Lesson 859: kENGINE Course (Chapter 0x82: Pistol)
+## Lesson 958: kENGINE Course (Chapter 0x82: Pistol)
 This lesson will teach how to turn the weapon base into a pistol you can feel. Two new rules on top of `0x81`: **semi-automatic** fire (one shot per press, no matter how long the trigger is held) and **spread** (each shot deviates from the aim by a small random angle).
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x82-pistol.md) to read the lesson and see the code.
 
-## Lesson 860: kENGINE Course (Chapter 0x83: Shotgun)
+## Lesson 959: kENGINE Course (Chapter 0x83: Shotgun)
 This lesson will teach how to generalize the pistol into a shotgun: one press fires **eight pellets**, each with its own random deviation inside a wide cone.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x83-shotgun.md) to read the lesson and see the code.
 
-## Lesson 861: kENGINE Course (Chapter 0x84: Weapon View Bob)
+## Lesson 960: kENGINE Course (Chapter 0x84: Weapon View Bob)
 This lesson will teach how to make the gun feel carried. A walk cycle driven by **distance**, not time, sways the weapon in a figure-eight: side to side once per stride, up and down twice (once per footstep).
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x84-weapon-view-bob.md) to read the lesson and see the code.
 
-## Lesson 862: kENGINE Course (Chapter 0x85: Weapon Sway)
+## Lesson 961: kENGINE Course (Chapter 0x85: Weapon Sway)
 This lesson will teach the second half of weapon feel: sway, which makes the gun lag behind your look and ease back to the center when you stop.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x85-weapon-sway.md) to read the lesson and see the code.
 
-## Lesson 863: kENGINE Course (Chapter 0x86: Reload Animation)
+## Lesson 962: kENGINE Course (Chapter 0x86: Reload Animation)
 This lesson will teach how to make the reload visible, driven by the weapon's own timer. The done fraction of the reload maps to a pose: the gun lowers, swaps its magazine, and rises back - and the ammo counter refills at the exact moment the animation ends, because both read the same clock.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x86-reload-animation.md) to read the lesson and see the code.
 
-## Lesson 864: kENGINE Course (Chapter 0x87: Weapon Switching)
+## Lesson 963: kENGINE Course (Chapter 0x87: Weapon Switching)
 This lesson will teach how to hold more than one gun. An arsenal is an array of weapons plus an active index: number keys select a slot, `Q` cycles through what you own, and every weapon keeps its own ammo and timers while holstered.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x87-weapon-switching.md) to read the lesson and see the code.
 
-## Lesson 865: kENGINE Course (Chapter 0x88: Hitscan)
+## Lesson 964: kENGINE Course (Chapter 0x88: Hitscan)
 This lesson will teach how to make shots mean something. A hitscan ray is tested against a list of axis-aligned boxes and keeps the nearest hit: distance, identity and position.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x88-hitscan.md) to read the lesson and see the code.
 
-## Lesson 866: kENGINE Course (Chapter 0x89: Projectiles)
+## Lesson 965: kENGINE Course (Chapter 0x89: Projectiles)
 This lesson will teach how to let the shot move. A projectile integrates velocity and gravity every frame, then sweeps the path it travelled in short substeps against the box world from `0x88`, stopping at the first surface.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x89-projectiles.md) to read the lesson and see the code.
 
-## Lesson 867: kENGINE Course (Chapter 0x8A: Damage and Armor)
+## Lesson 966: kENGINE Course (Chapter 0x8A: Damage and Armor)
 This lesson will teach how to give a hit a value. Damage arrives as one number and splits between armor and health: the armor takes a configured fraction (wearing down as it does), the rest comes out of health, and nothing goes below zero.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x8A-damage-and-armor.md) to read the lesson and see the code.
 
-## Lesson 868: kENGINE Course (Chapter 0x8B: Pickups)
+## Lesson 967: kENGINE Course (Chapter 0x8B: Pickups)
 This lesson will teach how to build pickups, items with a position, a kind, an amount and a radius that give the player health, armor and ammo.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x8B-pickups.md) to read the lesson and see the code.
 
-## Lesson 869: kENGINE Course (Chapter 0x8C: Keys and Locked Doors)
+## Lesson 968: kENGINE Course (Chapter 0x8C: Keys and Locked Doors)
 This lesson will teach how to build keys and locked doors. A key is one bit in a bitmask, and a locked door only opens when its key is carried.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x8C-keys-and-locked-doors.md) to read the lesson and see the code.
 
-## Lesson 870: kENGINE Course (Chapter 0x8D: Enemy State Machine)
+## Lesson 969: kENGINE Course (Chapter 0x8D: Enemy State Machine)
 This lesson will teach how to build the first enemy, a state machine with four states - idle, chase, attack, dead - driven by sight and attack range.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x8D-enemy-state-machine.md) to read the lesson and see the code.
 
-## Lesson 871: kENGINE Course (Chapter 0x8E: Enemy Pathfinding)
+## Lesson 970: kENGINE Course (Chapter 0x8E: Enemy Pathfinding)
 This lesson will teach how to make the enemy walk around walls. The breadth-first search from `0x36` fills a grid with distances from the player, and a new small module, `chase`, turns them into steps: look at the four neighbors and enter the one that is one step closer.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x8E-enemy-pathfinding.md) to read the lesson and see the code.
 
-## Lesson 872: kENGINE Course (Chapter 0x8F: Combat and Items Milestone)
+## Lesson 971: kENGINE Course (Chapter 0x8F: Combat and Items Milestone)
 This lesson will teach how to close the block with a small level you can win. Take the shells and the red key, open the door, and fight three enemies that wake up, walk around walls and bite.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x8F-combat-and-items-milestone.md) to read the lesson and see the code.
 
-## Lesson 873: kENGINE Course (Chapter 0x90: Enemy AI States)
+## Lesson 972: kENGINE Course (Chapter 0x90: Enemy AI States)
 This lesson will teach how to build richer enemies with five states - patrol, alert, chase, search, attack - driven by sight and hearing, with timers and a patrol route.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x90-enemy-ai-states.md) to read the lesson and see the code.
 
-## Lesson 874: kENGINE Course (Chapter 0x91: Three Enemy Types)
+## Lesson 973: kENGINE Course (Chapter 0x91: Three Enemy Types)
 This lesson will teach how one state machine gives three behaviors: grunt, imp and demon share the same update but carry different stats.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x91-three-enemy-types.md) to read the lesson and see the code.
 
-## Lesson 875: kENGINE Course (Chapter 0x92: Boss Fight)
+## Lesson 974: kENGINE Course (Chapter 0x92: Boss Fight)
 This lesson will teach how to build a boss fight with three phases that change as the health of the boss drops.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x92-boss-fight.md) to read the lesson and see the code.
 
-## Lesson 876: kENGINE Course (Chapter 0x93: HUD and Status Bar)
+## Lesson 975: kENGINE Course (Chapter 0x93: HUD and Status Bar)
 This lesson will teach how to build a status bar for health, armor and ammo, a crosshair, and a tint that darkens the screen at low health.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x93-hud-and-status-bar.md) to read the lesson and see the code.
 
-## Lesson 877: kENGINE Course (Chapter 0x94: Menus and Screens)
+## Lesson 976: kENGINE Course (Chapter 0x94: Menus and Screens)
 This lesson will teach how to build the flow of a game with a stack of screens: pushing pauses, popping resumes, and replacing swaps.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x94-menus-and-screens.md) to read the lesson and see the code.
 
-## Lesson 878: kENGINE Course (Chapter 0x95: Death and Restart)
+## Lesson 977: kENGINE Course (Chapter 0x95: Death and Restart)
 This lesson will teach how to build death and restart with a life counter, a game-over flag and a reset.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x95-death-and-restart.md) to read the lesson and see the code.
 
-## Lesson 879: kENGINE Course (Chapter 0x96: Difficulty Settings)
+## Lesson 978: kENGINE Course (Chapter 0x96: Difficulty Settings)
 This lesson will teach how one table of multipliers gives a game three difficulties: easy, normal and hard.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x96-difficulty-settings.md) to read the lesson and see the code.
 
-## Lesson 880: kENGINE Course (Chapter 0x97: Gameplay Milestone)
+## Lesson 979: kENGINE Course (Chapter 0x97: Gameplay Milestone)
 This lesson will teach how to connect the modules of the last thirteen lessons - health, enemies, boss, HUD, screens, lives and difficulty - into one playable game.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x97-gameplay-milestone.md) to read the lesson and see the code.
 
-## Lesson 881: kENGINE Course (Chapter 0x98: Victory Screen)
+## Lesson 980: kENGINE Course (Chapter 0x98: Victory Screen)
 This lesson will teach how to give a run a proper ending: keep the outcome, the score and the lives, show them, and offer another round.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x98-victory-screen.md) to read the lesson and see the code.
 
-## Lesson 882: kENGINE Course (Chapter 0x99: Pause Menu)
+## Lesson 981: kENGINE Course (Chapter 0x99: Pause Menu)
 This lesson will teach how to stop time. `P` freezes the run, a menu appears over it, and everything continues exactly where it was.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x99-pause-menu.md) to read the lesson and see the code.
 
-## Lesson 883: kENGINE Course (Chapter 0x9A: Options Menu)
+## Lesson 982: kENGINE Course (Chapter 0x9A: Options Menu)
 This lesson will teach how to let the player change the game. One struct holds volume, mouse sensitivity, difficulty and fullscreen; setters keep every value in its range; and each setting really does something you can hear or see.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x9A-options-menu.md) to read the lesson and see the code.
 
-## Lesson 884: kENGINE Course (Chapter 0x9B: High Score)
+## Lesson 983: kENGINE Course (Chapter 0x9B: High Score)
 This lesson will teach how to remember the best runs. A table holds up to five names and scores, always sorted from best to worst; a new score goes straight to its place, and a score that is too low is refused.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x9B-high-score.md) to read the lesson and see the code.
 
-## Lesson 885: kENGINE Course (Chapter 0x9C: Save Game)
+## Lesson 984: kENGINE Course (Chapter 0x9C: Save Game)
 This lesson will teach how to write a run to disk so that it survives closing the program. The file uses the KENG format from `0x17`: a header, a tagged chunk and a checksum.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x9C-save-game.md) to read the lesson and see the code.
 
-## Lesson 886: kENGINE Course (Chapter 0x9D: Load Game)
+## Lesson 985: kENGINE Course (Chapter 0x9D: Load Game)
 This lesson will teach how to load a run and tell the player the truth about it. A missing file is normal, a damaged file is bad news, and a complete file may still hold impossible values.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x9D-load-game.md) to read the lesson and see the code.
 
-## Lesson 887: kENGINE Course (Chapter 0x9E: Full Game Loop)
+## Lesson 986: kENGINE Course (Chapter 0x9E: Full Game Loop)
 This lesson will teach how to build one shell around the whole game: title, play, pause, options, high scores and the end of a run.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x9E-full-game-loop.md) to read the lesson and see the code.
 
-## Lesson 888: kENGINE Course (Chapter 0x9F: Gameplay Milestone)
+## Lesson 987: kENGINE Course (Chapter 0x9F: Gameplay Milestone)
 This lesson will teach how to finish Part 5 with a game you can start, win, lose, save, close and continue.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0x9F-gameplay-milestone.md) to read the lesson and see the code.
 
-## Lesson 889: kENGINE Course (Chapter 0xA0: Palette)
+## Lesson 988: kENGINE Course (Chapter 0xA0: Palette)
 This lesson will teach how to make one palette of 64 colors for the whole game, search it for the nearest color, and save it as a file that Aseprite opens.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA0-palette.md) to read the lesson and see the code.
 
-## Lesson 890: kENGINE Course (Chapter 0xA1: Tiles)
+## Lesson 989: kENGINE Course (Chapter 0xA1: Tiles)
 This lesson will teach how to cut a picture into tiles. One PNG from Aseprite holds eight tiles of 128 x 128 pixels; the number of a tile gives its place in the picture, and two bits in that number flip it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA1-tiles.md) to read the lesson and see the code.
 
-## Lesson 891: kENGINE Course (Chapter 0xA2: Enemy Sheet)
+## Lesson 990: kENGINE Course (Chapter 0xA2: Enemy Sheet)
 This lesson will teach how to animate an enemy from one sheet of eight drawings, with tags for standing and walking.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA2-enemy-sheet.md) to read the lesson and see the code.
 
-## Lesson 892: kENGINE Course (Chapter 0xA3: Weapons)
+## Lesson 991: kENGINE Course (Chapter 0xA3: Weapons)
 This lesson will teach how to draw and animate the weapon at the bottom of the screen, a shotgun with four frames: rest, flash, kick and settle.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA3-weapons.md) to read the lesson and see the code.
 
-## Lesson 893: kENGINE Course (Chapter 0xA4: HUD)
+## Lesson 992: kENGINE Course (Chapter 0xA4: HUD)
 This lesson will teach how to build the HUD with real pictures from Aseprite, and a layout that fits any window size without overlaps.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA4-hud.md) to read the lesson and see the code.
 
-## Lesson 894: kENGINE Course (Chapter 0xA5: Icon)
+## Lesson 993: kENGINE Course (Chapter 0xA5: Icon)
 This lesson will teach how to load an application icon from Aseprite into a small pixel grid and give it to the window, and where you will see it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA5-icon.md) to read the lesson and see the code.
 
-## Lesson 895: kENGINE Course (Chapter 0xA6: Cursor)
+## Lesson 994: kENGINE Course (Chapter 0xA6: Cursor)
 This lesson will teach how to make your own mouse pointer from an Aseprite picture, with a hotspot, the one pixel that points.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA6-cursor.md) to read the lesson and see the code.
 
-## Lesson 896: kENGINE Course (Chapter 0xA7: Aseprite Pipeline Milestone)
+## Lesson 995: kENGINE Course (Chapter 0xA7: Aseprite Pipeline Milestone)
 This lesson will teach the complete art pipeline: one palette, six pictures, and a program that checks every file.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA7-aseprite-pipeline-milestone.md) to read the lesson and see the code.
 
-## Lesson 897: kENGINE Course (Chapter 0xA8: Animation Tags)
+## Lesson 996: kENGINE Course (Chapter 0xA8: Animation Tags)
 This lesson will teach how to play a tag. An animation player turns a named range of frames and a clock into "which frame do I draw now", and it knows when a one-time animation is over.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA8-animation-tags.md) to read the lesson and see the code.
 
-## Lesson 898: kENGINE Course (Chapter 0xA9: Sheet Packing)
+## Lesson 997: kENGINE Course (Chapter 0xA9: Sheet Packing)
 This lesson will teach how to pack rectangles into an atlas. A shelf packer puts each rectangle next to the last one, starts a new row when the current one is full, and refuses what cannot fit.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xA9-sheet-packing.md) to read the lesson and see the code.
 
-## Lesson 899: kENGINE Course (Chapter 0xAA: Tiled Schema)
+## Lesson 998: kENGINE Course (Chapter 0xAA: Tiled Schema)
 This lesson will teach how to write down what a valid Tiled map looks like, and check real map files against those rules before the game uses them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xAA-tiled-schema.md) to read the lesson and see the code.
 
-## Lesson 900: kENGINE Course (Chapter 0xAB: Map Metadata)
+## Lesson 999: kENGINE Course (Chapter 0xAB: Map Metadata)
 This lesson will teach how to read the title, author, version and par time of a map out of its file, with safe defaults for whatever is missing.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xAB-map-metadata.md) to read the lesson and see the code.
 
-## Lesson 901: kENGINE Course (Chapter 0xAC: Sound Export)
+## Lesson 1000: kENGINE Course (Chapter 0xAC: Sound Export)
 This lesson will teach how to list the sounds the game expects in a manifest, and check that each file exists and really is an OGG file.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xAC-sound-export.md) to read the lesson and see the code.
 
-## Lesson 902: kENGINE Course (Chapter 0xAD: Sound Loading)
+## Lesson 1001: kENGINE Course (Chapter 0xAD: Sound Loading)
 This lesson will teach how to decode the sound files into memory and remember for every slot whether it worked.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xAD-sound-loading.md) to read the lesson and see the code.
 
-## Lesson 903: kENGINE Course (Chapter 0xAE: Sound Playback)
+## Lesson 1002: kENGINE Course (Chapter 0xAE: Sound Playback)
 This lesson will teach how to play sounds by name. A request is accepted only if the slot exists and its file was loaded, and accepted requests are really heard.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xAE-sound-playback.md) to read the lesson and see the code.
 
-## Lesson 904: kENGINE Course (Chapter 0xAF: Sound and Metadata Milestone)
+## Lesson 1003: kENGINE Course (Chapter 0xAF: Sound and Metadata Milestone)
 This lesson will teach how to finish block 22 with one state that reads the label of a map, loads its sounds and plays them by name.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xAF-sound-metadata-milestone.md) to read the lesson and see the code.
 
-## Lesson 905: kENGINE Course (Chapter 0xB0: Content Table)
+## Lesson 1004: kENGINE Course (Chapter 0xB0: Content Table)
 This lesson will teach how to describe game content as rows in a table. Adding an enemy then means adding a row, not writing new code.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB0-content-table.md) to read the lesson and see the code.
 
-## Lesson 906: kENGINE Course (Chapter 0xB1: Content Validation)
+## Lesson 1005: kENGINE Course (Chapter 0xB1: Content Validation)
 This lesson will teach how to check a whole content table before the game uses it, and report the first problem with its row number and a clear message.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB1-content-validation.md) to read the lesson and see the code.
 
-## Lesson 907: kENGINE Course (Chapter 0xB2: Content Loading)
+## Lesson 1006: kENGINE Course (Chapter 0xB2: Content Loading)
 This lesson will teach how to read content from a text file, so a value can change without compiling the game, and say exactly which line is wrong when one is.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB2-content-loading.md) to read the lesson and see the code.
 
-## Lesson 908: kENGINE Course (Chapter 0xB3: Hot Reload)
+## Lesson 1007: kENGINE Course (Chapter 0xB3: Hot Reload)
 This lesson will teach how to reload content while the game runs. When the file changes, the new version is read, checked, and used only if all of it is good.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB3-hot-reload.md) to read the lesson and see the code.
 
-## Lesson 909: kENGINE Course (Chapter 0xB4: Content Packaging)
+## Lesson 1008: kENGINE Course (Chapter 0xB4: Content Packaging)
 This lesson will teach how to put several files into one package: a list of names, and all their bytes one after another.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB4-content-packaging.md) to read the lesson and see the code.
 
-## Lesson 910: kENGINE Course (Chapter 0xB5: Pack Reader)
+## Lesson 1009: kENGINE Course (Chapter 0xB5: Pack Reader)
 This lesson will teach how to turn a package into bytes, save it as a file, and read it back without trusting a single number in it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB5-pack-reader.md) to read the lesson and see the code.
 
-## Lesson 911: kENGINE Course (Chapter 0xB6: Content Bundle)
+## Lesson 1010: kENGINE Course (Chapter 0xB6: Content Bundle)
 This lesson will teach how to bundle different files, texts and a sound, into one package with one call per file, and read a text back out.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB6-content-bundle.md) to read the lesson and see the code.
 
-## Lesson 912: kENGINE Course (Chapter 0xB7: Content Milestone)
+## Lesson 1011: kENGINE Course (Chapter 0xB7: Content Milestone)
 This lesson will teach how to finish block 23: one owner that packs the content, reads it back, checks it, puts it into use and follows every change of the file.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB7-content-milestone.md) to read the lesson and see the code.
 
-## Lesson 913: kENGINE Course (Chapter 0xB8: Add a Weapon)
+## Lesson 1012: kENGINE Course (Chapter 0xB8: Add a Weapon)
 This lesson will teach how to add a weapon by writing one line in a text file, and fire it at a target.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB8-add-a-weapon.md) to read the lesson and see the code.
 
-## Lesson 914: kENGINE Course (Chapter 0xB9: Add an Enemy)
+## Lesson 1013: kENGINE Course (Chapter 0xB9: Add an Enemy)
 This lesson will teach how to add an enemy by writing one line in a text file, and put it on the field with the hit points from that line.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xB9-add-an-enemy.md) to read the lesson and see the code.
 
-## Lesson 915: kENGINE Course (Chapter 0xBA: Add a Level)
+## Lesson 1014: kENGINE Course (Chapter 0xBA: Add a Level)
 This lesson will teach how to add a new kind of content, the level, and check that each level row has a map file that keeps its promise.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xBA-add-a-level.md) to read the lesson and see the code.
 
-## Lesson 916: kENGINE Course (Chapter 0xBB: Document the Pipeline)
+## Lesson 1015: kENGINE Course (Chapter 0xBB: Document the Pipeline)
 This lesson will teach how to let the pipeline describe itself: run load, validate, convert and bundle, and report for each step whether it was really done.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xBB-document-the-pipeline.md) to read the lesson and see the code.
 
-## Lesson 917: kENGINE Course (Chapter 0xBC: Content Tooling Review)
+## Lesson 1016: kENGINE Course (Chapter 0xBC: Content Tooling Review)
 This lesson will teach how to review a content file with a checklist, and give one clear verdict: may it ship or not?
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xBC-content-tooling-review.md) to read the lesson and see the code.
 
-## Lesson 918: kENGINE Course (Chapter 0xBD: Campaign Content)
+## Lesson 1017: kENGINE Course (Chapter 0xBD: Campaign Content)
 This lesson will teach how to build the campaign, the levels in the order of play, from the level rows of the content file.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xBD-campaign-content.md) to read the lesson and see the code.
 
-## Lesson 919: kENGINE Course (Chapter 0xBE: Level List)
+## Lesson 1018: kENGINE Course (Chapter 0xBE: Level List)
 This lesson will teach how to move a selection up and down through the campaign, with the last level leading back to the first.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xBE-level-list.md) to read the lesson and see the code.
 
-## Lesson 920: kENGINE Course (Chapter 0xBF: Content Milestone Complete)
+## Lesson 1019: kENGINE Course (Chapter 0xBF: Content Milestone Complete)
 This lesson will teach how to finish block 24: from one content file, review the content, build the campaign, find the map of every level, and say with good reason "this can be played".
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xBF-content-milestone-complete.md) to read the lesson and see the code.
 
-## Lesson 921: kENGINE Course (Chapter 0xC0: Campaign Design)
+## Lesson 1020: kENGINE Course (Chapter 0xC0: Campaign Design)
 This lesson will teach how to plan a whole campaign before you build it. Six levels are written down as text plans, a script turns the plans into Tiled maps, and a small program shows every map from above with its doors, keys, enemies and exit.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC0-campaign-design.md) to read the lesson and see the code.
 
-## Lesson 922: kENGINE Course (Chapter 0xC1: Level One)
+## Lesson 1021: kENGINE Course (Chapter 0xC1: Level One)
 This lesson will teach how to step into the first map. You see the Gatehouse through the eyes of the player, walk through its rooms, open doors, climb two steps, find a secret and leave through the exit.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC1-level-one.md) to read the lesson and see the code.
 
-## Lesson 923: kENGINE Course (Chapter 0xC2: Level Two)
+## Lesson 1022: kENGINE Course (Chapter 0xC2: Level Two)
 This lesson will teach how to fill the levels with things. Items lie on the floor and give health, armor, rounds, weapons and keys.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC2-level-two.md) to read the lesson and see the code.
 
-## Lesson 924: kENGINE Course (Chapter 0xC3: Level Three)
+## Lesson 1023: kENGINE Course (Chapter 0xC3: Level Three)
 This lesson will teach how to give the player four weapons. Bullets hit at once, pellets spread, rockets fly and explode.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC3-level-three.md) to read the lesson and see the code.
 
-## Lesson 925: kENGINE Course (Chapter 0xC4: Level Four)
+## Lesson 1024: kENGINE Course (Chapter 0xC4: Level Four)
 This lesson will teach how to bring the enemies to life. They see you, hear your shots, find their way around shelves and attack with a warning you can react to.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC4-level-four.md) to read the lesson and see the code.
 
-## Lesson 926: kENGINE Course (Chapter 0xC5: Level Five)
+## Lesson 1025: kENGINE Course (Chapter 0xC5: Level Five)
 This lesson will teach how to add sounds, and a bot that plays like you: it sees the level, sends commands, collects, fights and leaves.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC5-level-five.md) to read the lesson and see the code.
 
-## Lesson 927: kENGINE Course (Chapter 0xC6: Level Six)
+## Lesson 1026: kENGINE Course (Chapter 0xC6: Level Six)
 This lesson will teach how to meet the last guard. The sixth level is one big room with one big enemy. He has 900 health, throws three fireballs at once when he is angry, and the exit stays locked while he lives.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC6-level-six.md) to read the lesson and see the code.
 
-## Lesson 928: kENGINE Course (Chapter 0xC7: Campaign Flow)
+## Lesson 1027: kENGINE Course (Chapter 0xC7: Campaign Flow)
 This lesson will teach how to turn six levels into one game. You start in the Gatehouse with a pistol, carry your weapons and your wounds from level to level, try a level again when you die, and see your totals at the end.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC7-campaign-flow.md) to read the lesson and see the code.
 
-## Lesson 929: kENGINE Course (Chapter 0xC8: Intro Screen)
+## Lesson 1028: kENGINE Course (Chapter 0xC8: Intro Screen)
 This lesson will teach how to start the game with a story whose letters appear one after the other, like on an old typewriter.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC8-intro-screen.md) to read the lesson and see the code.
 
-## Lesson 930: kENGINE Course (Chapter 0xC9: Title Menu)
+## Lesson 1029: kENGINE Course (Chapter 0xC9: Title Menu)
 This lesson will teach how to build the title menu, and how `Escape` stops a running level and shows the same menu over it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xC9-title-menu.md) to read the lesson and see the code.
 
-## Lesson 931: kENGINE Course (Chapter 0xCA: Options Screen)
+## Lesson 1030: kENGINE Course (Chapter 0xCA: Options Screen)
 This lesson will teach how to change volume, mouse speed, view angle and fullscreen in the game, and remember them the next time it starts.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xCA-options-screen.md) to read the lesson and see the code.
 
-## Lesson 932: kENGINE Course (Chapter 0xCB: Key Binds)
+## Lesson 1031: kENGINE Course (Chapter 0xCB: Key Binds)
 This lesson will teach how to let the player choose the keys. A key that is already taken is swapped, so no action is ever left without a key.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xCB-key-binds.md) to read the lesson and see the code.
 
-## Lesson 933: kENGINE Course (Chapter 0xCC: Save Slots)
+## Lesson 1032: kENGINE Course (Chapter 0xCC: Save Slots)
 This lesson will teach how to save at any moment of a level into one of three slots and go on from exactly there later.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xCC-save-slots.md) to read the lesson and see the code.
 
-## Lesson 934: kENGINE Course (Chapter 0xCD: End Screen)
+## Lesson 1033: kENGINE Course (Chapter 0xCD: End Screen)
 This lesson will teach how to show kills, items, secrets, time and score after each level, and the whole run with a rank after the last one.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xCD-end-screen.md) to read the lesson and see the code.
 
-## Lesson 935: kENGINE Course (Chapter 0xCE: Shell Flow)
+## Lesson 1034: kENGINE Course (Chapter 0xCE: Shell Flow)
 This lesson will teach how to build all menus from one table of data and walk through them with one short function.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xCE-shell-flow.md) to read the lesson and see the code.
 
-## Lesson 936: kENGINE Course (Chapter 0xCF: Shell Milestone)
+## Lesson 1035: kENGINE Course (Chapter 0xCF: Shell Milestone)
 This lesson will teach how to complete the game from the title to the ending and back, and prove it with a test that presses the menu keys and lets the bot play all six levels.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xCF-shell-milestone.md) to read the lesson and see the code.
 
-## Lesson 937: kENGINE Course (Chapter 0xD0: Weapon Balance)
+## Lesson 1036: kENGINE Course (Chapter 0xD0: Weapon Balance)
 This lesson will teach how to find out what each weapon really does. A program takes the weapons to a firing range, lets the bot aim, and prints damage per second and the time to kill for four distances.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD0-weapon-balance.md) to read the lesson and see the code.
 
-## Lesson 938: kENGINE Course (Chapter 0xD1: Enemy Balance)
+## Lesson 1037: kENGINE Course (Chapter 0xD1: Enemy Balance)
 This lesson will teach how to measure how dangerous each enemy is. The bot fights every enemy alone, 25 times on each difficulty, and a report prints the health it lost.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD1-enemy-balance.md) to read the lesson and see the code.
 
-## Lesson 939: kENGINE Course (Chapter 0xD2: Ammo Balance)
+## Lesson 1038: kENGINE Course (Chapter 0xD2: Ammo Balance)
 This lesson will teach how to find out if the levels hold the right amount of ammunition. A report counts every round that lies in a level, every round the bot takes, and every round it fires.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD2-ammo-balance.md) to read the lesson and see the code.
 
-## Lesson 940: kENGINE Course (Chapter 0xD3: Pacing)
+## Lesson 1039: kENGINE Course (Chapter 0xD3: Pacing)
 This lesson will teach how to see the rhythm of a level on one line. A program follows the bot through the campaign and writes one letter for every two seconds: F for a fight, w for walking, l for looking around.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD3-pacing.md) to read the lesson and see the code.
 
-## Lesson 941: kENGINE Course (Chapter 0xD4: Secrets)
+## Lesson 1040: kENGINE Course (Chapter 0xD4: Secrets)
 This lesson will teach how to check the secrets of the campaign. For every level a program finds the hidden door in the map, lists what lies behind it, and sends the bot in.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD4-secrets.md) to read the lesson and see the code.
 
-## Lesson 942: kENGINE Course (Chapter 0xD5: Difficulty Tuning)
+## Lesson 1041: kENGINE Course (Chapter 0xD5: Difficulty Tuning)
 This lesson will teach how to find out what "easy", "normal" and "hard" change. Two small tables in the code do all the work.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD5-difficulty-tuning.md) to read the lesson and see the code.
 
-## Lesson 943: kENGINE Course (Chapter 0xD6: Playtest Notes)
+## Lesson 1042: kENGINE Course (Chapter 0xD6: Playtest Notes)
 This lesson will teach how to write a playtest log. Every important event of a run becomes one row in a file: a shot, a kill, a hit, an item.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD6-playtest-notes.md) to read the lesson and see the code.
 
-## Lesson 944: kENGINE Course (Chapter 0xD7: Balance Milestone)
+## Lesson 1043: kENGINE Course (Chapter 0xD7: Balance Milestone)
 This lesson will teach how to write down twelve promises about the balance of the finished game, each with a smallest and a largest value, and let a program check them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD7-balance-milestone.md) to read the lesson and see the code.
 
-## Lesson 945: kENGINE Course (Chapter 0xD8: QA Checklist)
+## Lesson 1044: kENGINE Course (Chapter 0xD8: QA Checklist)
 This lesson will teach how to let a program check that everything works before the game goes out to other people.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD8-qa-checklist.md) to read the lesson and see the code.
 
-## Lesson 946: kENGINE Course (Chapter 0xD9: Bug Log)
+## Lesson 1045: kENGINE Course (Chapter 0xD9: Bug Log)
 This lesson will teach how to keep a bug log, with six real bugs from this project.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xD9-bug-log.md) to read the lesson and see the code.
 
-## Lesson 947: kENGINE Course (Chapter 0xDA: Polish Pass)
+## Lesson 1046: kENGINE Course (Chapter 0xDA: Polish Pass)
 This lesson will teach how to polish the feel of the game: the screen shakes when a rocket explodes, and flashes when you are hurt or pick something up.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xDA-polish-pass.md) to read the lesson and see the code.
 
-## Lesson 948: kENGINE Course (Chapter 0xDB: Release Checklist)
+## Lesson 1047: kENGINE Course (Chapter 0xDB: Release Checklist)
 This lesson will teach what to check before a release: that every file is what its name says, that every source has its license, and that no saves of our own are left in the folder.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xDB-release-checklist.md) to read the lesson and see the code.
 
-## Lesson 949: kENGINE Course (Chapter 0xDC: Final QA)
+## Lesson 1048: kENGINE Course (Chapter 0xDC: Final QA)
 This lesson will teach how to find the bugs that nobody thought of.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xDC-final-qa.md) to read the lesson and see the code.
 
-## Lesson 950: kENGINE Course (Chapter 0xDD: Release Notes)
+## Lesson 1049: kENGINE Course (Chapter 0xDD: Release Notes)
 This lesson will teach how to keep one small text file with a line for every change, and let a program turn it into release notes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xDD-release-notes.md) to read the lesson and see the code.
 
-## Lesson 951: kENGINE Course (Chapter 0xDE: Version Number)
+## Lesson 1050: kENGINE Course (Chapter 0xDE: Version Number)
 This lesson will teach why a program needs a version number, and how to answer the first question after every bug report: which version do you have?
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xDE-version-number.md) to read the lesson and see the code.
 
-## Lesson 952: kENGINE Course (Chapter 0xDF: Credits)
+## Lesson 1051: kENGINE Course (Chapter 0xDF: Credits)
 This lesson will teach how to let the credits move slowly up the screen after the ending, and answer an honest question: who made this, and with what?
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xDF-credits.md) to read the lesson and see the code.
 
-## Lesson 953: kENGINE Course (Chapter 0xE0: Frame Time)
+## Lesson 1052: kENGINE Course (Chapter 0xE0: Frame Time)
 This lesson will teach how to measure how fast the game is, and why a number like "60 frames per second" hides the moments that hurt.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE0-frame-time.md) to read the lesson and see the code.
 
-## Lesson 954: kENGINE Course (Chapter 0xE1: Memory Use)
+## Lesson 1053: kENGINE Course (Chapter 0xE1: Memory Use)
 This lesson will teach how to find out how many megabytes the game uses, which part is the largest, and whether it loses memory over time.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE1-memory-use.md) to read the lesson and see the code.
 
-## Lesson 955: kENGINE Course (Chapter 0xE2: Load Time)
+## Lesson 1054: kENGINE Course (Chapter 0xE2: Load Time)
 This lesson will teach how to measure each part of the wait between the double-click and the title menu, and why a first time is different from a second time.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE2-load-time.md) to read the lesson and see the code.
 
-## Lesson 956: kENGINE Course (Chapter 0xE3: Frame Budget)
+## Lesson 1055: kENGINE Course (Chapter 0xE3: Frame Budget)
 This lesson will teach how to divide the fixed time of a frame into updating, drawing and waiting, and what happens when it is used up.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE3-frame-budget.md) to read the lesson and see the code.
 
-## Lesson 957: kENGINE Course (Chapter 0xE4: Profiling)
+## Lesson 1056: kENGINE Course (Chapter 0xE4: Profiling)
 This lesson will teach how to use a profiler to find out which function needs how much time.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE4-profiling.md) to read the lesson and see the code.
 
-## Lesson 958: kENGINE Course (Chapter 0xE5: Optimization)
+## Lesson 1057: kENGINE Course (Chapter 0xE5: Optimization)
 This lesson will teach how to optimize what the profile shows: drawing the same walls again in every frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE5-optimization.md) to read the lesson and see the code.
 
-## Lesson 959: kENGINE Course (Chapter 0xE6: Performance Milestone)
+## Lesson 1058: kENGINE Course (Chapter 0xE6: Performance Milestone)
 This lesson will teach how to set five limits for speed, memory and loading, let the bot play the whole campaign, and let the program say "met" or "missed".
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE6-performance-milestone.md) to read the lesson and see the code.
 
-## Lesson 960: kENGINE Course (Chapter 0xE7: Performance Review)
+## Lesson 1059: kENGINE Course (Chapter 0xE7: Performance Review)
 This lesson will teach how to notice when a game becomes a little slower with every change.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE7-performance-review.md) to read the lesson and see the code.
 
-## Lesson 961: kENGINE Course (Chapter 0xE8: Package Manifest)
+## Lesson 1060: kENGINE Course (Chapter 0xE8: Package Manifest)
 This lesson will teach how to list every file the game needs, and say clearly which one is missing or damaged.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE8-package-manifest.md) to read the lesson and see the code.
 
-## Lesson 962: kENGINE Course (Chapter 0xE9: Build Script)
+## Lesson 1061: kENGINE Course (Chapter 0xE9: Build Script)
 This lesson will teach how to make a release with one script, so that no step is ever forgotten.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xE9-build-script.md) to read the lesson and see the code.
 
-## Lesson 963: kENGINE Course (Chapter 0xEA: App Bundle)
+## Lesson 1062: kENGINE Course (Chapter 0xEA: App Bundle)
 This lesson will teach how to turn the program and its files into one thing that looks like an app on a Mac: `kENGINE.app`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xEA-app-bundle.md) to read the lesson and see the code.
 
-## Lesson 964: kENGINE Course (Chapter 0xEB: App Icon)
+## Lesson 1063: kENGINE Course (Chapter 0xEB: App Icon)
 This lesson will teach how to make the icon that players click on. One picture of 1024 x 1024 pixels becomes ten pictures in one file, and macOS shows the one that fits.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xEB-app-icon.md) to read the lesson and see the code.
 
-## Lesson 965: kENGINE Course (Chapter 0xEC: Asset Paths)
+## Lesson 1064: kENGINE Course (Chapter 0xEC: Asset Paths)
 This lesson will teach how to make the game find its files no matter who starts it and from where, and give saves, options and keys a proper home.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xEC-asset-paths.md) to read the lesson and see the code.
 
-## Lesson 966: kENGINE Course (Chapter 0xED: Self-Contained Libraries)
+## Lesson 1065: kENGINE Course (Chapter 0xED: Self-Contained Libraries)
 This lesson will teach how to make an app that needs nothing but macOS. So far it starts only on a computer where raylib is installed.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xED-self-contained-libraries.md) to read the lesson and see the code.
 
-## Lesson 967: kENGINE Course (Chapter 0xEE: Code Signing and Release)
+## Lesson 1066: kENGINE Course (Chapter 0xEE: Code Signing and Release)
 This lesson will teach how to seal the app so that every change is noticed, pack it into one file that can be handed out, and write down its checksum.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xEE-code-signing-and-release.md) to read the lesson and see the code.
 
-## Lesson 968: kENGINE Course (Chapter 0xEF: Packaging Milestone)
+## Lesson 1067: kENGINE Course (Chapter 0xEF: Packaging Milestone)
 This lesson will teach how to bring the whole part together. One command tests the game, builds it, puts it into an app, seals it, packs it, unpacks it in a strange place and starts it there.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xEF-packaging-milestone.md) to read the lesson and see the code.
 
-## Lesson 969: kENGINE Course (Chapter 0xF0: Mod Support)
+## Lesson 1068: kENGINE Course (Chapter 0xF0: Mod Support)
 This lesson will teach how to let players change the game without touching our files. A folder with pictures, sounds or maps in it, put into the right place, replaces the originals.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF0-mod-support.md) to read the lesson and see the code.
 
-## Lesson 970: kENGINE Course (Chapter 0xF1: Map Packs)
+## Lesson 1069: kENGINE Course (Chapter 0xF1: Map Packs)
 This lesson will teach how to play campaigns that other people made. A map pack is a folder with maps and a small text list.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF1-map-packs.md) to read the lesson and see the code.
 
-## Lesson 971: kENGINE Course (Chapter 0xF2: The Engine Library)
+## Lesson 1070: kENGINE Course (Chapter 0xF2: The Engine Library)
 This lesson will teach how to cut the reusable part out of the game. At the end there is one file, `libkengine.a`, and a folder with 25 headers.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF2-engine-library.md) to read the lesson and see the code.
 
-## Lesson 972: kENGINE Course (Chapter 0xF3: A Second Game)
+## Lesson 1071: kENGINE Course (Chapter 0xF3: A Second Game)
 This lesson will teach how to build a small, complete game on the library, and not another shooter. *Lantern Cave* is seen from above and played in turns.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF3-a-second-game.md) to read the lesson and see the code.
 
-## Lesson 973: kENGINE Course (Chapter 0xF4: API Documentation)
+## Lesson 1072: kENGINE Course (Chapter 0xF4: API Documentation)
 This lesson will teach how to write a reference for the library, a list of every function with its meaning and its parameters.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF4-api-documentation.md) to read the lesson and see the code.
 
-## Lesson 974: kENGINE Course (Chapter 0xF5: Demo Replay)
+## Lesson 1073: kENGINE Course (Chapter 0xF5: Demo Replay)
 This lesson will teach how to record a level while you play it, and watch it again, step by step and exactly. The file is small, because it holds only what you pressed and not what you saw.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF5-demo-replay.md) to read the lesson and see the code.
 
-## Lesson 975: kENGINE Course (Chapter 0xF6: Save Migration)
+## Lesson 1074: kENGINE Course (Chapter 0xF6: Save Migration)
 This lesson will teach how to change the format of the save files without losing a single saved game. An old file is converted step by step when it is loaded, and the old one is kept beside the new.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF6-save-migration.md) to read the lesson and see the code.
 
-## Lesson 976: kENGINE Course (Chapter 0xF7: Beyond Milestone)
+## Lesson 1075: kENGINE Course (Chapter 0xF7: Beyond Milestone)
 This lesson will teach how to use everything of this part at the same time, as one player would. A single test plays the role of that player.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF7-beyond-milestone.md) to read the lesson and see the code.
 
-## Lesson 977: kENGINE Course (Chapter 0xF8: Appendix: Build and Make)
+## Lesson 1076: kENGINE Course (Chapter 0xF8: Appendix: Build and Make)
 This lesson will teach how to look up every compiler flag and every make rule of this book in one place, and find out with one command whether your computer has all the tools.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF8-appendix-build-and-make.md) to read the lesson and see the code.
 
-## Lesson 978: kENGINE Course (Chapter 0xF9: Appendix: raylib)
+## Lesson 1077: kENGINE Course (Chapter 0xF9: Appendix: raylib)
 This lesson will teach how to find every raylib function this book calls, what it does, and the lesson that explains it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xF9-appendix-raylib.md) to read the lesson and see the code.
 
-## Lesson 979: kENGINE Course (Chapter 0xFA: Appendix: Aseprite)
+## Lesson 1078: kENGINE Course (Chapter 0xFA: Appendix: Aseprite)
 This lesson will teach how to look up every Aseprite command and every script function this book uses, and draw, export and check a small animated coin with them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xFA-appendix-aseprite.md) to read the lesson and see the code.
 
-## Lesson 980: kENGINE Course (Chapter 0xFB: Appendix: Tiled)
+## Lesson 1079: kENGINE Course (Chapter 0xFB: Appendix: Tiled)
 This lesson will teach how to look up everything a map of this book may contain, build a small level by hand, and let a program find the mistakes in it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xFB-appendix-tiled.md) to read the lesson and see the code.
 
-## Lesson 981: kENGINE Course (Chapter 0xFC: Appendix: lldb)
+## Lesson 1080: kENGINE Course (Chapter 0xFC: Appendix: lldb)
 This lesson will teach how to find three planted bugs with a debugger and three checking tools, and look up the commands later.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xFC-appendix-lldb.md) to read the lesson and see the code.
 
-## Lesson 982: kENGINE Course (Chapter 0xFD: Appendix: Glossary)
+## Lesson 1081: kENGINE Course (Chapter 0xFD: Appendix: Glossary)
 This lesson will teach how to look up any word this book has defined, on a page or with a program. By the end you will be able to read a table from a text file, search it, and keep a list of more than a thousand entries in order without sorting it by hand.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xFD-appendix-glossary.md) to read the lesson and see the code.
 
-## Lesson 983: kENGINE Course (Chapter 0xFE: The Road to kDOOM)
+## Lesson 1082: kENGINE Course (Chapter 0xFE: The Road to kDOOM)
 This lesson will teach how to see how much of a real Doom engine you already know, and write a small file in the format that Doom has used since 1993.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xFE-the-road-to-kdoom.md) to read the lesson and see the code.
 
-## Lesson 984: kENGINE Course (Chapter 0xFF: The Last Lesson)
+## Lesson 1083: kENGINE Course (Chapter 0xFF: The Last Lesson)
 This lesson will teach how to look back at what was built, count it honestly, name what is missing, and choose what to do next.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE/blob/main/CHAPTERS/chapter-0xFF-the-last-lesson.md) to read the lesson and see the code.
@@ -5194,242 +5697,242 @@ This lesson will teach how to look back at what was built, count it honestly, na
 
 # kENGINE Hacking Course
 
-## Lesson 985: kENGINE Hacking Course (Chapter 00: Setup)
+## Lesson 1084: kENGINE Hacking Course (Chapter 00: Setup)
 This lesson will teach you to install the tools, build the kENGINE game from source, and run its deterministic self-check so you have a known program to study.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-00-setup.md) to read the lesson and see the code.
 
-## Lesson 986: kENGINE Hacking Course (Chapter 01: What Reverse Engineering Is)
+## Lesson 1085: kENGINE Hacking Course (Chapter 01: What Reverse Engineering Is)
 This lesson will teach you to understand what it means to read a program that has already been compiled, and why doing it to your own code is the honest way to learn.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-01-what-is-reverse-engineering.md) to read the lesson and see the code.
 
-## Lesson 987: kENGINE Hacking Course (Chapter 02: From C to arm64)
+## Lesson 1086: kENGINE Hacking Course (Chapter 02: From C to arm64)
 This lesson will teach you to watch one kENGINE function become arm64 instructions, and learn to read a prologue, a call and a return.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-02-from-c-to-arm64.md) to read the lesson and see the code.
 
-## Lesson 988: kENGINE Hacking Course (Chapter 03: The Mach-O File)
+## Lesson 1087: kENGINE Hacking Course (Chapter 03: The Mach-O File)
 This lesson will teach you to learn the parts of a macOS program file, the segments and sections, and read them with otool and nm.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-03-the-mach-o-file.md) to read the lesson and see the code.
 
-## Lesson 989: kENGINE Hacking Course (Chapter 04: The Toolbox)
+## Lesson 1088: kENGINE Hacking Course (Chapter 04: The Toolbox)
 This lesson will teach you to meet lldb, gdb, nm, otool, strings and Ghidra, each used on a kENGINE function you can name.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-04-the-toolbox.md) to read the lesson and see the code.
 
-## Lesson 990: kENGINE Hacking Course (Chapter 05: Static and Dynamic)
+## Lesson 1089: kENGINE Hacking Course (Chapter 05: Static and Dynamic)
 This lesson will teach you to learn the difference between reading code at rest and watching it run, and when each one answers the question faster.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-05-static-and-dynamic.md) to read the lesson and see the code.
 
-## Lesson 991: kENGINE Hacking Course (Chapter 06: Symbols and strip)
+## Lesson 1090: kENGINE Hacking Course (Chapter 06: Symbols and strip)
 This lesson will teach you to see what a name gives you in a program, and what the strip tool takes away, by building the game with and without symbols.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-06-symbols-and-strip.md) to read the lesson and see the code.
 
-## Lesson 992: kENGINE Hacking Course (Chapter 07: Opening the Program in Ghidra)
+## Lesson 1091: kENGINE Hacking Course (Chapter 07: Opening the Program in Ghidra)
 This lesson will teach you to load the game into Ghidra, let it analyze, and find main and game_run.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-07-opening-in-ghidra.md) to read the lesson and see the code.
 
-## Lesson 993: kENGINE Hacking Course (Chapter 08: Reading the Simulation)
+## Lesson 1092: kENGINE Hacking Course (Chapter 08: Reading the Simulation)
 This lesson will teach you to read sim_tick, the heart of the game, in the disassembler and match it to your own sim.c.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-08-reading-sim-tick.md) to read the lesson and see the code.
 
-## Lesson 994: kENGINE Hacking Course (Chapter 09: Finding the Data Tables)
+## Lesson 1093: kENGINE Hacking Course (Chapter 09: Finding the Data Tables)
 This lesson will teach you to find the WEAPONS, KINDS and SKILL_DAMAGE tables as bytes in the program and decode them back into the structs from defs.c.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-09-finding-the-tables.md) to read the lesson and see the code.
 
-## Lesson 995: kENGINE Hacking Course (Chapter 10: Records in the Program)
+## Lesson 1094: kENGINE Hacking Course (Chapter 10: Records in the Program)
 This lesson will teach you to work out the field offsets of the player and enemy records from the instructions that read them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-10-records-in-memory.md) to read the lesson and see the code.
 
-## Lesson 996: kENGINE Hacking Course (Chapter 11: Strings as a Map)
+## Lesson 1095: kENGINE Hacking Course (Chapter 11: Strings as a Map)
 This lesson will teach you to use the text in the program to find the menu, HUD and save code without any symbols.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-11-strings-as-a-map.md) to read the lesson and see the code.
 
-## Lesson 997: kENGINE Hacking Course (Chapter 12: Reading Without Symbols)
+## Lesson 1096: kENGINE Hacking Course (Chapter 12: Reading Without Symbols)
 This lesson will teach you to redo the earlier lessons on the stripped build and recover the same functions from structure alone.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-12-reading-without-symbols.md) to read the lesson and see the code.
 
-## Lesson 998: kENGINE Hacking Course (Chapter 13: Your First Breakpoint)
+## Lesson 1097: kENGINE Hacking Course (Chapter 13: Your First Breakpoint)
 This lesson will teach you to stop the game inside player_hurt, read the arguments, and follow the call that lowers health.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-13-first-breakpoint.md) to read the lesson and see the code.
 
-## Lesson 999: kENGINE Hacking Course (Chapter 14: Watching Memory Change)
+## Lesson 1098: kENGINE Hacking Course (Chapter 14: Watching Memory Change)
 This lesson will teach you to find the player health in memory and watch it fall during the self-check run.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-14-watching-memory.md) to read the lesson and see the code.
 
-## Lesson 1000: kENGINE Hacking Course (Chapter 15: The Random Number Generator)
+## Lesson 1099: kENGINE Hacking Course (Chapter 15: The Random Number Generator)
 This lesson will teach you to read rng.c, predict the next value in the debugger, and prove the whole game is decided by one seed.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-15-the-rng.md) to read the lesson and see the code.
 
-## Lesson 1001: kENGINE Hacking Course (Chapter 16: Following a Shot)
+## Lesson 1100: kENGINE Hacking Course (Chapter 16: Following a Shot)
 This lesson will teach you to break on the hitscan path and read the box a bullet hit.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-16-following-a-shot.md) to read the lesson and see the code.
 
-## Lesson 1002: kENGINE Hacking Course (Chapter 17: Mapping the Enemies)
+## Lesson 1101: kENGINE Hacking Course (Chapter 17: Mapping the Enemies)
 This lesson will teach you to walk the array of live enemies in memory and read each one.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-17-mapping-the-enemies.md) to read the lesson and see the code.
 
-## Lesson 1003: kENGINE Hacking Course (Chapter 18: Change a Constant)
+## Lesson 1102: kENGINE Hacking Course (Chapter 18: Change a Constant)
 This lesson will teach you to raise a weapon damage value in a copy of the program and watch the self-check finish faster.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-18-change-a-constant.md) to read the lesson and see the code.
 
-## Lesson 1004: kENGINE Hacking Course (Chapter 19: Patch a Branch)
+## Lesson 1103: kENGINE Hacking Course (Chapter 19: Patch a Branch)
 This lesson will teach you to turn one decision in player_hurt and see the self-check health line change.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-19-patch-a-branch.md) to read the lesson and see the code.
 
-## Lesson 1005: kENGINE Hacking Course (Chapter 20: From the Binary Back to the Source)
+## Lesson 1104: kENGINE Hacking Course (Chapter 20: From the Binary Back to the Source)
 This lesson will teach you to map a change in the program back to the exact C line that produced it, so you can read a difference both ways.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-20-binary-to-source.md) to read the lesson and see the code.
 
-## Lesson 1006: kENGINE Hacking Course (Chapter 21: Why the Signature Matters)
+## Lesson 1105: kENGINE Hacking Course (Chapter 21: Why the Signature Matters)
 This lesson will teach you to see that an edited, unsigned arm64 program will not run, and that re-signing is what lets a study copy start.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-21-why-signing-matters.md) to read the lesson and see the code.
 
-## Lesson 1007: kENGINE Hacking Course (Chapter 22: The Save File by Hand)
+## Lesson 1106: kENGINE Hacking Course (Chapter 22: The Save File by Hand)
 This lesson will teach you to read the KENG header, the version, the chunk count and the five chunks of a real save you make.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-22-the-save-by-hand.md) to read the lesson and see the code.
 
-## Lesson 1008: kENGINE Hacking Course (Chapter 23: The Checksum)
+## Lesson 1107: kENGINE Hacking Course (Chapter 23: The Checksum)
 This lesson will teach you to rebuild codec_crc in a small program and verify the checksum of a real save.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-23-the-checksum.md) to read the lesson and see the code.
 
-## Lesson 1009: kENGINE Hacking Course (Chapter 24: Reading a Save)
+## Lesson 1108: kENGINE Hacking Course (Chapter 24: Reading a Save)
 This lesson will teach you to decode one real save field by field into the player position, health, ammo and keys.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-24-reading-a-save.md) to read the lesson and see the code.
 
-## Lesson 1010: kENGINE Hacking Course (Chapter 25: Editing a Save)
+## Lesson 1109: kENGINE Hacking Course (Chapter 25: Editing a Save)
 This lesson will teach you to change a value, fix the checksum, and watch the game accept the file.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-25-editing-a-save.md) to read the lesson and see the code.
 
-## Lesson 1011: kENGINE Hacking Course (Chapter 26: The Sanity Rules)
+## Lesson 1110: kENGINE Hacking Course (Chapter 26: The Sanity Rules)
 This lesson will teach you to read sane.c and see why a save that is only checksum-correct can still be refused, by forging one that passes the checksum but fails a rule.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-26-the-sanity-rules.md) to read the lesson and see the code.
 
-## Lesson 1012: kENGINE Hacking Course (Chapter 27: Passing Every Rule)
+## Lesson 1111: kENGINE Hacking Course (Chapter 27: Passing Every Rule)
 This lesson will teach you to forge a save that passes every rule, and reason about what sanity checking can and cannot prove.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-27-passing-every-rule.md) to read the lesson and see the code.
 
-## Lesson 1013: kENGINE Hacking Course (Chapter 28: Save Migration)
+## Lesson 1112: kENGINE Hacking Course (Chapter 28: Save Migration)
 This lesson will teach you to read migrate.c and see how a version-1 file becomes a version-2 file on load, and what a changed version field can and cannot do.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-28-save-migration.md) to read the lesson and see the code.
 
-## Lesson 1014: kENGINE Hacking Course (Chapter 29: The Demo Format)
+## Lesson 1113: kENGINE Hacking Course (Chapter 29: The Demo Format)
 This lesson will teach you to read demo.c: the header, the recorded commands, and the end checksum that ties a demo to one outcome.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-29-the-demo-format.md) to read the lesson and see the code.
 
-## Lesson 1015: kENGINE Hacking Course (Chapter 30: Forging a Demo)
+## Lesson 1114: kENGINE Hacking Course (Chapter 30: Forging a Demo)
 This lesson will teach you to change one recorded command and watch the end checksum refuse it, then reason about why replay integrity holds.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-30-forging-a-demo.md) to read the lesson and see the code.
 
-## Lesson 1016: kENGINE Hacking Course (Chapter 31: Map Packs and Paths)
+## Lesson 1115: kENGINE Hacking Course (Chapter 31: Map Packs and Paths)
 This lesson will teach you to see how the game refuses a mod or pack that tries to escape its folder with a parent path, a symlink or a hard link.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-31-map-packs-and-paths.md) to read the lesson and see the code.
 
-## Lesson 1017: kENGINE Hacking Course (Chapter 32: What Signing Protects)
+## Lesson 1116: kENGINE Hacking Course (Chapter 32: What Signing Protects)
 This lesson will teach you to tamper with a signed copy and watch codesign catch it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-32-what-signing-protects.md) to read the lesson and see the code.
 
-## Lesson 1018: kENGINE Hacking Course (Chapter 33: Hardened Runtime)
+## Lesson 1117: kENGINE Hacking Course (Chapter 33: Hardened Runtime)
 This lesson will teach you to turn on the hardened runtime on a copy and see it block the debugger, and learn what that costs a developer.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-33-hardened-runtime.md) to read the lesson and see the code.
 
-## Lesson 1019: kENGINE Hacking Course (Chapter 34: Writing a Better Check)
+## Lesson 1118: kENGINE Hacking Course (Chapter 34: Writing a Better Check)
 This lesson will teach you to add one new sanity rule to your own sane.c that closes a gap you found, and test it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-34-writing-a-better-check.md) to read the lesson and see the code.
 
-## Lesson 1020: kENGINE Hacking Course (Chapter 35: The Threat Model)
+## Lesson 1119: kENGINE Hacking Course (Chapter 35: The Threat Model)
 This lesson will teach you to decide which of these defenses matter for a single-player game, and which are theater.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-35-threat-model.md) to read the lesson and see the code.
 
-## Lesson 1021: kENGINE Hacking Course (Chapter 36: The Final Challenge)
+## Lesson 1120: kENGINE Hacking Course (Chapter 36: The Final Challenge)
 This lesson will teach you to find three planted changes in a stripped build using only the tools from this book, and write up each one with its address, its instruction and its matching source line.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/chapter-36-the-crackme.md) to read the lesson and see the code.
 
-## Lesson 1022: kENGINE Hacking Course (Appendix 01: Every lldb Command This Course Uses)
+## Lesson 1121: kENGINE Hacking Course (Appendix 01: Every lldb Command This Course Uses)
 This lesson will teach every lldb command this course uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-01-lldb-commands.md) to read the lesson and see the code.
 
-## Lesson 1023: kENGINE Hacking Course (Appendix 02: gdb for This Course)
+## Lesson 1122: kENGINE Hacking Course (Appendix 02: gdb for This Course)
 This lesson will teach gdb for this course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-02-gdb-commands.md) to read the lesson and see the code.
 
-## Lesson 1024: kENGINE Hacking Course (Appendix 03: Ghidra for This Course)
+## Lesson 1123: kENGINE Hacking Course (Appendix 03: Ghidra for This Course)
 This lesson will teach Ghidra for this course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-03-ghidra.md) to read the lesson and see the code.
 
-## Lesson 1025: kENGINE Hacking Course (Appendix 04: nm, otool and strings Reference)
+## Lesson 1124: kENGINE Hacking Course (Appendix 04: nm, otool and strings Reference)
 This lesson will teach the nm, otool and strings reference.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-04-nm-otool-strings.md) to read the lesson and see the code.
 
-## Lesson 1026: kENGINE Hacking Course (Appendix 05: The arm64 Instructions You Will See)
+## Lesson 1125: kENGINE Hacking Course (Appendix 05: The arm64 Instructions You Will See)
 This lesson will teach the arm64 instructions you will see.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-05-arm64-instructions.md) to read the lesson and see the code.
 
-## Lesson 1027: kENGINE Hacking Course (Appendix 06: The Mach-O Layout of the kENGINE Build)
+## Lesson 1126: kENGINE Hacking Course (Appendix 06: The Mach-O Layout of the kENGINE Build)
 This lesson will teach the Mach-O layout of the kENGINE build.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-06-mach-o-layout.md) to read the lesson and see the code.
 
-## Lesson 1028: kENGINE Hacking Course (Appendix 07: The KENG Save Format)
+## Lesson 1127: kENGINE Hacking Course (Appendix 07: The KENG Save Format)
 This lesson will teach the KENG save format.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-07-save-format.md) to read the lesson and see the code.
 
-## Lesson 1029: kENGINE Hacking Course (Appendix 08: The Demo Format)
+## Lesson 1128: kENGINE Hacking Course (Appendix 08: The Demo Format)
 This lesson will teach the demo format.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-08-demo-format.md) to read the lesson and see the code.
 
-## Lesson 1030: kENGINE Hacking Course (Appendix 09: The Checksum and the Sanity Rules)
+## Lesson 1129: kENGINE Hacking Course (Appendix 09: The Checksum and the Sanity Rules)
 This lesson will teach the checksum and the sanity rules.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-09-checksum-and-rules.md) to read the lesson and see the code.
 
-## Lesson 1031: kENGINE Hacking Course (Appendix 10: Glossary)
+## Lesson 1130: kENGINE Hacking Course (Appendix 10: Glossary)
 This lesson will teach the glossary.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-10-glossary.md) to read the lesson and see the code.
 
-## Lesson 1032: kENGINE Hacking Course (Appendix 11: Credits)
+## Lesson 1131: kENGINE Hacking Course (Appendix 11: Credits)
 This lesson will teach the credits.
 
 -> Click [HERE](https://github.com/mytechnotalent/kENGINE-Hacking/blob/main/CHAPTERS/appendix-11-credits.md) to read the lesson and see the code.
@@ -5438,367 +5941,367 @@ This lesson will teach the credits.
 
 # kDOOM Development Course
 
-## Lesson 1033: kDOOM Development Course (Preamble 0: Setup)
+## Lesson 1132: kDOOM Development Course (Preamble 0: Setup)
 This lesson will teach install GCC, Make and raylib 5.5, then build and run the finished kDOOM so you know your tools work before you write a single line.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
 
-## Lesson 1034: kDOOM Development Course (Preamble 1: What Is a Computer?)
+## Lesson 1133: kDOOM Development Course (Preamble 1: What Is a Computer?)
 This lesson will teach know what the processor, memory, storage, files, programs and the operating system are, what compiling does, and what a game loop and "frames per second" mean, each tied to something kDOOM really does.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-01-what-is-a-computer.md) to read the lesson and see the code.
 
-## Lesson 1035: kDOOM Development Course (Preamble 2: Binary and Hexadecimal)
+## Lesson 1134: kDOOM Development Course (Preamble 2: Binary and Hexadecimal)
 This lesson will teach read and convert numbers in decimal, binary and hexadecimal, understand how negative numbers are stored, and decode the first 12 bytes of `doom1.wad` by hand, including the little-endian byte order Doom uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-02-binary-and-hexadecimal.md) to read the lesson and see the code.
 
-## Lesson 1036: kDOOM Development Course (Preamble 3: The Terminal)
+## Lesson 1135: kDOOM Development Course (Preamble 3: The Terminal)
 This lesson will teach move around folders, run programs with arguments, and read exit codes in PowerShell and Git Bash, and understand the PATH variable that lets you type `gcc` from anywhere.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-03-the-terminal.md) to read the lesson and see the code.
 
-## Lesson 1037: kDOOM Development Course (Preamble 4: Your First C Program)
+## Lesson 1136: kDOOM Development Course (Preamble 4: Your First C Program)
 This lesson will teach write, compile and run a C program; know what `#include`, `main`, `printf` and `return 0` mean; read compiler errors and warnings; and understand every option kDOOM's Makefile passes to GCC.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-04-your-first-c-program.md) to read the lesson and see the code.
 
-## Lesson 1038: kDOOM Development Course (Preamble 5: Variables and Types)
+## Lesson 1137: kDOOM Development Course (Preamble 5: Variables and Types)
 This lesson will teach declare variables of every type kDOOM uses (`int`, `float`, `char`, `bool`, `uint8_t`, `int16_t`, `int32_t`, `size_t`), know their sizes and ranges, and predict what happens on overflow and in conversions and casts.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-05-variables-and-types.md) to read the lesson and see the code.
 
-## Lesson 1039: kDOOM Development Course (Preamble 6: Operators and Expressions)
+## Lesson 1138: kDOOM Development Course (Preamble 6: Operators and Expressions)
 This lesson will teach read and write every kind of C expression kDOOM uses: arithmetic and `%`, comparisons, `&&` `||` `!` with short-circuiting, the bitwise operators, compound assignment, `++` and `--`, the conditional `?:` and the comma operator, and know how integer promotion and precedence decide the result.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-06-operators-and-expressions.md) to read the lesson and see the code.
 
-## Lesson 1040: kDOOM Development Course (Preamble 7: Control Flow)
+## Lesson 1139: kDOOM Development Course (Preamble 7: Control Flow)
 This lesson will teach make programs choose and repeat with `if`/`else`, `for`, `while`, `do`-`while` and `switch`, leave loops and functions early with `break`, `continue` and `return`, and recognize each pattern in kDOOM's real loops.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-07-control-flow.md) to read the lesson and see the code.
 
-## Lesson 1041: kDOOM Development Course (Preamble 8: Functions)
+## Lesson 1140: kDOOM Development Course (Preamble 8: Functions)
 This lesson will teach define and call functions with parameters and return values, tell declarations, definitions and prototypes apart, keep helpers private with `static`, write a recursive function like kDOOM's BSP walk, and document every function in kDOOM's Doxygen style within the 8-line rule.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-08-functions.md) to read the lesson and see the code.
 
-## Lesson 1042: kDOOM Development Course (Preamble 9: Arrays and Strings)
+## Lesson 1141: kDOOM Development Course (Preamble 9: Arrays and Strings)
 This lesson will teach store many values of one type side by side in memory, find any one of them by its number, and handle text the way C and the WAD format do.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-09-arrays-and-strings.md) to read the lesson and see the code.
 
-## Lesson 1043: kDOOM Development Course (Preamble 10: Pointers)
+## Lesson 1142: kDOOM Development Course (Preamble 10: Pointers)
 This lesson will teach understand addresses and pointers well enough to read every `*`, `&`, `->` and `const` in kDOOM, including pointer arithmetic over WAD bytes and tables of functions.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-10-pointers.md) to read the lesson and see the code.
 
-## Lesson 1044: kDOOM Development Course (Preamble 11: Structs, Enums and Typedef)
+## Lesson 1143: kDOOM Development Course (Preamble 11: Structs, Enums and Typedef)
 This lesson will teach group related values into records, give numbers names, and build records in one expression, exactly as the kDOOM headers do.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-11-structs-enums-typedef.md) to read the lesson and see the code.
 
-## Lesson 1045: kDOOM Development Course (Preamble 12: Memory)
+## Lesson 1144: kDOOM Development Course (Preamble 12: Memory)
 This lesson will teach know where every object in a C program lives, how long it lives, and how kDOOM asks for and gives back memory with `malloc`, `calloc`, `realloc` and `free`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-12-memory.md) to read the lesson and see the code.
 
-## Lesson 1046: kDOOM Development Course (Preamble 13: Many Files)
+## Lesson 1145: kDOOM Development Course (Preamble 13: Many Files)
 This lesson will teach understand how kDOOM's 13 `.c` files and 12 `.h` files become one program: the preprocessor, headers, `extern`, `static`, compiling, and linking with raylib and Windows.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-13-many-files.md) to read the lesson and see the code.
 
-## Lesson 1047: kDOOM Development Course (Preamble 14: The Standard Library)
+## Lesson 1146: kDOOM Development Course (Preamble 14: The Standard Library)
 This lesson will teach know every C standard library function kDOOM calls: its header, its exact signature, what the C11 standard says it does, and the kDOOM line that uses it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-14-the-standard-library.md) to read the lesson and see the code.
 
-## Lesson 1048: kDOOM Development Course (Preamble 15: Make)
+## Lesson 1147: kDOOM Development Course (Preamble 15: Make)
 This lesson will teach understand what `make` does, read every line of the kDOOM Makefile, and write a Makefile of your own in the same style.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-15-make.md) to read the lesson and see the code.
 
-## Lesson 1049: kDOOM Development Course (Preamble 16: What Is raylib?)
+## Lesson 1148: kDOOM Development Course (Preamble 16: What Is raylib?)
 This lesson will teach understand what a library is, what raylib 5.5 is made of, and how kDOOM finds it and links it into `kdoom.exe`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-16-what-is-raylib.md) to read the lesson and see the code.
 
-## Lesson 1050: kDOOM Development Course (Preamble 17: The Window and the Game Loop)
+## Lesson 1149: kDOOM Development Course (Preamble 17: The Window and the Game Loop)
 This lesson will teach open a raylib window, draw frames in a loop, measure time, and understand how kDOOM runs its game at a fixed 35 ticks per second while drawing as many frames as the screen allows.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-17-the-window-and-the-game-loop.md) to read the lesson and see the code.
 
-## Lesson 1051: kDOOM Development Course (Preamble 18: Input)
+## Lesson 1150: kDOOM Development Course (Preamble 18: Input)
 This lesson will teach read the keyboard and mouse with raylib, understand exactly when a key counts as "down" or "pressed", and see why kDOOM latches presses between ticks.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-18-input.md) to read the lesson and see the code.
 
-## Lesson 1052: kDOOM Development Course (Preamble 19: Images and Textures)
+## Lesson 1151: kDOOM Development Course (Preamble 19: Images and Textures)
 This lesson will teach know the difference between a raylib `Image` and a `Texture2D`, upload truecolor pixels to the graphics card every frame, and draw them scaled into the largest 4:3 rectangle of the window.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-19-images-and-textures.md) to read the lesson and see the code.
 
-## Lesson 1053: kDOOM Development Course (Preamble 20: Sound)
+## Lesson 1152: kDOOM Development Course (Preamble 20: Sound)
 This lesson will teach understand digital sound (samples, sample rate, sample size, channels), raylib's audio device, waves, sounds and sound aliases, volume and pan, and the layout of a Doom sound lump, so that Chapter 25 can turn Doom's sounds into raylib sounds.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-20-sound.md) to read the lesson and see the code.
 
-## Lesson 1054: kDOOM Development Course (Preamble 21: Maths for a 3D Game)
+## Lesson 1153: kDOOM Development Course (Preamble 21: Maths for a 3D Game)
 This lesson will teach learn the coordinates, angles, trigonometry, vectors, dot and cross products, interpolation and perspective projection that kDOOM uses, each with a worked numeric example and the kDOOM or Doom code that uses it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-21-maths-for-a-3d-game.md) to read the lesson and see the code.
 
-## Lesson 1055: kDOOM Development Course (Preamble 22: What Is Doom?)
+## Lesson 1154: kDOOM Development Course (Preamble 22: What Is Doom?)
 This lesson will teach understand the Doom data kDOOM plays: WAD files and their lumps, the map lumps and the BSP tree, the palette and colormaps, the picture formats, the 35 Hz tic, thing types and linedef specials, and where Ultimate Doom Builder and OTEX fit in.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-22-what-is-doom.md) to read the lesson and see the code.
 
-## Lesson 1056: kDOOM Development Course (Preamble 23: The Code Style)
+## Lesson 1155: kDOOM Development Course (Preamble 23: The Code Style)
 This lesson will teach learn the exact rules every kDOOM source file follows, so you can read any file at a glance and write your own code the same way from Chapter 1 on.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/preamble-23-the-code-style.md) to read the lesson and see the code.
 
-## Lesson 1057: kDOOM Development Course (Chapter 1: The Project Skeleton)
+## Lesson 1156: kDOOM Development Course (Chapter 1: The Project Skeleton)
 This lesson will teach set up the kDOOM folder, the build recipe, the settings file and the Windows icon, so that one word, `make`, turns the source code into `kdoom.exe`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-01-the-project-skeleton.md) to read the lesson and see the code.
 
-## Lesson 1058: kDOOM Development Course (Chapter 2: wad.h)
+## Lesson 1157: kDOOM Development Course (Chapter 2: wad.h)
 This lesson will teach write the header that describes one lump of a WAD file and declares every function the rest of kDOOM uses to read WAD files.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-02-wad-h.md) to read the lesson and see the code.
 
-## Lesson 1059: kDOOM Development Course (Chapter 3: wad.c)
+## Lesson 1158: kDOOM Development Course (Chapter 3: wad.c)
 This lesson will teach write the code that reads whole WAD files into memory, builds one table of every lump, and finds lumps by name.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-03-wad-c.md) to read the lesson and see the code.
 
-## Lesson 1060: kDOOM Development Course (Chapter 4: gfx.h)
+## Lesson 1159: kDOOM Development Course (Chapter 4: gfx.h)
 This lesson will teach write the header that describes kDOOM's pictures, the two colour tables and every graphics function the rest of the game may call.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-04-gfx-h.md) to read the lesson and see the code.
 
-## Lesson 1061: kDOOM Development Course (Chapter 5: Patches and Textures)
+## Lesson 1160: kDOOM Development Course (Chapter 5: Patches and Textures)
 This lesson will teach write the half of `src/gfx.c` that decodes Doom patches and builds wall textures from `PNAMES`, `TEXTURE1` and `TEXTURE2`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-05-patches-and-textures.md) to read the lesson and see the code.
 
-## Lesson 1062: kDOOM Development Course (Chapter 6: Animations, Switches and Sprites)
+## Lesson 1161: kDOOM Development Course (Chapter 6: Animations, Switches and Sprites)
 This lesson will teach finish `src/gfx.c`: animated textures and flats, switch pairs, the sprite lookup and the public start-up function `gfx_init`, then see real Doom textures in a raylib window.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-06-animations-switches-sprites.md) to read the lesson and see the code.
 
-## Lesson 1063: kDOOM Development Course (Chapter 7: map.h)
+## Lesson 1162: kDOOM Development Course (Chapter 7: map.h)
 This lesson will teach write the header that describes a loaded Doom map in memory: its vertices, sectors, sidedefs, linedefs, BSP segments, subsectors, nodes and things, and the functions that load a map and answer geometric questions about it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-07-map-h.md) to read the lesson and see the code.
 
-## Lesson 1064: kDOOM Development Course (Chapter 8: Loading a Map)
+## Lesson 1163: kDOOM Development Course (Chapter 8: Loading a Map)
 This lesson will teach read the eight map lumps of a Doom map out of the WAD, turn every record into the in-memory types of `map.h`, and link them together with pointers.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-08-loading-a-map.md) to read the lesson and see the code.
 
-## Lesson 1065: kDOOM Development Course (Chapter 9: Map Geometry)
+## Lesson 1164: kDOOM Development Course (Chapter 9: Map Geometry)
 This lesson will teach answer the geometric questions the whole game asks about a map: which side of a line a point is on, which subsector and sector contain a point, where a path crosses a wall, and how far a point is from a wall.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-09-map-geometry.md) to read the lesson and see the code.
 
-## Lesson 1066: kDOOM Development Course (Chapter 10: The Thing Table)
+## Lesson 1165: kDOOM Development Course (Chapter 10: The Thing Table)
 This lesson will teach describe every monster, item, decoration, projectile and effect that kDOOM knows as one row of a constant table, and write the function that finds a row.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-10-the-thing-table.md) to read the lesson and see the code.
 
-## Lesson 1067: kDOOM Development Course (Chapter 11: mobj.h)
+## Lesson 1166: kDOOM Development Course (Chapter 11: mobj.h)
 This lesson will teach declare the map object, the record that holds one live monster, item, projectile or effect, and the functions that create, move, hurt and remove it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-11-mobj-h.md) to read the lesson and see the code.
 
-## Lesson 1068: kDOOM Development Course (Chapter 12: Spawning and States)
+## Lesson 1167: kDOOM Development Course (Chapter 12: Spawning and States)
 This lesson will teach write the part of `mobj.c` that creates objects, frees them, and animates them through their frame sequences once per tick.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-12-spawning-and-states.md) to read the lesson and see the code.
 
-## Lesson 1069: kDOOM Development Course (Chapter 13: Movement and Collision)
+## Lesson 1168: kDOOM Development Course (Chapter 13: Movement and Collision)
 This lesson will teach write the code that decides whether an object may move to a new spot, so that walls, ledges, low ceilings and other solid objects stop it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-13-movement-and-collision.md) to read the lesson and see the code.
 
-## Lesson 1070: kDOOM Development Course (Chapter 14: Sight, Shots and Damage)
+## Lesson 1169: kDOOM Development Course (Chapter 14: Sight, Shots and Damage)
 This lesson will teach write the part of `mobj.c` that decides who can see whom, fires bullets and projectiles, hurts and kills objects, and blows things up.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-14-sight-shots-and-damage.md) to read the lesson and see the code.
 
-## Lesson 1071: kDOOM Development Course (Chapter 15: Monster AI)
+## Lesson 1170: kDOOM Development Course (Chapter 15: Monster AI)
 This lesson will teach give every monster a brain: notice the player, walk toward it, choose between a claw and a fireball, and fire on the right frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-15-monster-ai.md) to read the lesson and see the code.
 
-## Lesson 1072: kDOOM Development Course (Chapter 16: player.h)
+## Lesson 1171: kDOOM Development Course (Chapter 16: player.h)
 This lesson will teach write the header that describes one tick of player input (`ticcmd_t`), everything the game remembers about the player (`player_t`), what a weapon is (`weapon_t`), and the four functions the rest of kDOOM calls to run the player.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-16-player-h.md) to read the lesson and see the code.
 
-## Lesson 1073: kDOOM Development Course (Chapter 17: Player Movement)
+## Lesson 1172: kDOOM Development Course (Chapter 17: Player Movement)
 This lesson will teach start `src/player.c` and write everything that moves the player: thrust from the ticcmd, momentum and friction, sliding along walls, jumping, gravity, the eye height and the weapon bob, plus the three public functions that create, reset and run the player.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-17-player-movement.md) to read the lesson and see the code.
 
-## Lesson 1074: kDOOM Development Course (Chapter 18: Weapons)
+## Lesson 1173: kDOOM Development Course (Chapter 18: Weapons)
 This lesson will teach write the weapon table and the code that switches weapons, runs the firing animation, spends ammo and fires bullets, melee hits and projectiles.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-18-weapons.md) to read the lesson and see the code.
 
-## Lesson 1075: kDOOM Development Course (Chapter 19: Pickups, Power-ups and Use)
+## Lesson 1174: kDOOM Development Course (Chapter 19: Pickups, Power-ups and Use)
 This lesson will teach finish `src/player.c`: the table of everything the player can pick up and the functions that give it, the power-up timers, the use key, the tick of a living player, armor, and `player_absorb`, which turns incoming damage into lost health.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-19-pickups-powerups-use.md) to read the lesson and see the code.
 
-## Lesson 1076: kDOOM Development Course (Chapter 20: spec.h and the Specials Table)
+## Lesson 1175: kDOOM Development Course (Chapter 20: spec.h and the Specials Table)
 This lesson will teach write the public header of the specials module and the top of `spec.c`: the constants, the record types, the table that describes every supported vanilla linedef action as one row of data, and the small helper functions that every action in the next chapters shares.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-20-specials-table.md) to read the lesson and see the code.
 
-## Lesson 1077: kDOOM Development Course (Chapter 21: Movers: Doors and Lifts)
+## Lesson 1176: kDOOM Development Course (Chapter 21: Movers: Doors and Lifts)
 This lesson will teach write the mover engine that moves every floor and ceiling one tic at a time, and on top of it every door and lift action.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-21-doors-and-lifts.md) to read the lesson and see the code.
 
-## Lesson 1078: kDOOM Development Course (Chapter 22: Floors, Ceilings, Crushers and Stairs)
+## Lesson 1177: kDOOM Development Course (Chapter 22: Floors, Ceilings, Crushers and Stairs)
 This lesson will teach write every floor, ceiling, crusher, staircase and donut action, each one a few lines on top of the mover engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-22-floors-ceilings-crushers-stairs.md) to read the lesson and see the code.
 
-## Lesson 1079: kDOOM Development Course (Chapter 23: Lights and Sector Effects)
+## Lesson 1178: kDOOM Development Course (Chapter 23: Lights and Sector Effects)
 This lesson will teach make sector lights change when a line is triggered, make flickering, strobing, glowing and fire lights run every tick, hurt the player on nukage and slime, scroll wall textures and start the two timed doors.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-23-lights-and-sector-effects.md) to read the lesson and see the code.
 
-## Lesson 1080: kDOOM Development Course (Chapter 24: Triggers)
+## Lesson 1179: kDOOM Development Course (Chapter 24: Triggers)
 This lesson will teach connect the specials table to the world: run a special when a line is used, walked over or shot, flip and pop back switch textures, teleport, exit the level, run the boss-death rules, and write the six public functions of `spec.h`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-24-triggers.md) to read the lesson and see the code.
 
-## Lesson 1081: kDOOM Development Course (Chapter 25: Sound)
+## Lesson 1180: kDOOM Development Course (Chapter 25: Sound)
 This lesson will teach turn Doom's DMX sound lumps into raylib sounds and play them with distance volume and stereo panning.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-25-sound.md) to read the lesson and see the code.
 
-## Lesson 1082: kDOOM Development Course (Chapter 26: render.h and the Frame)
+## Lesson 1181: kDOOM Development Course (Chapter 26: render.h and the Frame)
 This lesson will teach write the renderer's public header, the data and constants every part of the renderer shares, and the camera maths that turns a point on the map into a column on the screen.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-26-the-frame.md) to read the lesson and see the code.
 
-## Lesson 1083: kDOOM Development Course (Chapter 27: Columns and Light)
+## Lesson 1182: kDOOM Development Course (Chapter 27: Columns and Light)
 This lesson will teach turn palette textures and flats into shaded truecolor samples with nearest, linear, trilinear and anisotropic filtering, build mipmaps, implement sector light modes, dynamic lights and procedural brightmaps, and apply GPU post-processing (bloom, depth ambient occlusion and FXAA).
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-27-columns-and-light.md) to read the lesson and see the code.
 
-## Lesson 1084: kDOOM Development Course (Chapter 28: Walls and the BSP Walk)
+## Lesson 1183: kDOOM Development Course (Chapter 28: Walls and the BSP Walk)
 This lesson will teach walk the map's BSP tree from the nearest space to the farthest and draw every visible wall, one screen column at a time, closing columns as solid walls fill them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-28-walls-and-the-bsp-walk.md) to read the lesson and see the code.
 
-## Lesson 1085: kDOOM Development Course (Chapter 29: Floors, Ceilings and the Sky)
+## Lesson 1184: kDOOM Development Course (Chapter 29: Floors, Ceilings and the Sky)
 This lesson will teach fill the space above and below every wall column with a perspective-correct floor, a ceiling, or the sky.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-29-floors-ceilings-sky.md) to read the lesson and see the code.
 
-## Lesson 1086: kDOOM Development Course (Chapter 30: Sprites and Masked Walls)
+## Lesson 1185: kDOOM Development Course (Chapter 30: Sprites and Masked Walls)
 This lesson will teach draw every monster, item and see-through wall in the right place, at the right size, hidden behind the right walls, from the farthest to the nearest.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-30-sprites-and-masked-walls.md) to read the lesson and see the code.
 
-## Lesson 1087: kDOOM Development Course (Chapter 31: The Automap)
+## Lesson 1186: kDOOM Development Course (Chapter 31: The Automap)
 This lesson will teach draw a top-down map of every wall the player has seen, in Doom's colours, with a white arrow for the player, into the same 32-bit RGBA framebuffer the 3D view uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-31-the-automap.md) to read the lesson and see the code.
 
-## Lesson 1088: kDOOM Development Course (Chapter 32: The Status Bar)
+## Lesson 1187: kDOOM Development Course (Chapter 32: The Status Bar)
 This lesson will teach draw the weapon in the player's hands and Doom's status bar (numbers, face, keys, arms), and choose the palette tint and power-up colormap for the frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-32-the-status-bar.md) to read the lesson and see the code.
 
-## Lesson 1089: kDOOM Development Course (Chapter 33: The Game)
+## Lesson 1188: kDOOM Development Course (Chapter 33: The Game)
 This lesson will teach tie every module together into a game: load a map and spawn what belongs to the skill, advance the world one tick at a time in a fixed order, and handle exits, secret exits, death and restart.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-33-the-game.md) to read the lesson and see the code.
 
-## Lesson 1090: kDOOM Development Course (Chapter 34: main.c)
+## Lesson 1189: kDOOM Development Course (Chapter 34: main.c)
 This lesson will teach write the program's entry point: read the command line and `kdoom.cfg` video/quality options, create a resizable high-DPI window, pick the dynamic render target, upload the 32-bit RGBA framebuffer, run the GPU post-processing shader, and drive the game at a fixed 35 ticks per second with smooth interpolated drawing.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-34-main-c.md) to read the lesson and see the code.
 
-## Lesson 1091: kDOOM Development Course (Chapter 35: The Complete Game)
+## Lesson 1190: kDOOM Development Course (Chapter 35: The Complete Game)
 This lesson will teach build the finished kDOOM from a clean folder, run it, check every feature in the game, play your own Ultimate Doom Builder map with OTEX, and see the whole architecture at once.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/chapter-35-the-complete-game.md) to read the lesson and see the code.
 
-## Lesson 1092: kDOOM Development Course (Appendix 1: Every raylib Function kDOOM Calls)
+## Lesson 1191: kDOOM Development Course (Appendix 1: Every raylib Function kDOOM Calls)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-01-raylib-functions.md) to read the lesson and see the code.
 
-## Lesson 1093: kDOOM Development Course (Appendix 2: The WAD Format)
+## Lesson 1192: kDOOM Development Course (Appendix 2: The WAD Format)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-02-wad-format.md) to read the lesson and see the code.
 
-## Lesson 1094: kDOOM Development Course (Appendix 3: The Map Lumps)
+## Lesson 1193: kDOOM Development Course (Appendix 3: The Map Lumps)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-03-map-lumps.md) to read the lesson and see the code.
 
-## Lesson 1095: kDOOM Development Course (Appendix 4: Graphics Formats)
+## Lesson 1194: kDOOM Development Course (Appendix 4: Graphics Formats)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-04-graphics-formats.md) to read the lesson and see the code.
 
-## Lesson 1096: kDOOM Development Course (Appendix 5: Linedef Specials)
+## Lesson 1195: kDOOM Development Course (Appendix 5: Linedef Specials)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-05-linedef-specials.md) to read the lesson and see the code.
 
-## Lesson 1097: kDOOM Development Course (Appendix 6: Thing Types)
+## Lesson 1196: kDOOM Development Course (Appendix 6: Thing Types)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-06-thing-types.md) to read the lesson and see the code.
 
-## Lesson 1098: kDOOM Development Course (Appendix 7: C Operator Precedence)
+## Lesson 1197: kDOOM Development Course (Appendix 7: C Operator Precedence)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-07-c-operator-precedence.md) to read the lesson and see the code.
 
-## Lesson 1099: kDOOM Development Course (Appendix 8: The Code Style)
+## Lesson 1198: kDOOM Development Course (Appendix 8: The Code Style)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-08-code-style.md) to read the lesson and see the code.
 
-## Lesson 1100: kDOOM Development Course (Appendix 9: Debugging)
+## Lesson 1199: kDOOM Development Course (Appendix 9: Debugging)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-09-debugging.md) to read the lesson and see the code.
 
-## Lesson 1101: kDOOM Development Course (Appendix 10: Troubleshooting)
+## Lesson 1200: kDOOM Development Course (Appendix 10: Troubleshooting)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-10-troubleshooting.md) to read the lesson and see the code.
 
-## Lesson 1102: kDOOM Development Course (Appendix 11: Glossary)
+## Lesson 1201: kDOOM Development Course (Appendix 11: Glossary)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-11-glossary.md) to read the lesson and see the code.
 
-## Lesson 1103: kDOOM Development Course (Appendix 12: Sources)
+## Lesson 1202: kDOOM Development Course (Appendix 12: Sources)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-12-sources.md) to read the lesson and see the code.
 
-## Lesson 1104: kDOOM Development Course (Appendix 13: Exercises Index)
+## Lesson 1203: kDOOM Development Course (Appendix 13: Exercises Index)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-13-exercises-index.md) to read the lesson and see the code.
 
-## Lesson 1105: kDOOM Development Course (Appendix 14: Credits)
+## Lesson 1204: kDOOM Development Course (Appendix 14: Credits)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Development/blob/main/CHAPTERS/appendix-14-credits.md) to read the lesson and see the code.
@@ -5807,1278 +6310,779 @@ This lesson will teach the kDOOM reference material for the course.
 
 # kDOOM Hacking Course
 
-## Lesson 1106: kDOOM Hacking Course (Preamble 0: Setup)
+## Lesson 1205: kDOOM Hacking Course (Preamble 0: Setup)
 This lesson will teach install GCC, Make and raylib 5.5, then build and run the finished kDOOM so you know your tools work before you write a single line.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
 
-## Lesson 1107: kDOOM Hacking Course (Preamble 1: What Is a Computer?)
+## Lesson 1206: kDOOM Hacking Course (Preamble 1: What Is a Computer?)
 This lesson will teach know what the processor, memory, storage, files, programs and the operating system are, what compiling does, and what a game loop and "frames per second" mean, each tied to something kDOOM really does.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-01-what-is-a-computer.md) to read the lesson and see the code.
 
-## Lesson 1108: kDOOM Hacking Course (Preamble 2: Binary and Hexadecimal)
+## Lesson 1207: kDOOM Hacking Course (Preamble 2: Binary and Hexadecimal)
 This lesson will teach read and convert numbers in decimal, binary and hexadecimal, understand how negative numbers are stored, and decode the first 12 bytes of `doom1.wad` by hand, including the little-endian byte order Doom uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-02-binary-and-hexadecimal.md) to read the lesson and see the code.
 
-## Lesson 1109: kDOOM Hacking Course (Preamble 3: The Terminal)
+## Lesson 1208: kDOOM Hacking Course (Preamble 3: The Terminal)
 This lesson will teach move around folders, run programs with arguments, and read exit codes in PowerShell and Git Bash, and understand the PATH variable that lets you type `gcc` from anywhere.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-03-the-terminal.md) to read the lesson and see the code.
 
-## Lesson 1110: kDOOM Hacking Course (Preamble 4: Your First C Program)
+## Lesson 1209: kDOOM Hacking Course (Preamble 4: Your First C Program)
 This lesson will teach write, compile and run a C program; know what `#include`, `main`, `printf` and `return 0` mean; read compiler errors and warnings; and understand every option kDOOM's Makefile passes to GCC.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-04-your-first-c-program.md) to read the lesson and see the code.
 
-## Lesson 1111: kDOOM Hacking Course (Preamble 5: Variables and Types)
+## Lesson 1210: kDOOM Hacking Course (Preamble 5: Variables and Types)
 This lesson will teach declare variables of every type kDOOM uses (`int`, `float`, `char`, `bool`, `uint8_t`, `int16_t`, `int32_t`, `size_t`), know their sizes and ranges, and predict what happens on overflow and in conversions and casts.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-05-variables-and-types.md) to read the lesson and see the code.
 
-## Lesson 1112: kDOOM Hacking Course (Preamble 6: Operators and Expressions)
+## Lesson 1211: kDOOM Hacking Course (Preamble 6: Operators and Expressions)
 This lesson will teach read and write every kind of C expression kDOOM uses: arithmetic and `%`, comparisons, `&&` `||` `!` with short-circuiting, the bitwise operators, compound assignment, `++` and `--`, the conditional `?:` and the comma operator, and know how integer promotion and precedence decide the result.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-06-operators-and-expressions.md) to read the lesson and see the code.
 
-## Lesson 1113: kDOOM Hacking Course (Preamble 7: Control Flow)
+## Lesson 1212: kDOOM Hacking Course (Preamble 7: Control Flow)
 This lesson will teach make programs choose and repeat with `if`/`else`, `for`, `while`, `do`-`while` and `switch`, leave loops and functions early with `break`, `continue` and `return`, and recognize each pattern in kDOOM's real loops.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-07-control-flow.md) to read the lesson and see the code.
 
-## Lesson 1114: kDOOM Hacking Course (Preamble 8: Functions)
+## Lesson 1213: kDOOM Hacking Course (Preamble 8: Functions)
 This lesson will teach define and call functions with parameters and return values, tell declarations, definitions and prototypes apart, keep helpers private with `static`, write a recursive function like kDOOM's BSP walk, and document every function in kDOOM's Doxygen style within the 8-line rule.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-08-functions.md) to read the lesson and see the code.
 
-## Lesson 1115: kDOOM Hacking Course (Preamble 9: Arrays and Strings)
+## Lesson 1214: kDOOM Hacking Course (Preamble 9: Arrays and Strings)
 This lesson will teach store many values of one type side by side in memory, find any one of them by its number, and handle text the way C and the WAD format do.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-09-arrays-and-strings.md) to read the lesson and see the code.
 
-## Lesson 1116: kDOOM Hacking Course (Preamble 10: Pointers)
+## Lesson 1215: kDOOM Hacking Course (Preamble 10: Pointers)
 This lesson will teach understand addresses and pointers well enough to read every `*`, `&`, `->` and `const` in kDOOM, including pointer arithmetic over WAD bytes and tables of functions.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-10-pointers.md) to read the lesson and see the code.
 
-## Lesson 1117: kDOOM Hacking Course (Preamble 11: Structs, Enums and Typedef)
+## Lesson 1216: kDOOM Hacking Course (Preamble 11: Structs, Enums and Typedef)
 This lesson will teach group related values into records, give numbers names, and build records in one expression, exactly as the kDOOM headers do.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-11-structs-enums-typedef.md) to read the lesson and see the code.
 
-## Lesson 1118: kDOOM Hacking Course (Preamble 12: Memory)
+## Lesson 1217: kDOOM Hacking Course (Preamble 12: Memory)
 This lesson will teach know where every object in a C program lives, how long it lives, and how kDOOM asks for and gives back memory with `malloc`, `calloc`, `realloc` and `free`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-12-memory.md) to read the lesson and see the code.
 
-## Lesson 1119: kDOOM Hacking Course (Preamble 13: Many Files)
+## Lesson 1218: kDOOM Hacking Course (Preamble 13: Many Files)
 This lesson will teach understand how kDOOM's 13 `.c` files and 12 `.h` files become one program: the preprocessor, headers, `extern`, `static`, compiling, and linking with raylib and Windows.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-13-many-files.md) to read the lesson and see the code.
 
-## Lesson 1120: kDOOM Hacking Course (Preamble 14: The Standard Library)
+## Lesson 1219: kDOOM Hacking Course (Preamble 14: The Standard Library)
 This lesson will teach know every C standard library function kDOOM calls: its header, its exact signature, what the C11 standard says it does, and the kDOOM line that uses it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-14-the-standard-library.md) to read the lesson and see the code.
 
-## Lesson 1121: kDOOM Hacking Course (Preamble 15: Make)
+## Lesson 1220: kDOOM Hacking Course (Preamble 15: Make)
 This lesson will teach understand what `make` does, read every line of the kDOOM Makefile, and write a Makefile of your own in the same style.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-15-make.md) to read the lesson and see the code.
 
-## Lesson 1122: kDOOM Hacking Course (Preamble 16: What Is raylib?)
+## Lesson 1221: kDOOM Hacking Course (Preamble 16: What Is raylib?)
 This lesson will teach understand what a library is, what raylib 5.5 is made of, and how kDOOM finds it and links it into `kdoom.exe`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-16-what-is-raylib.md) to read the lesson and see the code.
 
-## Lesson 1123: kDOOM Hacking Course (Preamble 17: The Window and the Game Loop)
+## Lesson 1222: kDOOM Hacking Course (Preamble 17: The Window and the Game Loop)
 This lesson will teach open a raylib window, draw frames in a loop, measure time, and understand how kDOOM runs its game at a fixed 35 ticks per second while drawing as many frames as the screen allows.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-17-the-window-and-the-game-loop.md) to read the lesson and see the code.
 
-## Lesson 1124: kDOOM Hacking Course (Preamble 18: Input)
+## Lesson 1223: kDOOM Hacking Course (Preamble 18: Input)
 This lesson will teach read the keyboard and mouse with raylib, understand exactly when a key counts as "down" or "pressed", and see why kDOOM latches presses between ticks.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-18-input.md) to read the lesson and see the code.
 
-## Lesson 1125: kDOOM Hacking Course (Preamble 19: Images and Textures)
+## Lesson 1224: kDOOM Hacking Course (Preamble 19: Images and Textures)
 This lesson will teach know the difference between a raylib `Image` and a `Texture2D`, upload truecolor pixels to the graphics card every frame, and draw them scaled into the largest 4:3 rectangle of the window.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-19-images-and-textures.md) to read the lesson and see the code.
 
-## Lesson 1126: kDOOM Hacking Course (Preamble 20: Sound)
+## Lesson 1225: kDOOM Hacking Course (Preamble 20: Sound)
 This lesson will teach understand digital sound (samples, sample rate, sample size, channels), raylib's audio device, waves, sounds and sound aliases, volume and pan, and the layout of a Doom sound lump, so that Chapter 25 can turn Doom's sounds into raylib sounds.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-20-sound.md) to read the lesson and see the code.
 
-## Lesson 1127: kDOOM Hacking Course (Preamble 21: Maths for a 3D Game)
+## Lesson 1226: kDOOM Hacking Course (Preamble 21: Maths for a 3D Game)
 This lesson will teach learn the coordinates, angles, trigonometry, vectors, dot and cross products, interpolation and perspective projection that kDOOM uses, each with a worked numeric example and the kDOOM or Doom code that uses it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-21-maths-for-a-3d-game.md) to read the lesson and see the code.
 
-## Lesson 1128: kDOOM Hacking Course (Preamble 22: What Is Doom?)
+## Lesson 1227: kDOOM Hacking Course (Preamble 22: What Is Doom?)
 This lesson will teach understand the Doom data kDOOM plays: WAD files and their lumps, the map lumps and the BSP tree, the palette and colormaps, the picture formats, the 35 Hz tic, thing types and linedef specials, and where a map editor and OTEX fit in.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-22-what-is-doom.md) to read the lesson and see the code.
 
-## Lesson 1129: kDOOM Hacking Course (Preamble 23: The Code Style)
+## Lesson 1228: kDOOM Hacking Course (Preamble 23: The Code Style)
 This lesson will teach learn the exact rules every kDOOM source file follows, so you can read any file at a glance and write your own code the same way from Chapter 1 on.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/preamble-23-the-code-style.md) to read the lesson and see the code.
 
-## Lesson 1130: kDOOM Hacking Course (Chapter 1: The Project Skeleton)
+## Lesson 1229: kDOOM Hacking Course (Chapter 1: The Project Skeleton)
 This lesson will teach set up the kDOOM folder, the build recipe, the settings file and the Windows icon, so that one word, `make`, turns the source code into `kdoom.exe`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-01-the-project-skeleton.md) to read the lesson and see the code.
 
-## Lesson 1131: kDOOM Hacking Course (Chapter 2: wad.h)
+## Lesson 1230: kDOOM Hacking Course (Chapter 2: wad.h)
 This lesson will teach write the header that describes one lump of a WAD file and declares every function the rest of kDOOM uses to read WAD files.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-02-wad-h.md) to read the lesson and see the code.
 
-## Lesson 1132: kDOOM Hacking Course (Chapter 3: wad.c)
+## Lesson 1231: kDOOM Hacking Course (Chapter 3: wad.c)
 This lesson will teach write the code that reads whole WAD files into memory, builds one table of every lump, and finds lumps by name.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-03-wad-c.md) to read the lesson and see the code.
 
-## Lesson 1133: kDOOM Hacking Course (Chapter 4: gfx.h)
+## Lesson 1232: kDOOM Hacking Course (Chapter 4: gfx.h)
 This lesson will teach write the header that describes kDOOM's pictures, the two colour tables and every graphics function the rest of the game may call.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-04-gfx-h.md) to read the lesson and see the code.
 
-## Lesson 1134: kDOOM Hacking Course (Chapter 5: Patches and Textures)
+## Lesson 1233: kDOOM Hacking Course (Chapter 5: Patches and Textures)
 This lesson will teach write the half of `src/gfx.c` that decodes Doom patches and builds wall textures from `PNAMES`, `TEXTURE1` and `TEXTURE2`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-05-patches-and-textures.md) to read the lesson and see the code.
 
-## Lesson 1135: kDOOM Hacking Course (Chapter 6: Animations, Switches and Sprites)
+## Lesson 1234: kDOOM Hacking Course (Chapter 6: Animations, Switches and Sprites)
 This lesson will teach finish `src/gfx.c`: animated textures and flats, switch pairs, the sprite lookup and the public start-up function `gfx_init`, then see real Doom textures in a raylib window.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-06-animations-switches-sprites.md) to read the lesson and see the code.
 
-## Lesson 1136: kDOOM Hacking Course (Chapter 7: map.h)
+## Lesson 1235: kDOOM Hacking Course (Chapter 7: map.h)
 This lesson will teach write the header that describes a loaded Doom map in memory: its vertices, sectors, sidedefs, linedefs, BSP segments, subsectors, nodes and things, and the functions that load a map and answer geometric questions about it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-07-map-h.md) to read the lesson and see the code.
 
-## Lesson 1137: kDOOM Hacking Course (Chapter 8: Loading a Map)
+## Lesson 1236: kDOOM Hacking Course (Chapter 8: Loading a Map)
 This lesson will teach read the eight map lumps of a Doom map out of the WAD, turn every record into the in-memory types of `map.h`, and link them together with pointers.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-08-loading-a-map.md) to read the lesson and see the code.
 
-## Lesson 1138: kDOOM Hacking Course (Chapter 9: Map Geometry)
+## Lesson 1237: kDOOM Hacking Course (Chapter 9: Map Geometry)
 This lesson will teach answer the geometric questions the whole game asks about a map: which side of a line a point is on, which subsector and sector contain a point, where a path crosses a wall, and how far a point is from a wall.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-09-map-geometry.md) to read the lesson and see the code.
 
-## Lesson 1139: kDOOM Hacking Course (Chapter 10: The Thing Table)
+## Lesson 1238: kDOOM Hacking Course (Chapter 10: The Thing Table)
 This lesson will teach describe every monster, item, decoration, projectile and effect that kDOOM knows as one row of a constant table, and write the function that finds a row.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-10-the-thing-table.md) to read the lesson and see the code.
 
-## Lesson 1140: kDOOM Hacking Course (Chapter 11: mobj.h)
+## Lesson 1239: kDOOM Hacking Course (Chapter 11: mobj.h)
 This lesson will teach declare the map object, the record that holds one live monster, item, projectile or effect, and the functions that create, move, hurt and remove it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-11-mobj-h.md) to read the lesson and see the code.
 
-## Lesson 1141: kDOOM Hacking Course (Chapter 12: Spawning and States)
+## Lesson 1240: kDOOM Hacking Course (Chapter 12: Spawning and States)
 This lesson will teach write the part of `mobj.c` that creates objects, frees them, and animates them through their frame sequences once per tick.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-12-spawning-and-states.md) to read the lesson and see the code.
 
-## Lesson 1142: kDOOM Hacking Course (Chapter 13: Movement and Collision)
+## Lesson 1241: kDOOM Hacking Course (Chapter 13: Movement and Collision)
 This lesson will teach write the code that decides whether an object may move to a new spot, so that walls, ledges, low ceilings and other solid objects stop it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-13-movement-and-collision.md) to read the lesson and see the code.
 
-## Lesson 1143: kDOOM Hacking Course (Chapter 14: Sight, Shots and Damage)
+## Lesson 1242: kDOOM Hacking Course (Chapter 14: Sight, Shots and Damage)
 This lesson will teach write the part of `mobj.c` that decides who can see whom, fires bullets and projectiles, hurts and kills objects, and blows things up.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-14-sight-shots-and-damage.md) to read the lesson and see the code.
 
-## Lesson 1144: kDOOM Hacking Course (Chapter 15: Monster AI)
+## Lesson 1243: kDOOM Hacking Course (Chapter 15: Monster AI)
 This lesson will teach give every monster a brain: notice the player, walk toward it, choose between a claw and a fireball, and fire on the right frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-15-monster-ai.md) to read the lesson and see the code.
 
-## Lesson 1145: kDOOM Hacking Course (Chapter 16: player.h)
+## Lesson 1244: kDOOM Hacking Course (Chapter 16: player.h)
 This lesson will teach write the header that describes one tick of player input (`ticcmd_t`), everything the game remembers about the player (`player_t`), what a weapon is (`weapon_t`), and the four functions the rest of kDOOM calls to run the player.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-16-player-h.md) to read the lesson and see the code.
 
-## Lesson 1146: kDOOM Hacking Course (Chapter 17: Player Movement)
+## Lesson 1245: kDOOM Hacking Course (Chapter 17: Player Movement)
 This lesson will teach start `src/player.c` and write everything that moves the player: thrust from the ticcmd, momentum and friction, sliding along walls, jumping, gravity, the eye height and the weapon bob, plus the three public functions that create, reset and run the player.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-17-player-movement.md) to read the lesson and see the code.
 
-## Lesson 1147: kDOOM Hacking Course (Chapter 18: Weapons)
+## Lesson 1246: kDOOM Hacking Course (Chapter 18: Weapons)
 This lesson will teach write the weapon table and the code that switches weapons, runs the firing animation, spends ammo and fires bullets, melee hits and projectiles.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-18-weapons.md) to read the lesson and see the code.
 
-## Lesson 1148: kDOOM Hacking Course (Chapter 19: Pickups, Power-ups and Use)
+## Lesson 1247: kDOOM Hacking Course (Chapter 19: Pickups, Power-ups and Use)
 This lesson will teach finish `src/player.c`: the table of everything the player can pick up and the functions that give it, the power-up timers, the use key, the tick of a living player, armor, and `player_absorb`, which turns incoming damage into lost health.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-19-pickups-powerups-use.md) to read the lesson and see the code.
 
-## Lesson 1149: kDOOM Hacking Course (Chapter 20: spec.h and the Specials Table)
+## Lesson 1248: kDOOM Hacking Course (Chapter 20: spec.h and the Specials Table)
 This lesson will teach write the public header of the specials module and the top of `spec.c`: the constants, the record types, the table that describes every supported vanilla linedef action as one row of data, and the small helper functions that every action in the next chapters shares.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-20-specials-table.md) to read the lesson and see the code.
 
-## Lesson 1150: kDOOM Hacking Course (Chapter 21: Movers: Doors and Lifts)
+## Lesson 1249: kDOOM Hacking Course (Chapter 21: Movers: Doors and Lifts)
 This lesson will teach write the mover engine that moves every floor and ceiling one tic at a time, and on top of it every door and lift action.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-21-doors-and-lifts.md) to read the lesson and see the code.
 
-## Lesson 1151: kDOOM Hacking Course (Chapter 22: Floors, Ceilings, Crushers and Stairs)
+## Lesson 1250: kDOOM Hacking Course (Chapter 22: Floors, Ceilings, Crushers and Stairs)
 This lesson will teach write every floor, ceiling, crusher, staircase and donut action, each one a few lines on top of the mover engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-22-floors-ceilings-crushers-stairs.md) to read the lesson and see the code.
 
-## Lesson 1152: kDOOM Hacking Course (Chapter 23: Lights and Sector Effects)
+## Lesson 1251: kDOOM Hacking Course (Chapter 23: Lights and Sector Effects)
 This lesson will teach make sector lights change when a line is triggered, make flickering, strobing, glowing and fire lights run every tick, hurt the player on nukage and slime, scroll wall textures and start the two timed doors.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-23-lights-and-sector-effects.md) to read the lesson and see the code.
 
-## Lesson 1153: kDOOM Hacking Course (Chapter 24: Triggers)
+## Lesson 1252: kDOOM Hacking Course (Chapter 24: Triggers)
 This lesson will teach connect the specials table to the world: run a special when a line is used, walked over or shot, flip and pop back switch textures, teleport, exit the level, run the boss-death rules, and write the six public functions of `spec.h`.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-24-triggers.md) to read the lesson and see the code.
 
-## Lesson 1154: kDOOM Hacking Course (Chapter 25: Sound)
+## Lesson 1253: kDOOM Hacking Course (Chapter 25: Sound)
 This lesson will teach turn Doom's DMX sound lumps into raylib sounds and play them with distance volume and stereo panning.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-25-sound.md) to read the lesson and see the code.
 
-## Lesson 1155: kDOOM Hacking Course (Chapter 26: render.h and the Frame)
+## Lesson 1254: kDOOM Hacking Course (Chapter 26: render.h and the Frame)
 This lesson will teach write the renderer's public header, the data and constants every part of the renderer shares, and the camera maths that turns a point on the map into a column on the screen.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-26-the-frame.md) to read the lesson and see the code.
 
-## Lesson 1156: kDOOM Hacking Course (Chapter 27: Columns and Light)
+## Lesson 1255: kDOOM Hacking Course (Chapter 27: Columns and Light)
 This lesson will teach turn palette textures and flats into shaded truecolor samples with nearest, linear, trilinear and anisotropic filtering, build mipmaps, implement sector light modes, dynamic lights and procedural brightmaps, and apply GPU post-processing (bloom, depth ambient occlusion and FXAA).
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-27-columns-and-light.md) to read the lesson and see the code.
 
-## Lesson 1157: kDOOM Hacking Course (Chapter 28: Walls and the BSP Walk)
+## Lesson 1256: kDOOM Hacking Course (Chapter 28: Walls and the BSP Walk)
 This lesson will teach walk the map's BSP tree from the nearest space to the farthest and draw every visible wall, one screen column at a time, closing columns as solid walls fill them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-28-walls-and-the-bsp-walk.md) to read the lesson and see the code.
 
-## Lesson 1158: kDOOM Hacking Course (Chapter 29: Floors, Ceilings and the Sky)
+## Lesson 1257: kDOOM Hacking Course (Chapter 29: Floors, Ceilings and the Sky)
 This lesson will teach fill the space above and below every wall column with a perspective-correct floor, a ceiling, or the sky.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-29-floors-ceilings-sky.md) to read the lesson and see the code.
 
-## Lesson 1159: kDOOM Hacking Course (Chapter 30: Sprites and Masked Walls)
+## Lesson 1258: kDOOM Hacking Course (Chapter 30: Sprites and Masked Walls)
 This lesson will teach draw every monster, item and see-through wall in the right place, at the right size, hidden behind the right walls, from the farthest to the nearest.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-30-sprites-and-masked-walls.md) to read the lesson and see the code.
 
-## Lesson 1160: kDOOM Hacking Course (Chapter 31: The Automap)
+## Lesson 1259: kDOOM Hacking Course (Chapter 31: The Automap)
 This lesson will teach draw a top-down map of every wall the player has seen, in Doom's colours, with a white arrow for the player, into the same 32-bit RGBA framebuffer the 3D view uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-31-the-automap.md) to read the lesson and see the code.
 
-## Lesson 1161: kDOOM Hacking Course (Chapter 32: The Status Bar)
+## Lesson 1260: kDOOM Hacking Course (Chapter 32: The Status Bar)
 This lesson will teach draw the weapon in the player's hands and Doom's status bar (numbers, face, keys, arms), and choose the palette tint and power-up colormap for the frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-32-the-status-bar.md) to read the lesson and see the code.
 
-## Lesson 1162: kDOOM Hacking Course (Chapter 33: The Game)
+## Lesson 1261: kDOOM Hacking Course (Chapter 33: The Game)
 This lesson will teach tie every module together into a game: load a map and spawn what belongs to the skill, advance the world one tick at a time in a fixed order, and handle exits, secret exits, death and restart.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-33-the-game.md) to read the lesson and see the code.
 
-## Lesson 1163: kDOOM Hacking Course (Chapter 34: main.c)
+## Lesson 1262: kDOOM Hacking Course (Chapter 34: main.c)
 This lesson will teach write the program's entry point: read the command line and `kdoom.cfg` video/quality options, create a resizable high-DPI window, pick the dynamic render target, upload the 32-bit RGBA framebuffer, run the GPU post-processing shader, and drive the game at a fixed 35 ticks per second with smooth interpolated drawing.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-34-main-c.md) to read the lesson and see the code.
 
-## Lesson 1164: kDOOM Hacking Course (Chapter 35: The Complete Game)
+## Lesson 1263: kDOOM Hacking Course (Chapter 35: The Complete Game)
 This lesson will teach build the finished kDOOM from a clean folder, run it, check every feature in the game, play your own a map editor map with OTEX, and see the whole architecture at once.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/chapter-35-the-complete-game.md) to read the lesson and see the code.
 
-## Lesson 1165: kDOOM Hacking Course (Appendix 1: Every raylib Function kDOOM Calls)
+## Lesson 1264: kDOOM Hacking Course (Appendix 1: Every raylib Function kDOOM Calls)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-01-raylib-functions.md) to read the lesson and see the code.
 
-## Lesson 1166: kDOOM Hacking Course (Appendix 2: The WAD Format)
+## Lesson 1265: kDOOM Hacking Course (Appendix 2: The WAD Format)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-02-wad-format.md) to read the lesson and see the code.
 
-## Lesson 1167: kDOOM Hacking Course (Appendix 3: The Map Lumps)
+## Lesson 1266: kDOOM Hacking Course (Appendix 3: The Map Lumps)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-03-map-lumps.md) to read the lesson and see the code.
 
-## Lesson 1168: kDOOM Hacking Course (Appendix 4: Graphics Formats)
+## Lesson 1267: kDOOM Hacking Course (Appendix 4: Graphics Formats)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-04-graphics-formats.md) to read the lesson and see the code.
 
-## Lesson 1169: kDOOM Hacking Course (Appendix 5: Linedef Specials)
+## Lesson 1268: kDOOM Hacking Course (Appendix 5: Linedef Specials)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-05-linedef-specials.md) to read the lesson and see the code.
 
-## Lesson 1170: kDOOM Hacking Course (Appendix 6: Thing Types)
+## Lesson 1269: kDOOM Hacking Course (Appendix 6: Thing Types)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-06-thing-types.md) to read the lesson and see the code.
 
-## Lesson 1171: kDOOM Hacking Course (Appendix 7: C Operator Precedence)
+## Lesson 1270: kDOOM Hacking Course (Appendix 7: C Operator Precedence)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-07-c-operator-precedence.md) to read the lesson and see the code.
 
-## Lesson 1172: kDOOM Hacking Course (Appendix 8: The Code Style)
+## Lesson 1271: kDOOM Hacking Course (Appendix 8: The Code Style)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-08-code-style.md) to read the lesson and see the code.
 
-## Lesson 1173: kDOOM Hacking Course (Appendix 9: Debugging)
+## Lesson 1272: kDOOM Hacking Course (Appendix 9: Debugging)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-09-debugging.md) to read the lesson and see the code.
 
-## Lesson 1174: kDOOM Hacking Course (Appendix 10: Troubleshooting)
+## Lesson 1273: kDOOM Hacking Course (Appendix 10: Troubleshooting)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-10-troubleshooting.md) to read the lesson and see the code.
 
-## Lesson 1175: kDOOM Hacking Course (Appendix 11: Glossary)
+## Lesson 1274: kDOOM Hacking Course (Appendix 11: Glossary)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-11-glossary.md) to read the lesson and see the code.
 
-## Lesson 1176: kDOOM Hacking Course (Appendix 12: Sources)
+## Lesson 1275: kDOOM Hacking Course (Appendix 12: Sources)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-12-sources.md) to read the lesson and see the code.
 
-## Lesson 1177: kDOOM Hacking Course (Appendix 13: Exercises Index)
+## Lesson 1276: kDOOM Hacking Course (Appendix 13: Exercises Index)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-13-exercises-index.md) to read the lesson and see the code.
 
-## Lesson 1178: kDOOM Hacking Course (Appendix 14: Credits)
+## Lesson 1277: kDOOM Hacking Course (Appendix 14: Credits)
 This lesson will teach the kDOOM reference material for the course.
 
 -> Click [HERE](https://github.com/mytechnotalent/kDOOM-Hacking/blob/main/CHAPTERS/appendix-14-credits.md) to read the lesson and see the code.
 
 # kGB Development Course
 
-## Lesson 1179: kGB Development Course (Preamble 0: Setup)
+## Lesson 1278: kGB Development Course (Preamble 0: Setup)
 This lesson will teach installing RGBDS, PyBoy and mGBA and using them to build and run the finished kGB, so your tools work before you write a line of your own.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
 
-## Lesson 1180: kGB Development Course (Preamble 1: What Is the Game Boy?)
+## Lesson 1279: kGB Development Course (Preamble 1: What Is the Game Boy?)
 This lesson will teach a working mental picture of the DMG hardware: the SM83 CPU, the PPU, the memory map and the cartridge that kGB runs on.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-01-what-is-the-game-boy.md) to read the lesson and see the code.
 
-## Lesson 1181: kGB Development Course (Preamble 2: Binary and Hexadecimal)
+## Lesson 1280: kGB Development Course (Preamble 2: Binary and Hexadecimal)
 This lesson will teach reading and writing bits, bytes, nibbles, hexadecimal and twos complement fluently, the number systems every byte in this book uses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-02-binary-and-hexadecimal.md) to read the lesson and see the code.
 
-## Lesson 1182: kGB Development Course (Preamble 3: The Sharp SM83 CPU)
+## Lesson 1281: kGB Development Course (Preamble 3: The Sharp SM83 CPU)
 This lesson will teach the SM83's registers and flags and how this CPU differs from the Z80 and the Intel 8080 it descends from.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-03-the-sharp-sm83-cpu.md) to read the lesson and see the code.
 
-## Lesson 1183: kGB Development Course (Preamble 4: The Memory Map)
+## Lesson 1282: kGB Development Course (Preamble 4: The Memory Map)
 This lesson will teach every region of the Game Boy's address space -- ROM, VRAM, WRAM, OAM, HRAM and the I/O registers -- and what kGB keeps in each.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-04-the-memory-map.md) to read the lesson and see the code.
 
-## Lesson 1184: kGB Development Course (Preamble 5: SM83 Assembly Basics)
+## Lesson 1283: kGB Development Course (Preamble 5: SM83 Assembly Basics)
 This lesson will teach loads, arithmetic, the stack, jumps and calls well enough to read every routine in kGB.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-05-sm83-assembly-basics.md) to read the lesson and see the code.
 
-## Lesson 1185: kGB Development Course (Preamble 6: The RGBDS Toolchain)
+## Lesson 1284: kGB Development Course (Preamble 6: The RGBDS Toolchain)
 This lesson will teach how rgbasm, rgblink and rgbfix turn a pile of .asm files into a bootable cartridge.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-06-the-rgbds-toolchain.md) to read the lesson and see the code.
 
-## Lesson 1186: kGB Development Course (Preamble 7: Tiles, Sprites and Palettes)
+## Lesson 1285: kGB Development Course (Preamble 7: Tiles, Sprites and Palettes)
 This lesson will teach how the Game Boy draws: 2bpp tiles, the background map, OAM sprites and the palettes that colour them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-07-tiles-sprites-and-palettes.md) to read the lesson and see the code.
 
-## Lesson 1187: kGB Development Course (Preamble 8: Interrupts and the Game Loop)
+## Lesson 1286: kGB Development Course (Preamble 8: Interrupts and the Game Loop)
 This lesson will teach VBlank, the halt instruction, OAM DMA and the shape of a single frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-08-interrupts-and-the-game-loop.md) to read the lesson and see the code.
 
-## Lesson 1188: kGB Development Course (Preamble 9: The Code Style)
+## Lesson 1287: kGB Development Course (Preamble 9: The Code Style)
 This lesson will teach the strict file-header, Doxygen and naming conventions every kGB source file follows, so your code reads like the rest of the engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/preamble-09-the-code-style.md) to read the lesson and see the code.
 
-## Lesson 1189: kGB Development Course (Chapter 1: The Project Skeleton)
+## Lesson 1288: kGB Development Course (Chapter 1: The Project Skeleton)
 This lesson will teach building a source tree, a build script and a Makefile that assemble a complete 32 KiB kGB ROM that boots.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-01-the-project-skeleton.md) to read the lesson and see the code.
 
-## Lesson 1190: kGB Development Course (Chapter 2: hardware.inc)
+## Lesson 1289: kGB Development Course (Chapter 2: hardware.inc)
 This lesson will teach writing hardware.inc, giving a readable name to every Game Boy register and bit the engine touches.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-02-hardware-inc.md) to read the lesson and see the code.
 
-## Lesson 1191: kGB Development Course (Chapter 3: constants.inc)
+## Lesson 1290: kGB Development Course (Chapter 3: constants.inc)
 This lesson will teach writing constants.inc, the one file that fixes where every piece of game state lives and what every tuning number is.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-03-constants-inc.md) to read the lesson and see the code.
 
-## Lesson 1192: kGB Development Course (Chapter 4: The Cartridge Header)
+## Lesson 1291: kGB Development Course (Chapter 4: The Cartridge Header)
 This lesson will teach writing header.asm, placing the entry point at $0100, reserving the header region, and installing the VBlank vector.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-04-the-cartridge-header.md) to read the lesson and see the code.
 
-## Lesson 1193: kGB Development Course (Chapter 5: OAM DMA)
+## Lesson 1292: kGB Development Course (Chapter 5: OAM DMA)
 This lesson will teach writing oam_dma.asm: a routine that copies a tiny DMA-starting stub into high RAM so sprites can be pushed to the hardware every frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-05-oam-dma.md) to read the lesson and see the code.
 
-## Lesson 1194: kGB Development Course (Chapter 6: Reading the Joypad)
+## Lesson 1293: kGB Development Course (Chapter 6: Reading the Joypad)
 This lesson will teach writing input.asm: a routine that strobes the P1 register and builds a single active-high byte of button state in wInput.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-06-reading-the-joypad.md) to read the lesson and see the code.
 
-## Lesson 1195: kGB Development Course (Chapter 7: Random Numbers)
+## Lesson 1294: kGB Development Course (Chapter 7: Random Numbers)
 This lesson will teach writing rng.asm: a seeded 16-bit Galois LFSR that advances eight bits per call, giving the enemies their wander while keeping every run perfectly repeatable.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-07-random-numbers.md) to read the lesson and see the code.
 
-## Lesson 1196: kGB Development Course (Chapter 8: Collision Math)
+## Lesson 1295: kGB Development Course (Chapter 8: Collision Math)
 This lesson will teach writing math.asm: Boxes_Overlap, an axis-aligned overlap test that uses no multiply, folds each axis gap to its absolute value, and reports the answer in the carry flag.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-08-collision-math.md) to read the lesson and see the code.
 
-## Lesson 1197: kGB Development Course (Chapter 9: The Level Table)
+## Lesson 1296: kGB Development Course (Chapter 9: The Level Table)
 This lesson will teach writing levels.asm: a ROM data table of enemy spawn positions and Load_Level, the routine that copies the current level's row into the enemy state.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-09-the-level-table.md) to read the lesson and see the code.
 
-## Lesson 1198: kGB Development Course (Chapter 10: Game State)
+## Lesson 1297: kGB Development Course (Chapter 10: Game State)
 This lesson will teach writing state.asm: Init_State, the single routine that resets a run to its starting conditions.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-10-game-state.md) to read the lesson and see the code.
 
-## Lesson 1199: kGB Development Course (Chapter 11: The Player)
+## Lesson 1298: kGB Development Course (Chapter 11: The Player)
 This lesson will teach writing player.asm: Init_Player, which places the player at its start position, and Update_Player, which moves it one clamped pixel per frame and records which way it faces.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-11-the-player.md) to read the lesson and see the code.
 
-## Lesson 1200: kGB Development Course (Chapter 12: Enemies)
+## Lesson 1299: kGB Development Course (Chapter 12: Enemies)
 This lesson will teach writing enemy.asm: Update_Enemies, which steps over the enemy slots, and Update_One_Enemy, which gives each living enemy a clamped random-walk step and drains the player's health on contact.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-12-enemies.md) to read the lesson and see the code.
 
-## Lesson 1201: kGB Development Course (Chapter 13: Bullets)
+## Lesson 1300: kGB Development Course (Chapter 13: Bullets)
 This lesson will teach writing bullet.asm: Fire_Bullet, which spawns a single bullet on a fresh A press, and Update_Bullet, which travels the bullet, culls it off-screen, and defeats the first enemy it strikes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-13-bullets.md) to read the lesson and see the code.
 
-## Lesson 1202: kGB Development Course (Chapter 14: Win and Lose)
+## Lesson 1301: kGB Development Course (Chapter 14: Win and Lose)
 This lesson will teach writing game.asm: the per-frame logic that ends the game when the player dies, advances the level when a room is cleared, and declares victory after the final level.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-14-win-and-lose.md) to read the lesson and see the code.
 
-## Lesson 1203: kGB Development Course (Chapter 15: The Password System)
+## Lesson 1302: kGB Development Course (Chapter 15: The Password System)
 This lesson will teach writing password.asm: an XOR-and-checksum password that encodes the player's progress, a decoder that validates and restores it, and a round-trip self-test that proves the pair are inverses.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-15-the-password-system.md) to read the lesson and see the code.
 
-## Lesson 1204: kGB Development Course (Chapter 16: The Demo Self-Check)
+## Lesson 1303: kGB Development Course (Chapter 16: The Demo Self-Check)
 This lesson will teach writing demo.asm: a scripted run of the real game loop, played with the screen off at boot, folded into a single deterministic digest byte that any change to the game will move.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-16-the-demo-self-check.md) to read the lesson and see the code.
 
-## Lesson 1205: kGB Development Course (Chapter 17: The HUD and Font)
+## Lesson 1304: kGB Development Course (Chapter 17: The HUD and Font)
 This lesson will teach writing hud.asm: a tiny bitmap font, a routine that prints a byte as three decimal digits, and a heads-up display that draws the level, score and health across the top of the screen.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-17-the-hud-and-font.md) to read the lesson and see the code.
 
-## Lesson 1206: kGB Development Course (Chapter 18: Video)
+## Lesson 1305: kGB Development Course (Chapter 18: Video)
 This lesson will teach writing video.asm: the routines that turn the LCD off and on, program the palettes, wait for VBlank, clear the background, and service the VBlank interrupt that refreshes the sprites.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-18-video.md) to read the lesson and see the code.
 
-## Lesson 1207: kGB Development Course (Chapter 19: Sprites)
+## Lesson 1306: kGB Development Course (Chapter 19: Sprites)
 This lesson will teach writing oam.asm: a shadow copy of OAM in work RAM, a routine to clear it, and a routine that builds the four sprite entries for the player, the two enemies and the bullet from the live game state each frame.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-19-sprites.md) to read the lesson and see the code.
 
-## Lesson 1208: kGB Development Course (Chapter 20: Tiles)
+## Lesson 1307: kGB Development Course (Chapter 20: Tiles)
 This lesson will teach writing tiles.asm: the four 8x8 tile graphics the game draws with, and the routine that copies them into video RAM at boot.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-20-tiles.md) to read the lesson and see the code.
 
-## Lesson 1209: kGB Development Course (Chapter 21: main.asm and the Complete Game)
+## Lesson 1308: kGB Development Course (Chapter 21: main.asm and the Complete Game)
 This lesson will teach writing main.asm: the entry point that wires every module together into `Start` and the frame loop, then building and verifying the finished 32 KiB ROM.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/chapter-21-main-asm-and-the-complete-game.md) to read the lesson and see the code.
 
-## Lesson 1210: kGB Development Course (Appendix 1: SM83 Instruction Reference)
+## Lesson 1309: kGB Development Course (Appendix 1: SM83 Instruction Reference)
 This lesson will teach every SM83 instruction kGB actually uses, with the flags it touches and how long it takes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-1-sm83-instruction-reference.md) to read the lesson and see the code.
 
-## Lesson 1211: kGB Development Course (Appendix 2: Hardware Register Reference)
+## Lesson 1310: kGB Development Course (Appendix 2: Hardware Register Reference)
 This lesson will teach every I/O register kGB touches, bit by bit, and the exact values the finished ROM writes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-2-hardware-register-reference.md) to read the lesson and see the code.
 
-## Lesson 1212: kGB Development Course (Appendix 3: The RGBDS Toolchain Reference)
+## Lesson 1311: kGB Development Course (Appendix 3: The RGBDS Toolchain Reference)
 This lesson will teach the rgbasm, rgblink and rgbfix options the book uses to turn `.asm` files into a bootable cartridge.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-3-the-rgbds-toolchain-reference.md) to read the lesson and see the code.
 
-## Lesson 1213: kGB Development Course (Appendix 4: The Game Boy Memory Map)
+## Lesson 1312: kGB Development Course (Appendix 4: The Game Boy Memory Map)
 This lesson will teach the whole Game Boy address space in one table and exactly where kGB lives in it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-4-the-game-boy-memory-map.md) to read the lesson and see the code.
 
-## Lesson 1214: kGB Development Course (Appendix 5: Testing with PyBoy)
+## Lesson 1313: kGB Development Course (Appendix 5: Testing with PyBoy)
 This lesson will teach how to drive the ROM headless in PyBoy and read its memory to verify the game behaves exactly as it should.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-5-testing-with-pyboy.md) to read the lesson and see the code.
 
-## Lesson 1215: kGB Development Course (Appendix 6: Debugging with mGBA)
+## Lesson 1314: kGB Development Course (Appendix 6: Debugging with mGBA)
 This lesson will teach using mGBA for interactive debugging: breakpoints through its GDB stub, and reading state through its memory viewer.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-6-debugging-with-mgba.md) to read the lesson and see the code.
 
-## Lesson 1216: kGB Development Course (Appendix 7: The Code Style)
+## Lesson 1315: kGB Development Course (Appendix 7: The Code Style)
 This lesson will teach the full style guide every kGB source file follows, so your code reads like the rest of the engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-7-the-code-style.md) to read the lesson and see the code.
 
-## Lesson 1217: kGB Development Course (Appendix 8: Troubleshooting)
+## Lesson 1316: kGB Development Course (Appendix 8: Troubleshooting)
 This lesson will teach the build and runtime problems you are most likely to hit, with the cause and the fix for each.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-8-troubleshooting.md) to read the lesson and see the code.
 
-## Lesson 1218: kGB Development Course (Appendix 9: Glossary)
+## Lesson 1317: kGB Development Course (Appendix 9: Glossary)
 This lesson will teach the terms used throughout the book, each tied to where it shows up in kGB.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-9-glossary.md) to read the lesson and see the code.
 
-## Lesson 1219: kGB Development Course (Appendix 10: Sources)
+## Lesson 1318: kGB Development Course (Appendix 10: Sources)
 This lesson will teach the references this book is built on, so you can check any claim at its source.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Development/blob/main/CHAPTERS/appendix-10-sources.md) to read the lesson and see the code.
 
 # kGB Hacking Course
 
-## Lesson 1220: kGB Hacking Course (Preamble 0: Setup)
+## Lesson 1319: kGB Hacking Course (Preamble 0: Setup)
 This lesson will teach installing RGBDS, PyBoy and mGBA and building a fresh kgb.gb plus its symbol map, ready to analyse.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-00-setup.md) to read the lesson and see the code.
 
-## Lesson 1221: kGB Hacking Course (Preamble 1: What Is the Game Boy?)
+## Lesson 1320: kGB Hacking Course (Preamble 1: What Is the Game Boy?)
 This lesson will teach the DMG hardware you are about to reverse: the SM83 CPU that runs the code, the PPU that draws the screen, and the memory map that ties them together.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-01-what-is-the-game-boy.md) to read the lesson and see the code.
 
-## Lesson 1222: kGB Hacking Course (Preamble 2: Binary and Hexadecimal)
+## Lesson 1321: kGB Hacking Course (Preamble 2: Binary and Hexadecimal)
 This lesson will teach read the raw bytes of a ROM fluently: bits, bytes, hexadecimal, and the twos-complement trick that lets one byte hold a negative number.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-02-binary-and-hexadecimal.md) to read the lesson and see the code.
 
-## Lesson 1223: kGB Hacking Course (Preamble 3: The Sharp SM83 CPU)
+## Lesson 1322: kGB Hacking Course (Preamble 3: The Sharp SM83 CPU)
 This lesson will teach the registers and flags of the SM83 by name, so you can trace what every kGB routine does to them.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-03-the-sharp-sm83-cpu.md) to read the lesson and see the code.
 
-## Lesson 1224: kGB Hacking Course (Preamble 4: The Memory Map)
+## Lesson 1323: kGB Hacking Course (Preamble 4: The Memory Map)
 This lesson will teach where code, graphics and game state live in the DMG's address space, so that any address you meet in kGB tells you immediately what kind of thing it is.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-04-the-memory-map.md) to read the lesson and see the code.
 
-## Lesson 1225: kGB Hacking Course (Preamble 5: Reading SM83 Assembly)
+## Lesson 1324: kGB Hacking Course (Preamble 5: Reading SM83 Assembly)
 This lesson will teach the handful of patterns that make up almost all SM83 code: loads, arithmetic, loops, calls and table lookups.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-05-reading-sm83-assembly.md) to read the lesson and see the code.
 
-## Lesson 1226: kGB Hacking Course (Preamble 6: The ROM File and the Cartridge Header)
+## Lesson 1325: kGB Hacking Course (Preamble 6: The ROM File and the Cartridge Header)
 This lesson will teach the 32 KiB file on disk, the header that sits at $0100, and the single fact that makes kGB so easy to patch: on this cartridge, file offset equals address.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-06-the-rom-file-and-the-cartridge-header.md) to read the lesson and see the code.
 
-## Lesson 1227: kGB Hacking Course (Preamble 7: Static vs Dynamic Analysis)
+## Lesson 1326: kGB Hacking Course (Preamble 7: Static vs Dynamic Analysis)
 This lesson will teach the two ways to study a ROM: reading its code at rest and watching it run, and which to reach for when.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-07-static-vs-dynamic-analysis.md) to read the lesson and see the code.
 
-## Lesson 1228: kGB Hacking Course (Preamble 8: The Code Style You Will See)
+## Lesson 1327: kGB Hacking Course (Preamble 8: The Code Style You Will See)
 This lesson will teach the structure and naming of the kGB code, so its patterns jump out at you instead of hiding.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-08-the-code-style-you-will-see.md) to read the lesson and see the code.
 
-## Lesson 1229: kGB Hacking Course (Preamble 9: Your Toolkit: PyBoy and mGBA)
+## Lesson 1328: kGB Hacking Course (Preamble 9: Your Toolkit: PyBoy and mGBA)
 This lesson will teach script PyBoy to probe memory and drive mGBA to break on live code, the two tools you will use for every dynamic check in this book.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/preamble-09-your-toolkit-pyboy-and-mgba.md) to read the lesson and see the code.
 
-## Lesson 1230: kGB Hacking Course (Chapter 1: First Contact: Loading the ROM)
+## Lesson 1329: kGB Hacking Course (Chapter 1: First Contact: Loading the ROM)
 This lesson will teach open kgb.gb, confirm its exact size and checksums, and take your first disciplined look at the bytes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-01-first-contact-loading-the-rom.md) to read the lesson and see the code.
 
-## Lesson 1231: kGB Hacking Course (Chapter 2: The Header and the Entry Point)
+## Lesson 1330: kGB Hacking Course (Chapter 2: The Header and the Entry Point)
 This lesson will teach follow the jump at `$0100` into Start and read the boot sequence instruction by instruction.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-02-the-header-and-the-entry-point.md) to read the lesson and see the code.
 
-## Lesson 1232: kGB Hacking Course (Chapter 3: Mapping WRAM)
+## Lesson 1331: kGB Hacking Course (Chapter 3: Mapping WRAM)
 This lesson will teach watch the running game and build the `$C0xx` variable map from scratch, naming each byte of live state.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-03-mapping-wram.md) to read the lesson and see the code.
 
-## Lesson 1233: kGB Hacking Course (Chapter 4: Finding the Game Loop)
+## Lesson 1332: kGB Hacking Course (Chapter 4: Finding the Game Loop)
 This lesson will teach locate the main loop, recognise its `halt`, and name every per-frame update call in order.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-04-finding-the-game-loop.md) to read the lesson and see the code.
 
-## Lesson 1234: kGB Hacking Course (Chapter 5: The Joypad Handler)
+## Lesson 1333: kGB Hacking Course (Chapter 5: The Joypad Handler)
 This lesson will teach reverse how raw `P1` reads become the single active-high input byte the rest of the game trusts.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-05-the-joypad-handler.md) to read the lesson and see the code.
 
-## Lesson 1235: kGB Hacking Course (Chapter 6: The RNG)
+## Lesson 1334: kGB Hacking Course (Chapter 6: The RNG)
 This lesson will teach recognise kGB's random-number generator for what it really is, recover its seed, and predict its sequence.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-06-the-rng.md) to read the lesson and see the code.
 
-## Lesson 1236: kGB Hacking Course (Chapter 7: Collision Detection)
+## Lesson 1335: kGB Hacking Course (Chapter 7: Collision Detection)
 This lesson will teach read kGB's box-overlap test, find the hit-range constant, and locate it in the ROM.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-07-collision-detection.md) to read the lesson and see the code.
 
-## Lesson 1237: kGB Hacking Course (Chapter 8: The Level Table)
+## Lesson 1336: kGB Hacking Course (Chapter 8: The Level Table)
 This lesson will teach locating kGB's enemy spawn table in ROM and decoding its layout byte for byte.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-08-the-level-table.md) to read the lesson and see the code.
 
-## Lesson 1238: kGB Hacking Course (Chapter 9: State Initialization)
+## Lesson 1337: kGB Hacking Course (Chapter 9: State Initialization)
 This lesson will teach tracing the single routine that resets a kGB run and seeing exactly how the starting health, score, level and RNG are set.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-09-state-initialization.md) to read the lesson and see the code.
 
-## Lesson 1239: kGB Hacking Course (Chapter 10: Player Movement)
+## Lesson 1338: kGB Hacking Course (Chapter 10: Player Movement)
 This lesson will teach reversing kGB's one-pixel-per-frame movement, its playfield clamp and the facing it records on every step.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-10-player-movement.md) to read the lesson and see the code.
 
-## Lesson 1240: kGB Hacking Course (Chapter 11: Enemy AI)
+## Lesson 1339: kGB Hacking Course (Chapter 11: Enemy AI)
 This lesson will teach reversing the enemies' random walk and the contact damage they deal, and proving that their jitter drives the deterministic demo.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-11-enemy-ai.md) to read the lesson and see the code.
 
-## Lesson 1241: kGB Hacking Course (Chapter 12: Bullets and Scoring)
+## Lesson 1340: kGB Hacking Course (Chapter 12: Bullets and Scoring)
 This lesson will teach reversing how the A button spawns a bullet, how that bullet travels, and how a hit turns into a point.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-12-bullets-and-scoring.md) to read the lesson and see the code.
 
-## Lesson 1242: kGB Hacking Course (Chapter 13: Win and Lose Logic)
+## Lesson 1341: kGB Hacking Course (Chapter 13: Win and Lose Logic)
 This lesson will teach finding kGB's single game-mode variable and the exact conditions that flip it to won or lost.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-13-win-and-lose-logic.md) to read the lesson and see the code.
 
-## Lesson 1243: kGB Hacking Course (Chapter 14: Cracking the Password System)
+## Lesson 1342: kGB Hacking Course (Chapter 14: Cracking the Password System)
 This lesson will teach recovering kGB's four password keys, its encode formula and its checksum straight from the code, and confirming them against the live password the ROM builds at boot.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-14-cracking-the-password-system.md) to read the lesson and see the code.
 
-## Lesson 1244: kGB Hacking Course (Chapter 15: Forging a Valid Password)
+## Lesson 1343: kGB Hacking Course (Chapter 15: Forging a Valid Password)
 This lesson will teach building a password the ROM has never seen and proving that its own `Check_Password` routine accepts it and decodes it to the progress you chose.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-15-forging-a-valid-password.md) to read the lesson and see the code.
 
-## Lesson 1245: kGB Hacking Course (Chapter 16: The Demo Self-Check as a Measurement Tool)
+## Lesson 1344: kGB Hacking Course (Chapter 16: The Demo Self-Check as a Measurement Tool)
 This lesson will teach the one-byte digest kGB computes at boot, and use it as an oscilloscope: a single number that moves whenever a patch changes how the game actually runs.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-16-the-demo-self-check-as-a-measurement-tool.md) to read the lesson and see the code.
 
-## Lesson 1246: kGB Hacking Course (Chapter 17: Patch: Infinite Health)
+## Lesson 1345: kGB Hacking Course (Chapter 17: Patch: Infinite Health)
 This lesson will teach finding the single instruction that drains the player's health, patching it out, and proving god mode with a live contact test.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-17-patch-infinite-health.md) to read the lesson and see the code.
 
-## Lesson 1247: kGB Hacking Course (Chapter 18: Patch: Rewriting the Level Table)
+## Lesson 1346: kGB Hacking Course (Chapter 18: Patch: Rewriting the Level Table)
 This lesson will teach moving kGB's enemies to new spawn points by editing raw ROM bytes, and watching the demo digest jump to confirm your edit reached the simulation.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-18-patch-rewriting-the-level-table.md) to read the lesson and see the code.
 
-## Lesson 1248: kGB Hacking Course (Chapter 19: The HUD, Font and On-Screen Text)
+## Lesson 1347: kGB Hacking Course (Chapter 19: The HUD, Font and On-Screen Text)
 This lesson will teach how kGB turns three numbers into the "L1 S000 H100" bar across the top of the screen: where the font lives, how glyphs map to tile indices, and how a byte is split into decimal digits.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-19-the-hud-font-and-on-screen-text.md) to read the lesson and see the code.
 
-## Lesson 1249: kGB Hacking Course (Chapter 20: A Complete Map of kGB)
+## Lesson 1348: kGB Hacking Course (Chapter 20: A Complete Map of kGB)
 This lesson will teach holding every finding from this book in one place: an annotated map of the 32 KiB ROM, its work RAM, its golden values and the exact offsets you patched.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/chapter-20-a-complete-map-of-kgb.md) to read the lesson and see the code.
 
-## Lesson 1250: kGB Hacking Course (Appendix 1: SM83 Instruction Reference)
+## Lesson 1349: kGB Hacking Course (Appendix 1: SM83 Instruction Reference)
 This lesson will teach every SM83 instruction kGB executes, and knowing what each one does to the flags and how long it takes.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-1-sm83-instruction-reference.md) to read the lesson and see the code.
 
-## Lesson 1251: kGB Hacking Course (Appendix 2: Hardware Register Reference)
+## Lesson 1350: kGB Hacking Course (Appendix 2: Hardware Register Reference)
 This lesson will teach every I/O register kGB touches, what each bit means, and the exact values the ROM leaves behind after boot.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-2-hardware-register-reference.md) to read the lesson and see the code.
 
-## Lesson 1252: kGB Hacking Course (Appendix 3: The RGBDS Toolchain Reference)
+## Lesson 1351: kGB Hacking Course (Appendix 3: The RGBDS Toolchain Reference)
 This lesson will teach rebuild kGB from source and patch the finished ROM, using the same three RGBDS tools that produced it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-3-the-rgbds-toolchain-reference.md) to read the lesson and see the code.
 
-## Lesson 1253: kGB Hacking Course (Appendix 4: The Game Boy Memory Map)
+## Lesson 1352: kGB Hacking Course (Appendix 4: The Game Boy Memory Map)
 This lesson will teach place any address kGB uses into the Game Boy's sixteen-bit memory map and know what lives there.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-4-the-game-boy-memory-map.md) to read the lesson and see the code.
 
-## Lesson 1254: kGB Hacking Course (Appendix 5: Analysis with PyBoy)
+## Lesson 1353: kGB Hacking Course (Appendix 5: Analysis with PyBoy)
 This lesson will teach script PyBoy to boot kGB headless, read its memory, and run automated experiments that confirm or kill a hypothesis.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-5-analysis-with-pyboy.md) to read the lesson and see the code.
 
-## Lesson 1255: kGB Hacking Course (Appendix 6: Debugging with mGBA)
+## Lesson 1354: kGB Hacking Course (Appendix 6: Debugging with mGBA)
 This lesson will teach set breakpoints, watch memory live, and single-step kGB in mGBA, so you can watch a routine run instead of only reasoning about it.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-6-debugging-with-mgba.md) to read the lesson and see the code.
 
-## Lesson 1256: kGB Hacking Course (Appendix 7: The Code Style)
+## Lesson 1355: kGB Hacking Course (Appendix 7: The Code Style)
 This lesson will teach reading kGB's source the way its author wrote it, so the disassembly's structure, names and comments work for you instead of against you.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-7-the-code-style.md) to read the lesson and see the code.
 
-## Lesson 1257: kGB Hacking Course (Appendix 8: Troubleshooting)
+## Lesson 1356: kGB Hacking Course (Appendix 8: Troubleshooting)
 This lesson will teach the common build, patch and analysis failures and know the one fix each one needs.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-8-troubleshooting.md) to read the lesson and see the code.
 
-## Lesson 1258: kGB Hacking Course (Appendix 9: Glossary)
+## Lesson 1357: kGB Hacking Course (Appendix 9: Glossary)
 This lesson will teach a one-stop reference for every term the book uses, each defined as it applies to kGB.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-9-glossary.md) to read the lesson and see the code.
 
-## Lesson 1259: kGB Hacking Course (Appendix 10: Sources)
+## Lesson 1358: kGB Hacking Course (Appendix 10: Sources)
 This lesson will teach every reference this book is built on and when to reach for each one.
 
 -> Click [HERE](https://github.com/mytechnotalent/kGB-Hacking/blob/main/CHAPTERS/appendix-10-sources.md) to read the lesson and see the code.
-
-# C from Zero (Mac Edition) Course
-
-## Lesson 1260: C from Zero (Mac Edition) Course (Week 1: Chapter 1: Your workshop)
-This lesson will teach install Apple's Command Line Tools and check that `cc`, `make` and `lldb` are there, move around the Terminal with `pwd`, `ls` and `cd`, build a three-file C program with `make` and run it, and read a compiler error and stop a running program in the debugger, LLDB.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK001/WEEK001.md) to read the lesson and see the code.
-
-## Lesson 1261: C from Zero (Mac Edition) Course (Week 2: Chapter 2: Numbers and words)
-This lesson will teach make a variable and pick the right type for a value: `int`, `float`, `double` or `char`, print any value with `printf` and the right format specifier, do math with `+`, `-`, `*`, `/` and `%`, and say what overflow is and lock a value with `const`.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK002/WEEK002.md) to read the lesson and see the code.
-
-## Lesson 1262: C from Zero (Mac Edition) Course (Week 3: Chapter 3: Your own functions)
-This lesson will teach write your own function and name its four parts, call it with different values and hand a value back with `return`, tell a declaration from a definition and say why the header file and its include guard exist, and say how `make` turns three files into one program.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK003/WEEK003.md) to read the lesson and see the code.
-
-## Lesson 1263: C from Zero (Mac Edition) Course (Week 4: Chapter 4: Making decisions)
-This lesson will teach make a program choose with `if`, `else` and an `else if` chain, use the six comparison operators and tell `=` from `==`, join conditions with `&&`, `||` and `!` and explain short-circuit evaluation, and read a `switch`, a ternary and real decision code from the finished game.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK004/WEEK004.md) to read the lesson and see the code.
-
-## Lesson 1264: C from Zero (Mac Edition) Course (Week 5: Chapter 5: Loops)
-This lesson will teach repeat a block of code with a `while` loop and a `for` loop, use the shortcuts `i++`, `i--`, `+=` and `-=` and count up and down, recognise an infinite loop and use `do ... while`, `break` and `continue`, and say why a game is one loop that runs about 60 times a second.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK005/WEEK005.md) to read the lesson and see the code.
-
-## Lesson 1265: C from Zero (Mac Edition) Course (Week 6: Chapter 6: Arrays)
-This lesson will teach declare an array and read and write one element by its index, walk an array with a `for` loop to find a total, the highest value and a count, count its elements with `sizeof(a) / sizeof(a[0])` and pass it to a function, and explain what happens when code goes out of bounds.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK006/WEEK006.md) to read the lesson and see the code.
-
-## Lesson 1266: C from Zero (Mac Edition) Course (Week 7: Chapter 7: Structs)
-This lesson will teach define a struct with `typedef` and reach its fields with the dot `.`, nest one struct in another and make an array of structs, pass a struct to a function and say why the original does not change, and read the real `Door`, `Drone`, `Item`, `Player` and `Game` structs of the game.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK007/WEEK007.md) to read the lesson and see the code.
-
-## Lesson 1267: C from Zero (Mac Edition) Course (Week 8: Chapter 8: Pointers)
-This lesson will teach get an address with `&` and reach through a pointer with `*`, let a function change the caller's variable with a pointer parameter, use the arrow `->` and mark a pointer `const`, and say what `NULL` is and what happens when you reach through it.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK008/WEEK008.md) to read the lesson and see the code.
-
-## Lesson 1268: C from Zero (Mac Edition) Course (Week 9: Chapter 9: Strings)
-This lesson will teach say what a string really is, an array of `char` that ends in a zero byte, tell a `char name[16]` from a `const char *`, measure one with `strlen` and compare two with `strcmp`, and copy a string without an overflow and build text from numbers with `snprintf`.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK009/WEEK009.md) to read the lesson and see the code.
-
-## Lesson 1269: C from Zero (Mac Edition) Course (Week 10: Chapter 10: A window and the game loop)
-This lesson will teach say what a library is and read the command that builds a raylib program, open a window and write the game loop, explain frames per second and delta time and why movement is multiplied by `dt`, and draw rectangles, text and numbers and read the keyboard with `IsKeyDown` and `IsKeyPressed`.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK010/WEEK010.md) to read the lesson and see the code.
-
-## Lesson 1270: C from Zero (Mac Edition) Course (Week 11: Chapter 11: The 3D camera)
-This lesson will teach name the three axes of the world and use a `Vector3` as a point and a direction, add, subtract, scale, measure and normalize vectors, fill in a `Camera3D` and explain perspective and field of view, and draw cubes, a grid and lines inside `BeginMode3D` and `EndMode3D`.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK011/WEEK011.md) to read the lesson and see the code.
-
-## Lesson 1271: C from Zero (Mac Edition) Course (Week 12: Chapter 12: The player)
-This lesson will teach describe a first-person player with a position, a yaw and a pitch, turn an angle into a direction with `sinf` and `cosf` and clamp how far it looks up and down, read the mouse and keyboard and walk with WASD at the same speed on any Mac, and build a fresh `Camera3D` from the player every frame.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK012/WEEK012.md) to read the lesson and see the code.
-
-## Lesson 1272: C from Zero (Mac Edition) Course (Week 13: Chapter 13: Meet Blender)
-This lesson will teach install Blender and move, scale and rotate a cube with G, S and R, read and type Location and Dimensions and export a scene to glTF, read a short Python script and run Blender headless to build the level, and load a model in C with `LoadModel` and draw it with `DrawModel`.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK013/WEEK013.md) to read the lesson and see the code.
-
-## Lesson 1273: C from Zero (Mac Edition) Course (Week 14: Chapter 14: The level shell)
-This lesson will teach draw the floor plan of the game's four rooms and give every wall and doorway a coordinate, build any box from its low and high edges with `slab` and split a wall round its doorways with `spans`, work a wall through by hand with its lintels and collision records, and build the whole shell with `build_shell.py` and walk it in the C `viewer`.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK014/WEEK014.md) to read the lesson and see the code.
-
-## Lesson 1274: C from Zero (Mac Edition) Course (Week 15: Chapter 15: Room finish)
-This lesson will teach name the four mouldings of a finished wall and read `moulding` and `room_finish` line by line, place things in mirrored pairs and build crate stacks and pedestals as collision solids, explain z-fighting and read the code that proves the level has none, and print the level's collision table as C with `print_solids`.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK015/WEEK015.md) to read the lesson and see the code.
-
-## Lesson 1275: C from Zero (Mac Edition) Course (Week 16: Chapter 16: Materials and textures)
-This lesson will teach say what a material is and what each of the four PBR maps does to light, turn a folder of CC0 pictures into a Blender material and tint it, explain UV mapping, texel density and why a texture stretches, and round the edges of the trim with `bevel_all` and load the textured level in the C `viewer`.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK016/WEEK016.md) to read the lesson and see the code.
-
-## Lesson 1276: C from Zero (Mac Edition) Course (Week 17: Chapter 17: Baked lighting)
-This lesson will teach explain why a game bakes its light and tell direct light from indirect, describe a lightmap and why it needs its own non-overlapping UV set, read every line of the lighting code from `join_level` to `save_light`, and run the real bake with `bake_light.py` and do it by hand in Blender.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK017/WEEK017.md) to read the lesson and see the code.
-
-## Lesson 1277: C from Zero (Mac Edition) Course (Week 18: Chapter 18: Loading the level)
-This lesson will teach say what is inside `level.glb` and `lightmap.png` and what raylib turns them into, explain what a shader is and read GLSL and the level's vertex and fragment shaders, explain the baked path and the dynamic four-lamp path and why the lightmap rides in the EMISSION slot, and read the real `world` module that draws the level.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK018/WEEK018.md) to read the lesson and see the code.
-
-## Lesson 1278: C from Zero (Mac Edition) Course (Week 19: Chapter 19: Collision)
-This lesson will teach explain why a game collides with boxes, not the picture it draws, describe the player as a circle and a wall as an axis-aligned box, work out by hand where `box_push` moves a player who stepped into a wall and read `box.h` and `box.c`, and add one line to `game_move` and name two things this collision gets wrong.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK019/WEEK019.md) to read the lesson and see the code.
-
-## Lesson 1279: C from Zero (Mac Edition) Course (Week 20: Chapter 20: Doors)
-This lesson will teach model a blast door in Blender from three boxes and build it with `build_door` or by hand, describe a door in C with one small `struct`, find the nearest door and toggle it with the E key and slide it smoothly with easing, and make a shut door solid with box collision and draw one model turned into four doorways.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK020/WEEK020.md) to read the lesson and see the code.
-
-## Lesson 1280: C from Zero (Mac Edition) Course (Week 21: Chapter 21: Pieces and inventory)
-This lesson will teach model a gear in Blender from two cylinders and eight boxes placed with cosine and sine, build it with `build_item` or by hand and match its numbers to the three pedestals, describe a piece in C and collect it by walking close, and keep an inventory by counting `taken` flags and show `Pieces: 1 / 3` on the HUD.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK021/WEEK021.md) to read the lesson and see the code.
-
-## Lesson 1281: C from Zero (Mac Edition) Course (Week 22: Chapter 22: The exit and winning)
-This lesson will teach write the game's win condition as two tests and keep its state as one `int` named `won`, draw the game as a tiny two-state machine, model the exit pillar in Blender with `build_exit` and read the `Z-FIGHT` message crossed panels cause, and make the E key do the nearest useful thing and draw a centered win message.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK022/WEEK022.md) to read the lesson and see the code.
-
-## Lesson 1282: C from Zero (Mac Edition) Course (Week 23: Chapter 23: Sound)
-This lesson will teach explain what digital sound is, a list of samples played at a fixed rate, read the four facts of a sound file and work out its size in bytes, start the audio device and load, play and free a `Sound`, and play a footstep every 1.8 meters and give the door, pickup, exit and win each its own sound.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK023/WEEK023.md) to read the lesson and see the code.
-
-## Lesson 1283: C from Zero (Mac Edition) Course (Week 24: Chapter 24: The drone model)
-This lesson will teach name the parts of a quadcopter and build round parts with `add_cyl`, `add_ring` and `add_ball`, get perfect symmetry from one function called four times with a sign, explain why a turned cylinder smears its texture and how `own_uv` prevents it, and load `drone.glb` and `rotor.glb` in C and draw one body with four rotors.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK024/WEEK024.md) to read the lesson and see the code.
-
-## Lesson 1284: C from Zero (Mac Edition) Course (Week 25: Chapter 25: Drones in the game)
-This lesson will teach describe a flying enemy in C with one small `struct`, place eight drones from one table of mirrored start points, make a drone chase the player by subtract, normalize and scale and stop it 1.5 m short, and make a blocked drone slide round what stopped it, cap the frame step, and count the living drones on the HUD.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK025/WEEK025.md) to read the lesson and see the code.
-
-## Lesson 1285: C from Zero (Mac Edition) Course (Week 26: Chapter 26: The shotgun model)
-This lesson will teach model a pump shotgun in Blender from seven boxes and build it with `build_gun` or by hand, say what a viewmodel is and why the gun is not really in the level, place it from the player's forward, right and up vectors and read the matrix that turns it, and draw it last after clearing the depth buffer so no wall cuts it off.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK026/WEEK026.md) to read the lesson and see the code.
-
-## Lesson 1286: C from Zero (Mac Edition) Course (Week 27: Chapter 27: Shooting)
-This lesson will teach stop something happening too often with a countdown timer and read the `weapon` module's two timers, work out a dot product by hand and see why the shotgun's reach is a cone, decide a hit with no bullet using `drone_in_cone` and stop a shot at a wall, and catch a mouse click and make the gun kick back and flash.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK027/WEEK027.md) to read the lesson and see the code.
-
-## Lesson 1287: C from Zero (Mac Edition) Course (Week 28: Chapter 28: Effects)
-This lesson will teach say what an effect is and build an object pool of slots the game reuses forever, explain why a game avoids asking for new memory inside its loop and what happens when every slot is busy, turn one countdown into a size and a transparency and blend a see-through color, and add a fire blast and a boom with five new lines.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK028/WEEK028.md) to read the lesson and see the code.
-
-## Lesson 1288: C from Zero (Mac Edition) Course (Week 29: Chapter 29: Health, score and the HUD)
-This lesson will teach say why a game needs risk, feedback and a clear end, give the player health that a touching drone drains per second and add points for each drone destroyed, end the game when health reaches zero and draw a full HUD with a health bar and a centered message, and write a cheat code as a tiny state machine and reset every value with one function.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK029/WEEK029.md) to read the lesson and see the code.
-
-## Lesson 1289: C from Zero (Mac Edition) Course (Week 30: Chapter 30: The whole engine)
-This lesson will teach draw the module map of all 11 `.c` files and name every field of the one `Game` struct, follow the program from `main` to `game_stop` as a call tree over all 47 functions, read `game.h`, `game.c` and `main.c` line by line and trace one frame in LLDB, and play the level to YOU WIN and list what the engine cannot do yet.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK030/WEEK030.md) to read the lesson and see the code.
-
-## Lesson 1290: C from Zero (Mac Edition) Course (Week 31: Chapter 31: Make it yours)
-This lesson will teach change a finished game safely in a copy, one small change at a time, use `git` for the first time with `init`, `status`, `diff`, `commit` and `restore` and read a diff, tune the game's numbers and add a drone, a sprint key, a clock and a best time inside the eight-line rule, and add a pause key and a radar and choose where to go next.
-
--> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK031/WEEK031.md) to read the lesson and see the code.
-
-# Hacking Atari C Course
-
-## Lesson 1291: Hacking Atari C Course (Week 1: Chapter 1: Hello, Atari C)
-This lesson will teach say what a computer does, in one sentence, name the three chips of the Atari 2600 and their jobs, install all tools, and build a cartridge, start it, and change it.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK01/WEEK01.md) to read the lesson and see the code.
-
-## Lesson 1292: Hacking Atari C Course (Week 2: Chapter 2: One step after the other)
-This lesson will teach say where a C program starts, explain what brackets and semicolons are for, stop a program in the debugger, and run a program line by line, and see what changes.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK02/WEEK02.md) to read the lesson and see the code.
-
-## Lesson 1293: Hacking Atari C Course (Week 3: Chapter 3: Boxes with names)
-This lesson will teach say what a variable is and where it lives, read a line such as `static unsigned char g_lives;`, copy one variable into another, and name the registers A, X and Y.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK03/WEEK03.md) to read the lesson and see the code.
-
-## Lesson 1294: Hacking Atari C Course (Week 4: Chapter 4: Counting like a computer)
-This lesson will teach read a binary number, say why a byte ends at 255, turn hex numbers into normal ones, and find a number in the debugger again.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK04/WEEK04.md) to read the lesson and see the code.
-
-## Lesson 1295: Hacking Atari C Course (Week 5: Chapter 5: Plus and minus)
-This lesson will teach change a variable with `+` and `-`, use the short forms `+=`, `-=`, `++` and `--`, say what happens at 255 and at 0, and see how the chip adds.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK05/WEEK05.md) to read the lesson and see the code.
-
-## Lesson 1296: Hacking Atari C Course (Week 6: Chapter 6: Big numbers and cold numbers)
-This lesson will teach pick the right type for a number, take a big number apart into two bytes, explain how a byte can hold a number below zero, and say what a second byte costs.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK06/WEEK06.md) to read the lesson and see the code.
-
-## Lesson 1297: Hacking Atari C Course (Week 7: Chapter 7: Asking questions)
-This lesson will teach make a program choose with `if` and `else`, compare two numbers, put several lines into one block, and turn a question around in a finished cartridge.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK07/WEEK07.md) to read the lesson and see the code.
-
-## Lesson 1298: Hacking Atari C Course (Week 8: Chapter 8: And, or, not)
-This lesson will teach put questions together with `&&`, `||` and `!`, choose one of three ways with `else if`, read a long question aloud, and move a door in a finished cartridge.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK08/WEEK08.md) to read the lesson and see the code.
-
-## Lesson 1299: Hacking Atari C Course (Week 9: Chapter 9: Again and again)
-This lesson will teach repeat lines with `for`, repeat as long as something is true with `while`, say how many rounds a loop does, and find out why a loop does not stop.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK09/WEEK09.md) to read the lesson and see the code.
-
-## Lesson 1300: Hacking Atari C Course (Week 10: Chapter 10: Eight switches)
-This lesson will teach set, clear and test one bit, say what a mask is, multiply and divide by 2, 4 and 8 with shifts, and tell `&` from `&&`.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK10/WEEK10.md) to read the lesson and see the code.
-
-## Lesson 1301: Hacking Atari C Course (Week 11: Chapter 11: Many numbers, one name)
-This lesson will teach make a table and read from it, say what `const` changes, walk through a table with a loop, and explain why writing past the end is dangerous.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK11/WEEK11.md) to read the lesson and see the code.
-
-## Lesson 1302: Hacking Atari C Course (Week 12: Chapter 12: Your own commands)
-This lesson will teach write a function and call it, give it a number, and get one back, say what `void` means, and explain how the chip finds its way back.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK12/WEEK12.md) to read the lesson and see the code.
-
-## Lesson 1303: Hacking Atari C Course (Week 13: Chapter 13: More than one file)
-This lesson will teach split a program into two C files, write a header, tell the messages of the compiler from those of the linker, and say what `static` hides.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK13/WEEK13.md) to read the lesson and see the code.
-
-## Lesson 1304: Hacking Atari C Course (Week 14: Chapter 14: What the compiler makes)
-This lesson will teach say how many cycles fit into one line of the TV, measure a piece of C with the timer, choose the fast way to write something, and doubt a measurement.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK14/WEEK14.md) to read the lesson and see the code.
-
-## Lesson 1305: Hacking Atari C Course (Week 15: Chapter 15: The heartbeat of the TV)
-This lesson will teach say what a scanline and a frame are, name the four parts of a frame, explain why every frame needs 262 lines, and read the main loop that every game in this course has.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK15/WEEK15.md) to read the lesson and see the code.
-
-## Lesson 1306: Hacking Atari C Course (Week 16: Chapter 16: A rainbow)
-This lesson will teach give every line of the screen a color of its own, let a picture move with the time, and say how many cycles one line of C may take.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK16/WEEK16.md) to read the lesson and see the code.
-
-## Lesson 1307: Hacking Atari C Course (Week 17: Chapter 17: Walls of blocks)
-This lesson will teach say what the playfield is, turn a row of blocks into three bytes, draw walls from tables in the ROM, and explain what the mirror does.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK17/WEEK17.md) to read the lesson and see the code.
-
-## Lesson 1308: Hacking Atari C Course (Week 18: Chapter 18: A picture that can move)
-This lesson will teach turn a drawing with 8 times 8 pixels into eight bytes, draw a sprite row by row, say what the TIA calls a player, and change the size and the color of a sprite.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK18/WEEK18.md) to read the lesson and see the code.
-
-## Lesson 1309: Hacking Atari C Course (Week 19: Chapter 19: To the right column)
-This lesson will teach explain why a sprite is placed with time, say what the rough and the fine move are, call a function that is written in assembly, and move a sprite across the screen.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK19/WEEK19.md) to read the lesson and see the code.
-
-## Lesson 1310: Hacking Atari C Course (Week 20: Chapter 20: The joystick)
-This lesson will teach read the four directions of the joystick, explain why a pushed direction is a 0, move a sprite in all four directions, and stop it at the edges of the screen.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK20/WEEK20.md) to read the lesson and see the code.
-
-## Lesson 1311: Hacking Atari C Course (Week 21: Chapter 21: Digits)
-This lesson will teach find the right eight bytes for a digit, explain why the bottom row comes first, and count seconds with the frames.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK21/WEEK21.md) to read the lesson and see the code.
-
-## Lesson 1312: Hacking Atari C Course (Week 22: Chapter 22: Six in a row)
-This lesson will teach explain how two sprites can show six digits, say what nusiz0 can do besides the size, read an address as two bytes, and use the banner like a tool.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK22/WEEK22.md) to read the lesson and see the code.
-
-## Lesson 1313: Hacking Atari C Course (Week 23: Chapter 23: Words)
-This lesson will teach write a word with numbers, add a word to the program, use the loop with `do` and `while`, and explain why small functions are good.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK23/WEEK23.md) to read the lesson and see the code.
-
-## Lesson 1314: Hacking Atari C Course (Week 24: Chapter 24: Dice)
-This lesson will teach explain why a computer has no real chance, say how a shift register makes a chain of numbers, get a random number from 1 to 6, and read the button.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK24/WEEK24.md) to read the lesson and see the code.
-
-## Lesson 1315: Hacking Atari C Course (Week 25: Chapter 25: Points)
-This lesson will teach say why a normal number is bad for a score, read a decimal byte such as 0x25, add points with a carry, and notice the moment in which a button goes down.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK25/WEEK25.md) to read the lesson and see the code.
-
-## Lesson 1316: Hacking Atari C Course (Week 26: Chapter 26: Sounds)
-This lesson will teach name the three registers of a voice, describe a sound with four numbers, explain how a tone can rise, and make a sound of your own.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK26/WEEK26.md) to read the lesson and see the code.
-
-## Lesson 1317: Hacking Atari C Course (Week 27: Chapter 27: A song)
-This lesson will teach write a melody as numbers, say what a beat is, explain what the end mark is for, and play a song and an effect at the same time.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK27/WEEK27.md) to read the lesson and see the code.
-
-## Lesson 1318: Hacking Atari C Course (Week 28: Chapter 28: A Title and an End)
-This lesson will teach plan a game before you write it, draw several screens with one function, explain why the button must sleep for a second, and make a word blink without a counter of its own.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK28/WEEK28.md) to read the lesson and see the code.
-
-## Lesson 1319: Hacking Atari C Course (Week 29: Chapter 29: The Sky and the Ground)
-This lesson will teach explain what a kernel is, divide a screen into lanes, count the cycles of one scanline, and say what happens in which part of a frame.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK29/WEEK29.md) to read the lesson and see the code.
-
-## Lesson 1320: Hacking Atari C Course (Week 30: Chapter 30: Stars and Rocks)
-This lesson will teach show more things than the TIA has sprites, keep one number for each lane in a table, store seven answers in one byte, and spread long work over several frames.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK30/WEEK30.md) to read the lesson and see the code.
-
-## Lesson 1321: Hacking Atari C Course (Week 31: Chapter 31: The Sky Moves)
-This lesson will teach move something slower than one pixel in a frame, notice when a byte goes over 255, move left and right with the same code, and bring things back on the other side.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK31/WEEK31.md) to read the lesson and see the code.
-
-## Lesson 1322: Hacking Atari C Course (Week 32: Chapter 32: Hop!)
-This lesson will teach move the catcher in both directions, stop it at the edges, make its legs move, and turn a held joystick into single hops.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK32/WEEK32.md) to read the lesson and see the code.
-
-## Lesson 1323: Hacking Atari C Course (Week 33: Chapter 33: Catch and Crash)
-This lesson will teach ask the TIA if two sprites touch, decide what a touch means, show a hit before the game goes on, and lead the player from the title to the end and back.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK33/WEEK33.md) to read the lesson and see the code.
-
-## Lesson 1324: Hacking Atari C Course (Week 34: Chapter 34: Star Catch)
-This lesson will teach make a game harder step by step, describe levels with tables, test a game to its end, and give your cartridge to a friend.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK34/WEEK34.md) to read the lesson and see the code.
-
-## Lesson 1325: Hacking Atari C Course (Week 35: Chapter 35: A Maze from Numbers)
-This lesson will teach draw a maze on squared paper and turn it into bytes, explain what a cell is, say why the right half costs nothing, and show another part of a table with one number.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK35/WEEK35.md) to read the lesson and see the code.
-
-## Lesson 1326: Hacking Atari C Course (Week 36: Chapter 36: The Runner)
-This lesson will teach store a direction as a number from 0 to 3, move with two small tables, mirror a sprite with one bit, and explain why the kernel works one line ahead.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK36/WEEK36.md) to read the lesson and see the code.
-
-## Lesson 1327: Hacking Atari C Course (Week 37: Chapter 37: Walls That Stop You)
-This lesson will teach find the cell in which somebody stands, look up a wall in the bytes of the maze, explain why a turn is only possible exactly on a cell, and remember the wish of the player until it fits.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK37/WEEK37.md) to read the lesson and see the code.
-
-## Lesson 1328: Hacking Atari C Course (Week 38: Chapter 38: Coins and a Diamond)
-This lesson will teach use a missile of the TIA as a coin, find a random place that is open, spread work over two frames, and finish a level when everything is collected.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK38/WEEK38.md) to read the lesson and see the code.
-
-## Lesson 1329: Hacking Atari C Course (Week 39: Chapter 39: A Guard Goes for a Walk)
-This lesson will teach move a second figure with the same functions, let it choose a way at each corner, explain why the way back is forbidden, and know what a dead end would do.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK39/WEEK39.md) to read the lesson and see the code.
-
-## Lesson 1330: Hacking Atari C Course (Week 40: Chapter 40: The Hunt)
-This lesson will teach find the direction to a target, sort four ways, the best one first, explain why a hunter needs some chance, and catch the runner and go on after that.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK40/WEEK40.md) to read the lesson and see the code.
-
-## Lesson 1331: Hacking Atari C Course (Week 41: Chapter 41: Two Guards, One Sprite)
-This lesson will teach show two guards with only one sprite, explain where flicker comes from, keep the numbers of several figures in tables, and give each figure a character of its own.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK41/WEEK41.md) to read the lesson and see the code.
-
-## Lesson 1332: Hacking Atari C Course (Week 42: Chapter 42: Magic Coins)
-This lesson will teach turn the rules around for some seconds, let the guards run away, warn the player before the time is over, and keep the rules for a touch in one place.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK42/WEEK42.md) to read the lesson and see the code.
-
-## Lesson 1333: Hacking Atari C Course (Week 43: Chapter 43: Vault Chase)
-This lesson will teach put several mazes into one table, make guards faster in small steps, write down rules for a good maze, and finish your second game.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK43/WEEK43.md) to read the lesson and see the code.
-
-## Lesson 1334: Hacking Atari C Course (Week 44: Chapter 44: The Ship)
-This lesson will teach plan the third game, say which files you can use again, find a sprite in a kernel that counts rows, and explain what happens below the last row.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK44/WEEK44.md) to read the lesson and see the code.
-
-## Lesson 1335: Hacking Atari C Course (Week 45: Chapter 45: Fire!)
-This lesson will teach start a shot at the tip of the ship, move it up and end it at the top, hide something by giving it a row that does not exist, and explain a comparison that protects from going below 0.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK45/WEEK45.md) to read the lesson and see the code.
-
-## Lesson 1336: Hacking Atari C Course (Week 46: Chapter 46: One Enemy)
-This lesson will teach divide a kernel into parts, place a sprite between two rows, keep the number of rows right, and begin with one before you build many.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK46/WEEK46.md) to read the lesson and see the code.
-
-## Lesson 1337: Hacking Atari C Course (Week 47: Chapter 47: Eighteen at Once)
-This lesson will teach show eighteen enemies with one sprite, store who is still there in three bits, turn these bits into copies and columns with tables, and find the lowest enemy.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK47/WEEK47.md) to read the lesson and see the code.
-
-## Lesson 1338: Hacking Atari C Course (Week 48: Chapter 48: The March)
-This lesson will teach move a group in steps, find the outer columns that still have somebody, turn around and come down at the edge, and let the number of enemies set the speed.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK48/WEEK48.md) to read the lesson and see the code.
-
-## Lesson 1339: Hacking Atari C Course (Week 49: Chapter 49: Hit!)
-This lesson will teach find out which of eighteen enemies was hit, remove one bit from a number, show a burst without a new sprite, and notice when the last one is gone.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK49/WEEK49.md) to read the lesson and see the code.
-
-## Lesson 1340: Hacking Atari C Course (Week 50: Chapter 50: They Shoot Back)
-This lesson will teach use the ball as a bomb, show two bombs with one ball, find the lowest enemy in a column, and learn why somebody must look at the screen.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK50/WEEK50.md) to read the lesson and see the code.
-
-## Lesson 1341: Hacking Atari C Course (Week 51: Chapter 51: Three Ships)
-This lesson will teach react to a hit by a bomb, show an explosion in three parts, tell apart two ways to lose, and write down what must be put in order again.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK51/WEEK51.md) to read the lesson and see the code.
-
-## Lesson 1342: Hacking Atari C Course (Week 52: Chapter 52: The Red Saucer)
-This lesson will teach add something new without changing the kernel, let something come now and then, tell two targets apart that are the same sprite, and explain why a game needs temptations.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK52/WEEK52.md) to read the lesson and see the code.
-
-## Lesson 1343: Hacking Atari C Course (Week 53: Chapter 53: Sky Swarm)
-This lesson will teach make each wave harder with three small rules, explain why each rule needs a limit, test a game with your eyes and with a program, and finish your third game.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK53/WEEK53.md) to read the lesson and see the code.
-
-## Lesson 1344: Hacking Atari C Course (Week 54: Chapter 54: Drawing a room)
-This lesson will teach say what the playfield is, turn a drawing into the bytes of the playfield, draw a room from tables, and change a room of the game.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK54/WEEK54.md) to read the lesson and see the code.
-
-## Lesson 1345: Hacking Atari C Course (Week 55: Chapter 55: The kernel)
-This lesson will teach say what a sprite is and how the TIA places it, explain why the kernel is not written in C, call a function in assembly from C, and tell the kernel what it should draw.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK55/WEEK55.md) to read the lesson and see the code.
-
-## Lesson 1346: Hacking Atari C Course (Week 56: Chapter 56: Joystick and walking)
-This lesson will teach read the four directions of the joystick, move the keeper by one pixel in each frame, make the keeper look to the left, and keep the keeper on the screen.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK56/WEEK56.md) to read the lesson and see the code.
-
-## Lesson 1347: Hacking Atari C Course (Week 57: Chapter 57: Walls)
-This lesson will teach find the block of the playfield for a pixel, find the right bit in a table, stop the keeper at a wall, and explain why the keeper slides along walls.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK57/WEEK57.md) to read the lesson and see the code.
-
-## Lesson 1348: Hacking Atari C Course (Week 58: Chapter 58: Eight rooms)
-This lesson will teach store a map in four small tables, move the keeper from one room into the next, read and change `rooms.txt`, and explain what makes a map fair.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK58/WEEK58.md) to read the lesson and see the code.
-
-## Lesson 1349: Hacking Atari C Course (Week 59: Chapter 59: Picking up items)
-This lesson will teach describe a thing in the game with several tables, find out which item the keeper touches, make a button act once for each press, and carry an item from room to room.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK59/WEEK59.md) to read the lesson and see the code.
-
-## Lesson 1350: Hacking Atari C Course (Week 60: Chapter 60: Sharing one sprite)
-This lesson will teach explain why old games flicker, let several things take turns, write a loop that goes around in a circle, and hold an item in front of the keeper.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK60/WEEK60.md) to read the lesson and see the code.
-
-## Lesson 1351: Hacking Atari C Course (Week 61: Chapter 61: Sound)
-This lesson will teach name the three things that make a tone, play a sound effect from a table, let a sound fade out, and explain how the song player works.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK61/WEEK61.md) to read the lesson and see the code.
-
-## Lesson 1352: Hacking Atari C Course (Week 62: Chapter 62: Gates and keys)
-This lesson will teach change the walls of a room while the game runs, check several conditions for a gate, remember which gates are open, and explain why the order of functions matters.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK62/WEEK62.md) to read the lesson and see the code.
-
-## Lesson 1353: Hacking Atari C Course (Week 63: Chapter 63: The crab)
-This lesson will teach make an enemy walk back and forth, check if it touches the keeper, give the enemy and the items their turns on the sprite, and animate a picture without a second picture.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK63/WEEK63.md) to read the lesson and see the code.
-
-## Lesson 1354: Hacking Atari C Course (Week 64: Chapter 64: The eel)
-This lesson will teach make an enemy follow the player, let it move at half speed or full speed, switch between two pictures, and change the behavior with what the player carries.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK64/WEEK64.md) to read the lesson and see the code.
-
-## Lesson 1355: Hacking Atari C Course (Week 65: Chapter 65: Shots)
-This lesson will teach fire a shot and let it fly, use one function for two shots, count the hits of an enemy, and give the player clear signs after a hit.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK65/WEEK65.md) to read the lesson and see the code.
-
-## Lesson 1356: Hacking Atari C Course (Week 66: Chapter 66: The lamp and the winning song)
-This lesson will teach decide when the game is won, switch the game into another state, make a color glow, and say which kind of flashing is dangerous.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK66/WEEK66.md) to read the lesson and see the code.
-
-## Lesson 1357: Hacking Atari C Course (Week 67: Chapter 67: The full game)
-This lesson will teach say what each file of the game does, read how much ROM and RAM the game needs, find the place of a variable in the RAM, and change a finished program without fear.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK67/WEEK67.md) to read the lesson and see the code.
-
-## Lesson 1358: Hacking Atari C Course (Week 68: Chapter 68: Your own game)
-This lesson will teach start a new game from tested parts, draw your own rooms and sprites, change a game in small steps, and know where to go from here.
-
--> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK68/WEEK68.md) to read the lesson and see the code.
 
 # Hacking Atari Course
 
