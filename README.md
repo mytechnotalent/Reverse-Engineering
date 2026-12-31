@@ -146,6 +146,7 @@ Assembled by @0xInfection (Twitter)
 ## kGB Development Course [HERE](#kgb-development-course)
 ## kGB Hacking Course [HERE](#kgb-hacking-course)
 ## C from Zero (Mac Edition) Course [HERE](#c-from-zero-mac-edition-course)
+## Hacking Atari C Course [HERE](#hacking-atari-c-course)
 ## Hacking Atari Course [HERE](#hacking-atari-course)
 ## Assembler from Zero (Windows Edition) Course [HERE](#assembler-from-zero-windows-edition-course)
 ## Assembler from Zero (Linux Edition) Course [HERE](#assembler-from-zero-linux-edition-course)
@@ -6737,786 +6738,1128 @@ This lesson will teach change a finished game safely in a copy, one small change
 
 -> Click [HERE](https://github.com/mytechnotalent/CFZME/blob/main/WEEK031/WEEK031.md) to read the lesson and see the code.
 
+# Hacking Atari C Course
+
+## Lesson 1291: Hacking Atari C Course (Week 1: Chapter 1: Hello, Atari C)
+This lesson will teach say what a computer does, in one sentence, name the three chips of the Atari 2600 and their jobs, install all tools, and build a cartridge, start it, and change it.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK01/WEEK01.md) to read the lesson and see the code.
+
+## Lesson 1292: Hacking Atari C Course (Week 2: Chapter 2: One step after the other)
+This lesson will teach say where a C program starts, explain what brackets and semicolons are for, stop a program in the debugger, and run a program line by line, and see what changes.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK02/WEEK02.md) to read the lesson and see the code.
+
+## Lesson 1293: Hacking Atari C Course (Week 3: Chapter 3: Boxes with names)
+This lesson will teach say what a variable is and where it lives, read a line such as `static unsigned char g_lives;`, copy one variable into another, and name the registers A, X and Y.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK03/WEEK03.md) to read the lesson and see the code.
+
+## Lesson 1294: Hacking Atari C Course (Week 4: Chapter 4: Counting like a computer)
+This lesson will teach read a binary number, say why a byte ends at 255, turn hex numbers into normal ones, and find a number in the debugger again.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK04/WEEK04.md) to read the lesson and see the code.
+
+## Lesson 1295: Hacking Atari C Course (Week 5: Chapter 5: Plus and minus)
+This lesson will teach change a variable with `+` and `-`, use the short forms `+=`, `-=`, `++` and `--`, say what happens at 255 and at 0, and see how the chip adds.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK05/WEEK05.md) to read the lesson and see the code.
+
+## Lesson 1296: Hacking Atari C Course (Week 6: Chapter 6: Big numbers and cold numbers)
+This lesson will teach pick the right type for a number, take a big number apart into two bytes, explain how a byte can hold a number below zero, and say what a second byte costs.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK06/WEEK06.md) to read the lesson and see the code.
+
+## Lesson 1297: Hacking Atari C Course (Week 7: Chapter 7: Asking questions)
+This lesson will teach make a program choose with `if` and `else`, compare two numbers, put several lines into one block, and turn a question around in a finished cartridge.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK07/WEEK07.md) to read the lesson and see the code.
+
+## Lesson 1298: Hacking Atari C Course (Week 8: Chapter 8: And, or, not)
+This lesson will teach put questions together with `&&`, `||` and `!`, choose one of three ways with `else if`, read a long question aloud, and move a door in a finished cartridge.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK08/WEEK08.md) to read the lesson and see the code.
+
+## Lesson 1299: Hacking Atari C Course (Week 9: Chapter 9: Again and again)
+This lesson will teach repeat lines with `for`, repeat as long as something is true with `while`, say how many rounds a loop does, and find out why a loop does not stop.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK09/WEEK09.md) to read the lesson and see the code.
+
+## Lesson 1300: Hacking Atari C Course (Week 10: Chapter 10: Eight switches)
+This lesson will teach set, clear and test one bit, say what a mask is, multiply and divide by 2, 4 and 8 with shifts, and tell `&` from `&&`.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK10/WEEK10.md) to read the lesson and see the code.
+
+## Lesson 1301: Hacking Atari C Course (Week 11: Chapter 11: Many numbers, one name)
+This lesson will teach make a table and read from it, say what `const` changes, walk through a table with a loop, and explain why writing past the end is dangerous.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK11/WEEK11.md) to read the lesson and see the code.
+
+## Lesson 1302: Hacking Atari C Course (Week 12: Chapter 12: Your own commands)
+This lesson will teach write a function and call it, give it a number, and get one back, say what `void` means, and explain how the chip finds its way back.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK12/WEEK12.md) to read the lesson and see the code.
+
+## Lesson 1303: Hacking Atari C Course (Week 13: Chapter 13: More than one file)
+This lesson will teach split a program into two C files, write a header, tell the messages of the compiler from those of the linker, and say what `static` hides.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK13/WEEK13.md) to read the lesson and see the code.
+
+## Lesson 1304: Hacking Atari C Course (Week 14: Chapter 14: What the compiler makes)
+This lesson will teach say how many cycles fit into one line of the TV, measure a piece of C with the timer, choose the fast way to write something, and doubt a measurement.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK14/WEEK14.md) to read the lesson and see the code.
+
+## Lesson 1305: Hacking Atari C Course (Week 15: Chapter 15: The heartbeat of the TV)
+This lesson will teach say what a scanline and a frame are, name the four parts of a frame, explain why every frame needs 262 lines, and read the main loop that every game in this course has.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK15/WEEK15.md) to read the lesson and see the code.
+
+## Lesson 1306: Hacking Atari C Course (Week 16: Chapter 16: A rainbow)
+This lesson will teach give every line of the screen a color of its own, let a picture move with the time, and say how many cycles one line of C may take.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK16/WEEK16.md) to read the lesson and see the code.
+
+## Lesson 1307: Hacking Atari C Course (Week 17: Chapter 17: Walls of blocks)
+This lesson will teach say what the playfield is, turn a row of blocks into three bytes, draw walls from tables in the ROM, and explain what the mirror does.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK17/WEEK17.md) to read the lesson and see the code.
+
+## Lesson 1308: Hacking Atari C Course (Week 18: Chapter 18: A picture that can move)
+This lesson will teach turn a drawing with 8 times 8 pixels into eight bytes, draw a sprite row by row, say what the TIA calls a player, and change the size and the color of a sprite.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK18/WEEK18.md) to read the lesson and see the code.
+
+## Lesson 1309: Hacking Atari C Course (Week 19: Chapter 19: To the right column)
+This lesson will teach explain why a sprite is placed with time, say what the rough and the fine move are, call a function that is written in assembly, and move a sprite across the screen.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK19/WEEK19.md) to read the lesson and see the code.
+
+## Lesson 1310: Hacking Atari C Course (Week 20: Chapter 20: The joystick)
+This lesson will teach read the four directions of the joystick, explain why a pushed direction is a 0, move a sprite in all four directions, and stop it at the edges of the screen.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK20/WEEK20.md) to read the lesson and see the code.
+
+## Lesson 1311: Hacking Atari C Course (Week 21: Chapter 21: Digits)
+This lesson will teach find the right eight bytes for a digit, explain why the bottom row comes first, and count seconds with the frames.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK21/WEEK21.md) to read the lesson and see the code.
+
+## Lesson 1312: Hacking Atari C Course (Week 22: Chapter 22: Six in a row)
+This lesson will teach explain how two sprites can show six digits, say what nusiz0 can do besides the size, read an address as two bytes, and use the banner like a tool.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK22/WEEK22.md) to read the lesson and see the code.
+
+## Lesson 1313: Hacking Atari C Course (Week 23: Chapter 23: Words)
+This lesson will teach write a word with numbers, add a word to the program, use the loop with `do` and `while`, and explain why small functions are good.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK23/WEEK23.md) to read the lesson and see the code.
+
+## Lesson 1314: Hacking Atari C Course (Week 24: Chapter 24: Dice)
+This lesson will teach explain why a computer has no real chance, say how a shift register makes a chain of numbers, get a random number from 1 to 6, and read the button.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK24/WEEK24.md) to read the lesson and see the code.
+
+## Lesson 1315: Hacking Atari C Course (Week 25: Chapter 25: Points)
+This lesson will teach say why a normal number is bad for a score, read a decimal byte such as 0x25, add points with a carry, and notice the moment in which a button goes down.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK25/WEEK25.md) to read the lesson and see the code.
+
+## Lesson 1316: Hacking Atari C Course (Week 26: Chapter 26: Sounds)
+This lesson will teach name the three registers of a voice, describe a sound with four numbers, explain how a tone can rise, and make a sound of your own.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK26/WEEK26.md) to read the lesson and see the code.
+
+## Lesson 1317: Hacking Atari C Course (Week 27: Chapter 27: A song)
+This lesson will teach write a melody as numbers, say what a beat is, explain what the end mark is for, and play a song and an effect at the same time.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK27/WEEK27.md) to read the lesson and see the code.
+
+## Lesson 1318: Hacking Atari C Course (Week 28: Chapter 28: A Title and an End)
+This lesson will teach plan a game before you write it, draw several screens with one function, explain why the button must sleep for a second, and make a word blink without a counter of its own.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK28/WEEK28.md) to read the lesson and see the code.
+
+## Lesson 1319: Hacking Atari C Course (Week 29: Chapter 29: The Sky and the Ground)
+This lesson will teach explain what a kernel is, divide a screen into lanes, count the cycles of one scanline, and say what happens in which part of a frame.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK29/WEEK29.md) to read the lesson and see the code.
+
+## Lesson 1320: Hacking Atari C Course (Week 30: Chapter 30: Stars and Rocks)
+This lesson will teach show more things than the TIA has sprites, keep one number for each lane in a table, store seven answers in one byte, and spread long work over several frames.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK30/WEEK30.md) to read the lesson and see the code.
+
+## Lesson 1321: Hacking Atari C Course (Week 31: Chapter 31: The Sky Moves)
+This lesson will teach move something slower than one pixel in a frame, notice when a byte goes over 255, move left and right with the same code, and bring things back on the other side.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK31/WEEK31.md) to read the lesson and see the code.
+
+## Lesson 1322: Hacking Atari C Course (Week 32: Chapter 32: Hop!)
+This lesson will teach move the catcher in both directions, stop it at the edges, make its legs move, and turn a held joystick into single hops.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK32/WEEK32.md) to read the lesson and see the code.
+
+## Lesson 1323: Hacking Atari C Course (Week 33: Chapter 33: Catch and Crash)
+This lesson will teach ask the TIA if two sprites touch, decide what a touch means, show a hit before the game goes on, and lead the player from the title to the end and back.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK33/WEEK33.md) to read the lesson and see the code.
+
+## Lesson 1324: Hacking Atari C Course (Week 34: Chapter 34: Star Catch)
+This lesson will teach make a game harder step by step, describe levels with tables, test a game to its end, and give your cartridge to a friend.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK34/WEEK34.md) to read the lesson and see the code.
+
+## Lesson 1325: Hacking Atari C Course (Week 35: Chapter 35: A Maze from Numbers)
+This lesson will teach draw a maze on squared paper and turn it into bytes, explain what a cell is, say why the right half costs nothing, and show another part of a table with one number.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK35/WEEK35.md) to read the lesson and see the code.
+
+## Lesson 1326: Hacking Atari C Course (Week 36: Chapter 36: The Runner)
+This lesson will teach store a direction as a number from 0 to 3, move with two small tables, mirror a sprite with one bit, and explain why the kernel works one line ahead.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK36/WEEK36.md) to read the lesson and see the code.
+
+## Lesson 1327: Hacking Atari C Course (Week 37: Chapter 37: Walls That Stop You)
+This lesson will teach find the cell in which somebody stands, look up a wall in the bytes of the maze, explain why a turn is only possible exactly on a cell, and remember the wish of the player until it fits.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK37/WEEK37.md) to read the lesson and see the code.
+
+## Lesson 1328: Hacking Atari C Course (Week 38: Chapter 38: Coins and a Diamond)
+This lesson will teach use a missile of the TIA as a coin, find a random place that is open, spread work over two frames, and finish a level when everything is collected.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK38/WEEK38.md) to read the lesson and see the code.
+
+## Lesson 1329: Hacking Atari C Course (Week 39: Chapter 39: A Guard Goes for a Walk)
+This lesson will teach move a second figure with the same functions, let it choose a way at each corner, explain why the way back is forbidden, and know what a dead end would do.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK39/WEEK39.md) to read the lesson and see the code.
+
+## Lesson 1330: Hacking Atari C Course (Week 40: Chapter 40: The Hunt)
+This lesson will teach find the direction to a target, sort four ways, the best one first, explain why a hunter needs some chance, and catch the runner and go on after that.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK40/WEEK40.md) to read the lesson and see the code.
+
+## Lesson 1331: Hacking Atari C Course (Week 41: Chapter 41: Two Guards, One Sprite)
+This lesson will teach show two guards with only one sprite, explain where flicker comes from, keep the numbers of several figures in tables, and give each figure a character of its own.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK41/WEEK41.md) to read the lesson and see the code.
+
+## Lesson 1332: Hacking Atari C Course (Week 42: Chapter 42: Magic Coins)
+This lesson will teach turn the rules around for some seconds, let the guards run away, warn the player before the time is over, and keep the rules for a touch in one place.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK42/WEEK42.md) to read the lesson and see the code.
+
+## Lesson 1333: Hacking Atari C Course (Week 43: Chapter 43: Vault Chase)
+This lesson will teach put several mazes into one table, make guards faster in small steps, write down rules for a good maze, and finish your second game.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK43/WEEK43.md) to read the lesson and see the code.
+
+## Lesson 1334: Hacking Atari C Course (Week 44: Chapter 44: The Ship)
+This lesson will teach plan the third game, say which files you can use again, find a sprite in a kernel that counts rows, and explain what happens below the last row.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK44/WEEK44.md) to read the lesson and see the code.
+
+## Lesson 1335: Hacking Atari C Course (Week 45: Chapter 45: Fire!)
+This lesson will teach start a shot at the tip of the ship, move it up and end it at the top, hide something by giving it a row that does not exist, and explain a comparison that protects from going below 0.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK45/WEEK45.md) to read the lesson and see the code.
+
+## Lesson 1336: Hacking Atari C Course (Week 46: Chapter 46: One Enemy)
+This lesson will teach divide a kernel into parts, place a sprite between two rows, keep the number of rows right, and begin with one before you build many.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK46/WEEK46.md) to read the lesson and see the code.
+
+## Lesson 1337: Hacking Atari C Course (Week 47: Chapter 47: Eighteen at Once)
+This lesson will teach show eighteen enemies with one sprite, store who is still there in three bits, turn these bits into copies and columns with tables, and find the lowest enemy.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK47/WEEK47.md) to read the lesson and see the code.
+
+## Lesson 1338: Hacking Atari C Course (Week 48: Chapter 48: The March)
+This lesson will teach move a group in steps, find the outer columns that still have somebody, turn around and come down at the edge, and let the number of enemies set the speed.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK48/WEEK48.md) to read the lesson and see the code.
+
+## Lesson 1339: Hacking Atari C Course (Week 49: Chapter 49: Hit!)
+This lesson will teach find out which of eighteen enemies was hit, remove one bit from a number, show a burst without a new sprite, and notice when the last one is gone.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK49/WEEK49.md) to read the lesson and see the code.
+
+## Lesson 1340: Hacking Atari C Course (Week 50: Chapter 50: They Shoot Back)
+This lesson will teach use the ball as a bomb, show two bombs with one ball, find the lowest enemy in a column, and learn why somebody must look at the screen.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK50/WEEK50.md) to read the lesson and see the code.
+
+## Lesson 1341: Hacking Atari C Course (Week 51: Chapter 51: Three Ships)
+This lesson will teach react to a hit by a bomb, show an explosion in three parts, tell apart two ways to lose, and write down what must be put in order again.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK51/WEEK51.md) to read the lesson and see the code.
+
+## Lesson 1342: Hacking Atari C Course (Week 52: Chapter 52: The Red Saucer)
+This lesson will teach add something new without changing the kernel, let something come now and then, tell two targets apart that are the same sprite, and explain why a game needs temptations.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK52/WEEK52.md) to read the lesson and see the code.
+
+## Lesson 1343: Hacking Atari C Course (Week 53: Chapter 53: Sky Swarm)
+This lesson will teach make each wave harder with three small rules, explain why each rule needs a limit, test a game with your eyes and with a program, and finish your third game.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK53/WEEK53.md) to read the lesson and see the code.
+
+## Lesson 1344: Hacking Atari C Course (Week 54: Chapter 54: Drawing a room)
+This lesson will teach say what the playfield is, turn a drawing into the bytes of the playfield, draw a room from tables, and change a room of the game.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK54/WEEK54.md) to read the lesson and see the code.
+
+## Lesson 1345: Hacking Atari C Course (Week 55: Chapter 55: The kernel)
+This lesson will teach say what a sprite is and how the TIA places it, explain why the kernel is not written in C, call a function in assembly from C, and tell the kernel what it should draw.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK55/WEEK55.md) to read the lesson and see the code.
+
+## Lesson 1346: Hacking Atari C Course (Week 56: Chapter 56: Joystick and walking)
+This lesson will teach read the four directions of the joystick, move the keeper by one pixel in each frame, make the keeper look to the left, and keep the keeper on the screen.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK56/WEEK56.md) to read the lesson and see the code.
+
+## Lesson 1347: Hacking Atari C Course (Week 57: Chapter 57: Walls)
+This lesson will teach find the block of the playfield for a pixel, find the right bit in a table, stop the keeper at a wall, and explain why the keeper slides along walls.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK57/WEEK57.md) to read the lesson and see the code.
+
+## Lesson 1348: Hacking Atari C Course (Week 58: Chapter 58: Eight rooms)
+This lesson will teach store a map in four small tables, move the keeper from one room into the next, read and change `rooms.txt`, and explain what makes a map fair.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK58/WEEK58.md) to read the lesson and see the code.
+
+## Lesson 1349: Hacking Atari C Course (Week 59: Chapter 59: Picking up items)
+This lesson will teach describe a thing in the game with several tables, find out which item the keeper touches, make a button act once for each press, and carry an item from room to room.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK59/WEEK59.md) to read the lesson and see the code.
+
+## Lesson 1350: Hacking Atari C Course (Week 60: Chapter 60: Sharing one sprite)
+This lesson will teach explain why old games flicker, let several things take turns, write a loop that goes around in a circle, and hold an item in front of the keeper.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK60/WEEK60.md) to read the lesson and see the code.
+
+## Lesson 1351: Hacking Atari C Course (Week 61: Chapter 61: Sound)
+This lesson will teach name the three things that make a tone, play a sound effect from a table, let a sound fade out, and explain how the song player works.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK61/WEEK61.md) to read the lesson and see the code.
+
+## Lesson 1352: Hacking Atari C Course (Week 62: Chapter 62: Gates and keys)
+This lesson will teach change the walls of a room while the game runs, check several conditions for a gate, remember which gates are open, and explain why the order of functions matters.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK62/WEEK62.md) to read the lesson and see the code.
+
+## Lesson 1353: Hacking Atari C Course (Week 63: Chapter 63: The crab)
+This lesson will teach make an enemy walk back and forth, check if it touches the keeper, give the enemy and the items their turns on the sprite, and animate a picture without a second picture.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK63/WEEK63.md) to read the lesson and see the code.
+
+## Lesson 1354: Hacking Atari C Course (Week 64: Chapter 64: The eel)
+This lesson will teach make an enemy follow the player, let it move at half speed or full speed, switch between two pictures, and change the behavior with what the player carries.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK64/WEEK64.md) to read the lesson and see the code.
+
+## Lesson 1355: Hacking Atari C Course (Week 65: Chapter 65: Shots)
+This lesson will teach fire a shot and let it fly, use one function for two shots, count the hits of an enemy, and give the player clear signs after a hit.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK65/WEEK65.md) to read the lesson and see the code.
+
+## Lesson 1356: Hacking Atari C Course (Week 66: Chapter 66: The lamp and the winning song)
+This lesson will teach decide when the game is won, switch the game into another state, make a color glow, and say which kind of flashing is dangerous.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK66/WEEK66.md) to read the lesson and see the code.
+
+## Lesson 1357: Hacking Atari C Course (Week 67: Chapter 67: The full game)
+This lesson will teach say what each file of the game does, read how much ROM and RAM the game needs, find the place of a variable in the RAM, and change a finished program without fear.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK67/WEEK67.md) to read the lesson and see the code.
+
+## Lesson 1358: Hacking Atari C Course (Week 68: Chapter 68: Your own game)
+This lesson will teach start a new game from tested parts, draw your own rooms and sprites, change a game in small steps, and know where to go from here.
+
+-> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari-C/blob/main/WEEK68/WEEK68.md) to read the lesson and see the code.
+
 # Hacking Atari Course
 
-## Lesson 1291: Hacking Atari Course (Week 1: Chapter 1: Hello, Atari)
+## Lesson 1359: Hacking Atari Course (Week 1: Chapter 1: Hello, Atari)
 This lesson will teach say what a computer does, and what a program is, name the three chips of the Atari 2600 and their jobs, explain the difference between ROM and RAM, and build a real Atari game and play it.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK01/WEEK01.md) to read the lesson and see the code.
 
-## Lesson 1292: Hacking Atari Course (Week 2: Chapter 2: Counting like a computer)
+## Lesson 1360: Hacking Atari Course (Week 2: Chapter 2: Counting like a computer)
 This lesson will teach read a binary number and write one, change binary into hex and back in your head, say why a byte ends at 255, and what comes after it, and edit a file in Vim, build it and run it.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK02/WEEK02.md) to read the lesson and see the code.
 
-## Lesson 1293: Hacking Atari Course (Week 3: Chapter 3: Inside the 6507 (Part 1 of 2))
+## Lesson 1361: Hacking Atari Course (Week 3: Chapter 3: Inside the 6507 (Part 1 of 2))
 This lesson will teach name the six registers and say what each one is for, say what `#` in front of a number changes, read a short program line by line, and stop a program in Stella and watch every step.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK03/WEEK03.md) to read the lesson and see the code.
 
-## Lesson 1294: Hacking Atari Course (Week 4: Chapter 3: Inside the 6507 (Part 2 of 2))
+## Lesson 1362: Hacking Atari Course (Week 4: Chapter 3: Inside the 6507 (Part 2 of 2))
 This lesson will teach name the six registers and say what each one is for, say what `#` in front of a number changes, read a short program line by line, and stop a program in Stella and watch every step.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK04/WEEK04.md) to read the lesson and see the code.
 
-## Lesson 1295: Hacking Atari Course (Week 5: Chapter 4: Your first ROM (Part 1 of 2))
+## Lesson 1363: Hacking Atari Course (Week 5: Chapter 4: Your first ROM (Part 1 of 2))
 This lesson will teach explain how text becomes a ROM, say where the 6507 looks for the first step, write the code that cleans the memory, make a steady frame of 262 lines, and read the messages of the assembler and repair a program.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK05/WEEK05.md) to read the lesson and see the code.
 
-## Lesson 1296: Hacking Atari Course (Week 6: Chapter 4: Your first ROM (Part 2 of 2))
+## Lesson 1364: Hacking Atari Course (Week 6: Chapter 4: Your first ROM (Part 2 of 2))
 This lesson will teach explain how text becomes a ROM, say where the 6507 looks for the first step, write the code that cleans the memory, make a steady frame of 262 lines, and read the messages of the assembler and repair a program.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK06/WEEK06.md) to read the lesson and see the code.
 
-## Lesson 1297: Hacking Atari Course (Week 7: Chapter 5: Moving data (Part 1 of 2))
+## Lesson 1365: Hacking Atari Course (Week 7: Chapter 5: Moving data (Part 1 of 2))
 This lesson will teach load and store with A, X and Y, copy a number from one register into another, swap two boxes without losing anything, and say what the zero page is, and why it is fast.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK07/WEEK07.md) to read the lesson and see the code.
 
-## Lesson 1298: Hacking Atari Course (Week 8: Chapter 5: Moving data (Part 2 of 2))
+## Lesson 1366: Hacking Atari Course (Week 8: Chapter 5: Moving data (Part 2 of 2))
 This lesson will teach load and store with A, X and Y, copy a number from one register into another, swap two boxes without losing anything, and say what the zero page is, and why it is fast.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK08/WEEK08.md) to read the lesson and see the code.
 
-## Lesson 1299: Hacking Atari Course (Week 9: Chapter 6: Adding and subtracting (Part 1 of 2))
+## Lesson 1367: Hacking Atari Course (Week 9: Chapter 6: Adding and subtracting (Part 1 of 2))
 This lesson will teach add and subtract one byte, and say why `clc` and `sec` are needed, read a byte as a number with a sign, add numbers that are bigger than 255, and keep a score in decimal digits.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK09/WEEK09.md) to read the lesson and see the code.
 
-## Lesson 1300: Hacking Atari Course (Week 10: Chapter 6: Adding and subtracting (Part 2 of 2))
+## Lesson 1368: Hacking Atari Course (Week 10: Chapter 6: Adding and subtracting (Part 2 of 2))
 This lesson will teach add and subtract one byte, and say why `clc` and `sec` are needed, read a byte as a number with a sign, add numbers that are bigger than 255, and keep a score in decimal digits.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK10/WEEK10.md) to read the lesson and see the code.
 
-## Lesson 1301: Hacking Atari Course (Week 11: Chapter 7: Decisions and loops (Part 1 of 2))
+## Lesson 1369: Hacking Atari Course (Week 11: Chapter 7: Decisions and loops (Part 1 of 2))
 This lesson will teach compare two numbers and branch in the right direction, write a loop, and a loop inside a loop, test with one comparison if two things touch, and say why a branch cannot go far, and what to do then.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK11/WEEK11.md) to read the lesson and see the code.
 
-## Lesson 1302: Hacking Atari Course (Week 12: Chapter 7: Decisions and loops (Part 2 of 2))
+## Lesson 1370: Hacking Atari Course (Week 12: Chapter 7: Decisions and loops (Part 2 of 2))
 This lesson will teach compare two numbers and branch in the right direction, write a loop, and a loop inside a loop, test with one comparison if two things touch, and say why a branch cannot go far, and what to do then.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK12/WEEK12.md) to read the lesson and see the code.
 
-## Lesson 1303: Hacking Atari Course (Week 13: Chapter 8: Bits and shifts (Part 1 of 2))
+## Lesson 1371: Hacking Atari Course (Week 13: Chapter 8: Bits and shifts (Part 1 of 2))
 This lesson will teach keep, turn on and switch single bits, multiply and divide by 2, 4 and 8 without a loop, say where the bit goes that falls off, and test a bit without changing A.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK13/WEEK13.md) to read the lesson and see the code.
 
-## Lesson 1304: Hacking Atari Course (Week 14: Chapter 8: Bits and shifts (Part 2 of 2))
+## Lesson 1372: Hacking Atari Course (Week 14: Chapter 8: Bits and shifts (Part 2 of 2))
 This lesson will teach keep, turn on and switch single bits, multiply and divide by 2, 4 and 8 without a loop, say where the bit goes that falls off, and test a bit without changing A.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK14/WEEK14.md) to read the lesson and see the code.
 
-## Lesson 1305: Hacking Atari Course (Week 15: Chapter 9: Tables and addressing modes (Part 1 of 2))
+## Lesson 1373: Hacking Atari Course (Week 15: Chapter 9: Tables and addressing modes (Part 1 of 2))
 This lesson will teach store lists in the ROM and pick any entry, copy a picture with a short loop, follow a pointer, and name all 13 addressing modes.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK15/WEEK15.md) to read the lesson and see the code.
 
-## Lesson 1306: Hacking Atari Course (Week 16: Chapter 9: Tables and addressing modes (Part 2 of 2))
+## Lesson 1374: Hacking Atari Course (Week 16: Chapter 9: Tables and addressing modes (Part 2 of 2))
 This lesson will teach store lists in the ROM and pick any entry, copy a picture with a short loop, follow a pointer, and name all 13 addressing modes.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK16/WEEK16.md) to read the lesson and see the code.
 
-## Lesson 1307: Hacking Atari Course (Week 17: Chapter 10: Subroutines and the stack (Part 1 of 2))
+## Lesson 1375: Hacking Atari Course (Week 17: Chapter 10: Subroutines and the stack (Part 1 of 2))
 This lesson will teach write a function and call it, describe a function so that others can use it, push and pull numbers on the stack, and say why the stack must never meet the variables.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK17/WEEK17.md) to read the lesson and see the code.
 
-## Lesson 1308: Hacking Atari Course (Week 18: Chapter 10: Subroutines and the stack (Part 2 of 2))
+## Lesson 1376: Hacking Atari Course (Week 18: Chapter 10: Subroutines and the stack (Part 2 of 2))
 This lesson will teach write a function and call it, describe a function so that others can use it, push and pull numbers on the stack, and say why the stack must never meet the variables.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK18/WEEK18.md) to read the lesson and see the code.
 
-## Lesson 1309: Hacking Atari Course (Week 19: Chapter 11: Cycles, interrupts and the rest (Part 1 of 2))
+## Lesson 1377: Hacking Atari Course (Week 19: Chapter 11: Cycles, interrupts and the rest (Part 1 of 2))
 This lesson will teach count the cycles of a few lines, measure any piece of code with the timer, explain why crossing a page costs one more cycle, and say what an interrupt is, and why the Atari has none.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK19/WEEK19.md) to read the lesson and see the code.
 
-## Lesson 1310: Hacking Atari Course (Week 20: Chapter 11: Cycles, interrupts and the rest (Part 2 of 2))
+## Lesson 1378: Hacking Atari Course (Week 20: Chapter 11: Cycles, interrupts and the rest (Part 2 of 2))
 This lesson will teach count the cycles of a few lines, measure any piece of code with the timer, explain why crossing a page costs one more cycle, and say what an interrupt is, and why the Atari has none.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK20/WEEK20.md) to read the lesson and see the code.
 
-## Lesson 1311: Hacking Atari Course (Week 21: Chapter 12: How a TV frame works (Part 1 of 2))
+## Lesson 1379: Hacking Atari Course (Week 21: Chapter 12: How a TV frame works (Part 1 of 2))
 This lesson will teach explain what the kernel does and why it must be fast, divide a frame into its four parts, use the timer to wait for the right line, and know in which cycles a line is still black.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK21/WEEK21.md) to read the lesson and see the code.
 
-## Lesson 1312: Hacking Atari Course (Week 22: Chapter 12: How a TV frame works (Part 2 of 2))
+## Lesson 1380: Hacking Atari Course (Week 22: Chapter 12: How a TV frame works (Part 2 of 2))
 This lesson will teach explain what the kernel does and why it must be fast, divide a frame into its four parts, use the timer to wait for the right line, and know in which cycles a line is still black.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK22/WEEK22.md) to read the lesson and see the code.
 
-## Lesson 1313: Hacking Atari Course (Week 23: Chapter 13: Drawing a room)
+## Lesson 1381: Hacking Atari Course (Week 23: Chapter 13: Drawing a room)
 This lesson will teach turn a drawing into playfield bytes, explain why two of the three boxes are backwards, draw a room with a kernel that uses two lines for each row, and store each part of a wall before the beam gets there.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK23/WEEK23.md) to read the lesson and see the code.
 
-## Lesson 1314: Hacking Atari Course (Week 24: Chapter 14: Drawing the keeper)
+## Lesson 1382: Hacking Atari Course (Week 24: Chapter 14: Drawing the keeper)
 This lesson will teach draw a sprite of eight rows with one byte in each row, find the row of the picture with a single subtraction, explain why one line thinks and the next one draws, and place a sprite with the beam.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK24/WEEK24.md) to read the lesson and see the code.
 
-## Lesson 1315: Hacking Atari Course (Week 25: Chapter 15: Placing sprites)
+## Lesson 1383: Hacking Atari Course (Week 25: Chapter 15: Placing sprites)
 This lesson will teach place a sprite in any column of the screen, explain how a loop can divide and wait at the same time, turn a rest into a fine move, and close one side of a room with the ball.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK25/WEEK25.md) to read the lesson and see the code.
 
-## Lesson 1316: Hacking Atari Course (Week 26: Chapter 16: The complete kernel (Part 1 of 2))
+## Lesson 1384: Hacking Atari Course (Week 26: Chapter 16: The complete kernel (Part 1 of 2))
 This lesson will teach draw missiles, and hide them without an extra box, explain the trick with the vertical delay, count the cycles of a full line, and use one sprite twice in the same picture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK26/WEEK26.md) to read the lesson and see the code.
 
-## Lesson 1317: Hacking Atari Course (Week 27: Chapter 16: The complete kernel (Part 2 of 2))
+## Lesson 1385: Hacking Atari Course (Week 27: Chapter 16: The complete kernel (Part 2 of 2))
 This lesson will teach draw missiles, and hide them without an extra box, explain the trick with the vertical delay, count the cycles of a full line, and use one sprite twice in the same picture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK27/WEEK27.md) to read the lesson and see the code.
 
-## Lesson 1318: Hacking Atari Course (Week 28: Chapter 17: Joystick and walking)
+## Lesson 1386: Hacking Atari Course (Week 28: Chapter 17: Joystick and walking)
 This lesson will teach read the joystick with `and`, explain why a 0 means pushed, stop at the edges of the screen, and start a new game with the reset switch.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK28/WEEK28.md) to read the lesson and see the code.
 
-## Lesson 1319: Hacking Atari Course (Week 29: Chapter 18: Walls)
+## Lesson 1387: Hacking Atari Course (Week 29: Chapter 18: Walls)
 This lesson will teach find the block of the wall under any pixel, fold the right half of the screen onto the left, check two corners before each step, and explain why the keeper slides along a wall.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK29/WEEK29.md) to read the lesson and see the code.
 
-## Lesson 1320: Hacking Atari Course (Week 30: Chapter 19: Eight rooms)
+## Lesson 1388: Hacking Atari Course (Week 30: Chapter 19: Eight rooms)
 This lesson will teach build a map from four small tables, enter the next room on the right side, check that doors fit together, and add rooms without new code.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK30/WEEK30.md) to read the lesson and see the code.
 
-## Lesson 1321: Hacking Atari Course (Week 31: Chapter 20: Picking up items)
+## Lesson 1389: Hacking Atari Course (Week 31: Chapter 20: Picking up items)
 This lesson will teach keep the place of many items in small tables, find out which item the keeper touches, act on a button only once, and choose a good number for “nothing”.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK31/WEEK31.md) to read the lesson and see the code.
 
-## Lesson 1322: Hacking Atari Course (Week 32: Chapter 21: Sharing one sprite)
+## Lesson 1390: Hacking Atari Course (Week 32: Chapter 21: Sharing one sprite)
 This lesson will teach show many things with one sprite by taking turns, search in a circle, show a thing in another place than it really is, and hide something in the color behind it.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK32/WEEK32.md) to read the lesson and see the code.
 
-## Lesson 1323: Hacking Atari Course (Week 33: Chapter 22: Gates and keys)
+## Lesson 1391: Hacking Atari Course (Week 33: Chapter 22: Gates and keys)
 This lesson will teach build a gate from a second set of walls, change the picture and the walls with one number, plan an adventure as a chain, and put the calls of a frame into the right order.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK33/WEEK33.md) to read the lesson and see the code.
 
-## Lesson 1324: Hacking Atari Course (Week 34: Chapter 23: The crab)
+## Lesson 1392: Hacking Atari Course (Week 34: Chapter 23: The crab)
 This lesson will teach move an enemy between two ends, make a fair touch test, give an answer in the carry flag, and share the sprite between enemies and items.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK34/WEEK34.md) to read the lesson and see the code.
 
-## Lesson 1325: Hacking Atari Course (Week 35: Chapter 24: Shots)
+## Lesson 1393: Hacking Atari Course (Week 35: Chapter 24: Shots)
 This lesson will teach fire, move and remove a shot, use a hidden row for “there is none”, plan a button with a table of all cases, and build a shortcut for testing.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK35/WEEK35.md) to read the lesson and see the code.
 
-## Lesson 1326: Hacking Atari Course (Week 36: Chapter 25: The eel (Part 1 of 2))
+## Lesson 1394: Hacking Atari Course (Week 36: Chapter 25: The eel (Part 1 of 2))
 This lesson will teach plan an enemy in plain words, let something swim toward a goal, move with half the speed, and turn a flag into a number with `rol`.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK36/WEEK36.md) to read the lesson and see the code.
 
-## Lesson 1327: Hacking Atari Course (Week 37: Chapter 25: The eel (Part 2 of 2))
+## Lesson 1395: Hacking Atari Course (Week 37: Chapter 25: The eel (Part 2 of 2))
 This lesson will teach plan an enemy in plain words, let something swim toward a goal, move with half the speed, and turn a flag into a number with `rol`.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK37/WEEK37.md) to read the lesson and see the code.
 
-## Lesson 1328: Hacking Atari Course (Week 38: Chapter 26: Sound effects)
+## Lesson 1396: Hacking Atari Course (Week 38: Chapter 26: Sound effects)
 This lesson will teach make a sound with three boxes of the TIA, describe a sound with four numbers, play a sound without stopping the game, and let a sound fade out by itself.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK38/WEEK38.md) to read the lesson and see the code.
 
-## Lesson 1329: Hacking Atari Course (Week 39: Chapter 27: The lamp and the winning song)
+## Lesson 1397: Hacking Atari Course (Week 39: Chapter 27: The lamp and the winning song)
 This lesson will teach check three things before the game is won, make a slow, safe glow, write a song with two tables, and stop the game without stopping the picture.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK39/WEEK39.md) to read the lesson and see the code.
 
-## Lesson 1330: Hacking Atari Course (Week 40: Chapter 28: The full game)
+## Lesson 1398: Hacking Atari Course (Week 40: Chapter 28: The full game)
 This lesson will teach prove that your game is the finished one, see one whole frame of the game at once, know where every byte of the cartridge went, and find any function in the full listing.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK40/WEEK40.md) to read the lesson and see the code.
 
-## Lesson 1331: Hacking Atari Course (Week 41: Chapter 29: An empty stage)
+## Lesson 1399: Hacking Atari Course (Week 41: Chapter 29: An empty stage)
 This lesson will teach plan a second game, start a program in an empty folder, build a kernel that counts rows, and put a ship on the ground.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK41/WEEK41.md) to read the lesson and see the code.
 
-## Lesson 1332: Hacking Atari Course (Week 42: Chapter 30: The ship)
+## Lesson 1400: Hacking Atari Course (Week 42: Chapter 30: The ship)
 This lesson will teach place an object in one row of the picture, move it with the joystick, stop at the edges, and find out why a filler must take exactly 3 cycles.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK42/WEEK42.md) to read the lesson and see the code.
 
-## Lesson 1333: Hacking Atari Course (Week 43: Chapter 31: The laser)
+## Lesson 1401: Hacking Atari Course (Week 43: Chapter 31: The laser)
 This lesson will teach draw a shot in any row, work out the next row in advance, let one function run into the next, and fire, fly and remove a shot.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK43/WEEK43.md) to read the lesson and see the code.
 
-## Lesson 1334: Hacking Atari Course (Week 44: Chapter 32: The swarm)
+## Lesson 1402: Hacking Atari Course (Week 44: Chapter 32: The swarm)
 This lesson will teach draw three daemons with one sprite, use the same sprite again for each band, give the kernel finished tables, and draw a picture 8 rows high in any row.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK44/WEEK44.md) to read the lesson and see the code.
 
-## Lesson 1335: Hacking Atari Course (Week 45: Chapter 33: The swarm marches)
+## Lesson 1403: Hacking Atari Course (Week 45: Chapter 33: The swarm marches)
 This lesson will teach move many things as one, turn around at the edges and come closer, change between two pictures, and let a table sway the bands.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK45/WEEK45.md) to read the lesson and see the code.
 
-## Lesson 1336: Hacking Atari Course (Week 46: Chapter 34: Direct hits (Part 1 of 2))
+## Lesson 1404: Hacking Atari Course (Week 46: Chapter 34: Direct hits (Part 1 of 2))
 This lesson will teach store fifteen daemons in five bytes, draw every pattern of survivors, let the TIA find the hits, and borrow the ship’s sprite for an explosion.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK46/WEEK46.md) to read the lesson and see the code.
 
-## Lesson 1337: Hacking Atari Course (Week 47: Chapter 34: Direct hits (Part 2 of 2))
+## Lesson 1405: Hacking Atari Course (Week 47: Chapter 34: Direct hits (Part 2 of 2))
 This lesson will teach store fifteen daemons in five bytes, draw every pattern of survivors, let the TIA find the hits, and borrow the ship’s sprite for an explosion.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK47/WEEK47.md) to read the lesson and see the code.
 
-## Lesson 1338: Hacking Atari Course (Week 48: Chapter 35: Bombs and lives (Part 1 of 2))
+## Lesson 1406: Hacking Atari Course (Week 48: Chapter 35: Bombs and lives (Part 1 of 2))
 This lesson will teach make random numbers, let the lowest daemon drop a bomb, use the ball as a third shot, and lose a ship, and lose the game.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK48/WEEK48.md) to read the lesson and see the code.
 
-## Lesson 1339: Hacking Atari Course (Week 49: Chapter 35: Bombs and lives (Part 2 of 2))
+## Lesson 1407: Hacking Atari Course (Week 49: Chapter 35: Bombs and lives (Part 2 of 2))
 This lesson will teach make random numbers, let the lowest daemon drop a bomb, use the ball as a third shot, and lose a ship, and lose the game.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK49/WEEK49.md) to read the lesson and see the code.
 
-## Lesson 1340: Hacking Atari Course (Week 50: Chapter 36: The score)
+## Lesson 1408: Hacking Atari Course (Week 50: Chapter 36: The score)
 This lesson will teach count in decimal numbers, find the picture of a digit with an address, draw six digits with two sprites, and use the delay of the TIA as a pocket.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK50/WEEK50.md) to read the lesson and see the code.
 
-## Lesson 1341: Hacking Atari Course (Week 51: Chapter 37: Waves and noise)
+## Lesson 1409: Hacking Atari Course (Week 51: Chapter 37: Waves and noise)
 This lesson will teach wait for the player, make each wave harder with one number, play a march that gets faster, and write a sound as four numbers.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK51/WEEK51.md) to read the lesson and see the code.
 
-## Lesson 1342: Hacking Atari Course (Week 52: Chapter 38: Daemonfall, the full game)
+## Lesson 1410: Hacking Atari Course (Week 52: Chapter 38: Daemonfall, the full game)
 This lesson will teach see the whole program at once, know where every byte went, change the game into your own, and decide what you make next.
 
 -> Click [HERE](https://github.com/mytechnotalent/Hacking-Atari/blob/main/WEEK52/WEEK52.md) to read the lesson and see the code.
 
 # Assembler from Zero (Windows Edition) Course
 
-## Lesson 1343: Assembler from Zero (Windows Edition) Course (Week 1: Chapter 1: Your workshop)
+## Lesson 1411: Assembler from Zero (Windows Edition) Course (Week 1: Chapter 1: Your workshop)
 This lesson will teach install an assembler, a linker and an editor, use the terminal, turn a text file into a program and run it, and say what each tool does with your file.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK001/WEEK001.md) to read the lesson and see the code.
 
-## Lesson 1344: Assembler from Zero (Windows Edition) Course (Week 2: Chapter 2: Electricity and switches)
+## Lesson 1412: Assembler from Zero (Windows Edition) Course (Week 2: Chapter 2: Electricity and switches)
 This lesson will teach explain what electricity in a wire is, explain how a transistor works, down to the atoms, say what a bit is, and what it is not, and say why a computer uses exactly two states.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK002/WEEK002.md) to read the lesson and see the code.
 
-## Lesson 1345: Assembler from Zero (Windows Edition) Course (Week 3: Chapter 3: Binary: counting with two digits)
+## Lesson 1413: Assembler from Zero (Windows Edition) Course (Week 3: Chapter 3: Binary: counting with two digits)
 This lesson will teach read a binary number, write any number in binary, say how many numbers fit into 8, 16, 32 and 64 bits, and name the bits of a byte.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK003/WEEK003.md) to read the lesson and see the code.
 
-## Lesson 1346: Assembler from Zero (Windows Edition) Course (Week 4: Chapter 4: Hex: binary for people)
+## Lesson 1414: Assembler from Zero (Windows Edition) Course (Week 4: Chapter 4: Hex: binary for people)
 This lesson will teach read and write hex numbers, turn hex into binary without calculating, and read a dump of memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK004/WEEK004.md) to read the lesson and see the code.
 
-## Lesson 1347: Assembler from Zero (Windows Edition) Course (Week 5: Chapter 5: Gates: switches that decide (Part 1 of 2))
+## Lesson 1415: Assembler from Zero (Windows Edition) Course (Week 5: Chapter 5: Gates: switches that decide (Part 1 of 2))
 This lesson will teach build a NOT and a NAND gate from transistors, read the table of a gate, build AND, OR and XOR from nothing but NAND, and explain how a circuit chooses between two inputs.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK005/WEEK005.md) to read the lesson and see the code.
 
-## Lesson 1348: Assembler from Zero (Windows Edition) Course (Week 6: Chapter 5: Gates: switches that decide (Part 2 of 2))
+## Lesson 1416: Assembler from Zero (Windows Edition) Course (Week 6: Chapter 5: Gates: switches that decide (Part 2 of 2))
 This lesson will teach build a NOT and a NAND gate from transistors, read the table of a gate, build AND, OR and XOR from nothing but NAND, and explain how a circuit chooses between two inputs.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK006/WEEK006.md) to read the lesson and see the code.
 
-## Lesson 1349: Assembler from Zero (Windows Edition) Course (Week 7: Chapter 6: A machine that adds)
+## Lesson 1417: Assembler from Zero (Windows Edition) Course (Week 7: Chapter 6: A machine that adds)
 This lesson will teach add two binary numbers on paper, build a circuit that adds, explain what a carry is, and what happens when a number gets too large, and say what the ALU of a processor does.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK007/WEEK007.md) to read the lesson and see the code.
 
-## Lesson 1350: Assembler from Zero (Windows Edition) Course (Week 8: Chapter 7: A machine that remembers)
+## Lesson 1418: Assembler from Zero (Windows Edition) Course (Week 8: Chapter 7: A machine that remembers)
 This lesson will teach explain how two gates can hold a bit, explain what the clock of a processor does, and say what a register is made of.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK008/WEEK008.md) to read the lesson and see the code.
 
-## Lesson 1351: Assembler from Zero (Windows Edition) Course (Week 9: Chapter 8: Memory, byte by byte)
+## Lesson 1419: Assembler from Zero (Windows Edition) Course (Week 9: Chapter 8: Memory, byte by byte)
 This lesson will teach explain how main memory keeps a bit, explain how an address finds its byte, say in which order the bytes of a number lie in memory, and say why memory does not know what its bytes mean.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK009/WEEK009.md) to read the lesson and see the code.
 
-## Lesson 1352: Assembler from Zero (Windows Edition) Course (Week 10: Chapter 9: The processor, step by step (Part 1 of 2))
+## Lesson 1420: Assembler from Zero (Windows Edition) Course (Week 10: Chapter 9: The processor, step by step (Part 1 of 2))
 This lesson will teach name the parts of a processor and say what each one does, follow three real instructions byte by byte, name the sixteen registers, and explain what `rip`, `rsp` and the flags are for.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK010/WEEK010.md) to read the lesson and see the code.
 
-## Lesson 1353: Assembler from Zero (Windows Edition) Course (Week 11: Chapter 9: The processor, step by step (Part 2 of 2))
+## Lesson 1421: Assembler from Zero (Windows Edition) Course (Week 11: Chapter 9: The processor, step by step (Part 2 of 2))
 This lesson will teach name the parts of a processor and say what each one does, follow three real instructions byte by byte, name the sixteen registers, and explain what `rip`, `rsp` and the flags are for.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK011/WEEK011.md) to read the lesson and see the code.
 
-## Lesson 1354: Assembler from Zero (Windows Edition) Course (Week 12: Chapter 10: Why memory is slow and processors are fast)
+## Lesson 1422: Assembler from Zero (Windows Edition) Course (Week 12: Chapter 10: Why memory is slow and processors are fast)
 This lesson will teach explain why memory is slow and what a cache does, say what a cache line is, explain how a processor works on many instructions at once, and measure the speed of memory yourself.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK012/WEEK012.md) to read the lesson and see the code.
 
-## Lesson 1355: Assembler from Zero (Windows Edition) Course (Week 13: Chapter 11: Windows, memory and your program (Part 1 of 2))
+## Lesson 1423: Assembler from Zero (Windows Edition) Course (Week 13: Chapter 11: Windows, memory and your program (Part 1 of 2))
 This lesson will teach say what an operating system does and how a program asks it for something, turn an address of your program into a real place in memory, say what lies in the sections, on the stack and on the heap, and follow `push`, `pop`, `call` and `ret` in memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK013/WEEK013.md) to read the lesson and see the code.
 
-## Lesson 1356: Assembler from Zero (Windows Edition) Course (Week 14: Chapter 11: Windows, memory and your program (Part 2 of 2))
+## Lesson 1424: Assembler from Zero (Windows Edition) Course (Week 14: Chapter 11: Windows, memory and your program (Part 2 of 2))
 This lesson will teach say what an operating system does and how a program asks it for something, turn an address of your program into a real place in memory, say what lies in the sections, on the stack and on the heap, and follow `push`, `pop`, `call` and `ret` in memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK014/WEEK014.md) to read the lesson and see the code.
 
-## Lesson 1357: Assembler from Zero (Windows Edition) Course (Week 15: Chapter 12: Your first program (Part 1 of 2))
+## Lesson 1425: Assembler from Zero (Windows Edition) Course (Week 15: Chapter 12: Your first program (Part 1 of 2))
 This lesson will teach write a program, build it and run it, explain what `mov` and `ret` do, say which number stands in a box after every line, run a program one instruction at a time in the debugger, and read the messages of NASM and repair a broken program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK015/WEEK015.md) to read the lesson and see the code.
 
-## Lesson 1358: Assembler from Zero (Windows Edition) Course (Week 16: Chapter 12: Your first program (Part 2 of 2))
+## Lesson 1426: Assembler from Zero (Windows Edition) Course (Week 16: Chapter 12: Your first program (Part 2 of 2))
 This lesson will teach write a program, build it and run it, explain what `mov` and `ret` do, say which number stands in a box after every line, run a program one instruction at a time in the debugger, and read the messages of NASM and repair a broken program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK016/WEEK016.md) to read the lesson and see the code.
 
-## Lesson 1359: Assembler from Zero (Windows Edition) Course (Week 17: Chapter 13: Every register and all of its names)
+## Lesson 1427: Assembler from Zero (Windows Edition) Course (Week 17: Chapter 13: Every register and all of its names)
 This lesson will teach name all sixteen registers in every size, say which bits `rax`, `eax`, `ax`, `al` and `ah` mean, say what happens to the rest of a register when you write a part of it, and choose the right size for a number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK017/WEEK017.md) to read the lesson and see the code.
 
-## Lesson 1360: Assembler from Zero (Windows Edition) Course (Week 18: Chapter 14: How an instruction becomes bytes)
+## Lesson 1428: Assembler from Zero (Windows Edition) Course (Week 18: Chapter 14: How an instruction becomes bytes)
 This lesson will teach take the bytes of an instruction apart, read a ModRM byte and a REX byte, write a small program without NASM’s help, and explain why some instructions are shorter than others.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK018/WEEK018.md) to read the lesson and see the code.
 
-## Lesson 1361: Assembler from Zero (Windows Edition) Course (Week 19: Chapter 15: Adding and subtracting)
+## Lesson 1429: Assembler from Zero (Windows Edition) Course (Week 19: Chapter 15: Adding and subtracting)
 This lesson will teach add and subtract with registers and numbers, use `inc`, `dec` and `neg`, trace a program that calculates, and say what happens when a number leaves its box.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK019/WEEK019.md) to read the lesson and see the code.
 
-## Lesson 1362: Assembler from Zero (Windows Edition) Course (Week 20: Chapter 16: Numbers below zero)
+## Lesson 1430: Assembler from Zero (Windows Edition) Course (Week 20: Chapter 16: Numbers below zero)
 This lesson will teach explain how a computer stores numbers below zero, turn a number into its negative on paper, say which numbers fit into 8, 16, 32 and 64 bits with a sign, and use `neg`, `movsx` and `movzx`.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK020/WEEK020.md) to read the lesson and see the code.
 
-## Lesson 1363: Assembler from Zero (Windows Edition) Course (Week 21: Chapter 17: Flags: what the processor remembers about a result (Part 1 of 2))
+## Lesson 1431: Assembler from Zero (Windows Edition) Course (Week 21: Chapter 17: Flags: what the processor remembers about a result (Part 1 of 2))
 This lesson will teach name the four most important flags, say how each one is made from the gates, say which flags an addition or a subtraction sets, and explain the difference between carry and overflow.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK021/WEEK021.md) to read the lesson and see the code.
 
-## Lesson 1364: Assembler from Zero (Windows Edition) Course (Week 22: Chapter 17: Flags: what the processor remembers about a result (Part 2 of 2))
+## Lesson 1432: Assembler from Zero (Windows Edition) Course (Week 22: Chapter 17: Flags: what the processor remembers about a result (Part 2 of 2))
 This lesson will teach name the four most important flags, say how each one is made from the gates, say which flags an addition or a subtraction sets, and explain the difference between carry and overflow.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK022/WEEK022.md) to read the lesson and see the code.
 
-## Lesson 1365: Assembler from Zero (Windows Edition) Course (Week 23: Chapter 18: Looking inside with the debugger)
+## Lesson 1433: Assembler from Zero (Windows Edition) Course (Week 23: Chapter 18: Looking inside with the debugger)
 This lesson will teach start a program in the debugger, run it one instruction at a time, look at registers, flags, memory and the stack, and find the place where a program crashed.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK023/WEEK023.md) to read the lesson and see the code.
 
-## Lesson 1366: Assembler from Zero (Windows Edition) Course (Week 24: Chapter 19: Reading and writing memory (Part 1 of 2))
+## Lesson 1434: Assembler from Zero (Windows Edition) Course (Week 24: Chapter 19: Reading and writing memory (Part 1 of 2))
 This lesson will teach put numbers into memory with a name, read them, change them and write them back, say what the square brackets do, and choose between a register and memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK024/WEEK024.md) to read the lesson and see the code.
 
-## Lesson 1367: Assembler from Zero (Windows Edition) Course (Week 25: Chapter 19: Reading and writing memory (Part 2 of 2))
+## Lesson 1435: Assembler from Zero (Windows Edition) Course (Week 25: Chapter 19: Reading and writing memory (Part 2 of 2))
 This lesson will teach put numbers into memory with a name, read them, change them and write them back, say what the square brackets do, and choose between a register and memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK025/WEEK025.md) to read the lesson and see the code.
 
-## Lesson 1368: Assembler from Zero (Windows Edition) Course (Week 26: Chapter 20: Multiplying and dividing (Part 1 of 2))
+## Lesson 1436: Assembler from Zero (Windows Edition) Course (Week 26: Chapter 20: Multiplying and dividing (Part 1 of 2))
 This lesson will teach multiply with `imul`, divide with `div` and use what is left over, explain why `edx` must be prepared, and say why a division by zero ends your program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK026/WEEK026.md) to read the lesson and see the code.
 
-## Lesson 1369: Assembler from Zero (Windows Edition) Course (Week 27: Chapter 20: Multiplying and dividing (Part 2 of 2))
+## Lesson 1437: Assembler from Zero (Windows Edition) Course (Week 27: Chapter 20: Multiplying and dividing (Part 2 of 2))
 This lesson will teach multiply with `imul`, divide with `div` and use what is left over, explain why `edx` must be prepared, and say why a division by zero ends your program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK027/WEEK027.md) to read the lesson and see the code.
 
-## Lesson 1370: Assembler from Zero (Windows Edition) Course (Week 28: Chapter 21: Bits: and, or, xor, not and shifts (Part 1 of 2))
+## Lesson 1438: Assembler from Zero (Windows Edition) Course (Week 28: Chapter 21: Bits: and, or, xor, not and shifts (Part 1 of 2))
 This lesson will teach take single bits out of a number and put them in, use masks, multiply and divide with shifts, and store several small things in one number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK028/WEEK028.md) to read the lesson and see the code.
 
-## Lesson 1371: Assembler from Zero (Windows Edition) Course (Week 29: Chapter 21: Bits: and, or, xor, not and shifts (Part 2 of 2))
+## Lesson 1439: Assembler from Zero (Windows Edition) Course (Week 29: Chapter 21: Bits: and, or, xor, not and shifts (Part 2 of 2))
 This lesson will teach take single bits out of a number and put them in, use masks, multiply and divide with shifts, and store several small things in one number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK029/WEEK029.md) to read the lesson and see the code.
 
-## Lesson 1372: Assembler from Zero (Windows Edition) Course (Week 30: Chapter 22: Comparing and jumping (Part 1 of 2))
+## Lesson 1440: Assembler from Zero (Windows Edition) Course (Week 30: Chapter 22: Comparing and jumping (Part 1 of 2))
 This lesson will teach jump to another line, always or only sometimes, compare numbers with a sign and without one, write “if”, “else”, “and” and “or”, and keep a number between two limits.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK030/WEEK030.md) to read the lesson and see the code.
 
-## Lesson 1373: Assembler from Zero (Windows Edition) Course (Week 31: Chapter 22: Comparing and jumping (Part 2 of 2))
+## Lesson 1441: Assembler from Zero (Windows Edition) Course (Week 31: Chapter 22: Comparing and jumping (Part 2 of 2))
 This lesson will teach jump to another line, always or only sometimes, compare numbers with a sign and without one, write “if”, “else”, “and” and “or”, and keep a number between two limits.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK031/WEEK031.md) to read the lesson and see the code.
 
-## Lesson 1374: Assembler from Zero (Windows Edition) Course (Week 32: Chapter 23: Loops)
+## Lesson 1442: Assembler from Zero (Windows Edition) Course (Week 32: Chapter 23: Loops)
 This lesson will teach repeat a part of a program, say which four things every loop needs, count up, count down, and stop at something you don’t know before, and put one loop into another and draw a room.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK032/WEEK032.md) to read the lesson and see the code.
 
-## Lesson 1375: Assembler from Zero (Windows Edition) Course (Week 33: Chapter 24: The stack, byte by byte (Part 1 of 2))
+## Lesson 1443: Assembler from Zero (Windows Edition) Course (Week 33: Chapter 24: The stack, byte by byte (Part 1 of 2))
 This lesson will teach say exactly what `push` and `pop` do, byte by byte, use the stack to keep numbers safe and to turn an order around, make room on the stack for your own data, and explain what a stack overflow is.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK033/WEEK033.md) to read the lesson and see the code.
 
-## Lesson 1376: Assembler from Zero (Windows Edition) Course (Week 34: Chapter 24: The stack, byte by byte (Part 2 of 2))
+## Lesson 1444: Assembler from Zero (Windows Edition) Course (Week 34: Chapter 24: The stack, byte by byte (Part 2 of 2))
 This lesson will teach say exactly what `push` and `pop` do, byte by byte, use the stack to keep numbers safe and to turn an order around, make room on the stack for your own data, and explain what a stack overflow is.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK034/WEEK034.md) to read the lesson and see the code.
 
-## Lesson 1377: Assembler from Zero (Windows Edition) Course (Week 35: Chapter 25: Functions: call and ret)
+## Lesson 1445: Assembler from Zero (Windows Edition) Course (Week 35: Chapter 25: Functions: call and ret)
 This lesson will teach write a function and call it, follow the return address on the stack, give numbers to a function and get one back, and read every program of this book from the first line to the last.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK035/WEEK035.md) to read the lesson and see the code.
 
-## Lesson 1378: Assembler from Zero (Windows Edition) Course (Week 36: Chapter 26: Frames: where a function keeps its things (Part 1 of 2))
+## Lesson 1446: Assembler from Zero (Windows Edition) Course (Week 36: Chapter 26: Frames: where a function keeps its things (Part 1 of 2))
 This lesson will teach give a function room for its own numbers, use `rbp` as a fixed point, explain how one function can change the numbers of another one, and see how a list can destroy what lies next to it.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK036/WEEK036.md) to read the lesson and see the code.
 
-## Lesson 1379: Assembler from Zero (Windows Edition) Course (Week 37: Chapter 26: Frames: where a function keeps its things (Part 2 of 2))
+## Lesson 1447: Assembler from Zero (Windows Edition) Course (Week 37: Chapter 26: Frames: where a function keeps its things (Part 2 of 2))
 This lesson will teach give a function room for its own numbers, use `rbp` as a fixed point, explain how one function can change the numbers of another one, and see how a list can destroy what lies next to it.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK037/WEEK037.md) to read the lesson and see the code.
 
-## Lesson 1380: Assembler from Zero (Windows Edition) Course (Week 38: Chapter 27: The rules for calling Windows (Part 1 of 2))
+## Lesson 1448: Assembler from Zero (Windows Edition) Course (Week 38: Chapter 27: The rules for calling Windows (Part 1 of 2))
 This lesson will teach name the registers for the parameters, in the right order, say which registers a function may change, and which not, explain every number behind `sub rsp`, and call any function of the C library.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK038/WEEK038.md) to read the lesson and see the code.
 
-## Lesson 1381: Assembler from Zero (Windows Edition) Course (Week 39: Chapter 27: The rules for calling Windows (Part 2 of 2))
+## Lesson 1449: Assembler from Zero (Windows Edition) Course (Week 39: Chapter 27: The rules for calling Windows (Part 2 of 2))
 This lesson will teach name the registers for the parameters, in the right order, say which registers a function may change, and which not, explain every number behind `sub rsp`, and call any function of the C library.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK039/WEEK039.md) to read the lesson and see the code.
 
-## Lesson 1382: Assembler from Zero (Windows Edition) Course (Week 40: Chapter 28: Text on the screen)
+## Lesson 1450: Assembler from Zero (Windows Edition) Course (Week 40: Chapter 28: Text on the screen)
 This lesson will teach use the holes in the text of `printf`, write text without any library, straight to the system, find the length of a text, and write in color and draw with letters.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK040/WEEK040.md) to read the lesson and see the code.
 
-## Lesson 1383: Assembler from Zero (Windows Edition) Course (Week 41: Chapter 29: Input from the keyboard)
+## Lesson 1451: Assembler from Zero (Windows Edition) Course (Week 41: Chapter 29: Input from the keyboard)
 This lesson will teach tell the way of a key from your finger to your program, read numbers with `scanf`, and check if it worked, read a line of text without ever writing too much, and turn digits into a number by hand.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK041/WEEK041.md) to read the lesson and see the code.
 
-## Lesson 1384: Assembler from Zero (Windows Edition) Course (Week 42: Chapter 30: Functions that call themselves)
+## Lesson 1452: Assembler from Zero (Windows Edition) Course (Week 42: Chapter 30: Functions that call themselves)
 This lesson will teach explain how a function can call itself, find the smallest case and the smaller task, follow the way down and the way up on the stack, and say when recursion is a good idea, and when a loop is better.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK042/WEEK042.md) to read the lesson and see the code.
 
-## Lesson 1385: Assembler from Zero (Windows Edition) Course (Week 43: Chapter 31: Project: guess the number)
+## Lesson 1453: Assembler from Zero (Windows Edition) Course (Week 43: Chapter 31: Project: guess the number)
 This lesson will teach plan a program before you write it, make numbers that look like chance, build a game in small steps that always run, and find a number between 1 and 100 with seven questions.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK043/WEEK043.md) to read the lesson and see the code.
 
-## Lesson 1386: Assembler from Zero (Windows Edition) Course (Week 44: Chapter 32: Finding mistakes like a professional)
+## Lesson 1454: Assembler from Zero (Windows Edition) Course (Week 44: Chapter 32: Finding mistakes like a professional)
 This lesson will teach find a mistake with seven steps, and not by luck, stop a program exactly in the round that interests you, catch the instruction that changes a register, and write a program that tests your program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK044/WEEK044.md) to read the lesson and see the code.
 
-## Lesson 1387: Assembler from Zero (Windows Edition) Course (Week 45: Chapter 33: Project: a text adventure (Part 1 of 2))
+## Lesson 1455: Assembler from Zero (Windows Edition) Course (Week 45: Chapter 33: Project: a text adventure (Part 1 of 2))
 This lesson will teach build a program with seven functions, store a whole world in tables, explain why a good engine knows nothing about the world, and make the world larger without touching the code.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK045/WEEK045.md) to read the lesson and see the code.
 
-## Lesson 1388: Assembler from Zero (Windows Edition) Course (Week 46: Chapter 33: Project: a text adventure (Part 2 of 2))
+## Lesson 1456: Assembler from Zero (Windows Edition) Course (Week 46: Chapter 33: Project: a text adventure (Part 2 of 2))
 This lesson will teach build a program with seven functions, store a whole world in tables, explain why a good engine knows nothing about the world, and make the world larger without touching the code.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK046/WEEK046.md) to read the lesson and see the code.
 
-## Lesson 1389: Assembler from Zero (Windows Edition) Course (Week 47: Chapter 34: Lists of numbers)
+## Lesson 1457: Assembler from Zero (Windows Edition) Course (Week 47: Chapter 34: Lists of numbers)
 This lesson will teach store many numbers in one list, and find each one with a calculation, choose the right step for bytes, words, dwords and qwords, walk through a list, search in it and insert something, and put a map with rows and columns into memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK047/WEEK047.md) to read the lesson and see the code.
 
-## Lesson 1390: Assembler from Zero (Windows Edition) Course (Week 48: Chapter 35: Text: ASCII, UTF-8 and UTF-16)
+## Lesson 1458: Assembler from Zero (Windows Edition) Course (Week 48: Chapter 35: Text: ASCII, UTF-8 and UTF-16)
 This lesson will teach explain ASCII, UTF-8 and UTF-16 bit by bit, change, compare and search texts, turn a number into text with your own function, and say how long a text is, and why there are two answers.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK048/WEEK048.md) to read the lesson and see the code.
 
-## Lesson 1391: Assembler from Zero (Windows Edition) Course (Week 49: Chapter 36: Structs: things with several parts)
+## Lesson 1459: Assembler from Zero (Windows Edition) Course (Week 49: Chapter 36: Structs: things with several parts)
 This lesson will teach put different data of one thing together, give names to distances, and let NASM count them, explain why a struct sometimes has empty bytes, and let every enemy have its own behavior.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK049/WEEK049.md) to read the lesson and see the code.
 
-## Lesson 1392: Assembler from Zero (Windows Edition) Course (Week 50: Chapter 37: Pages: asking Windows for memory)
+## Lesson 1460: Assembler from Zero (Windows Edition) Course (Week 50: Chapter 37: Pages: asking Windows for memory)
 This lesson will teach explain what an address really is, down to the memory chip, cut an address into its five parts, ask the system for memory and give it back, and write a function into memory while the program runs, and call it.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK050/WEEK050.md) to read the lesson and see the code.
 
-## Lesson 1393: Assembler from Zero (Windows Edition) Course (Week 51: Chapter 38: The heap)
+## Lesson 1461: Assembler from Zero (Windows Edition) Course (Week 51: Chapter 38: The heap)
 This lesson will teach ask for a room of any size while the program runs, say who owns a room, and when it must be given back, build a list that grows by itself, and recognize the four classic mistakes with memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK051/WEEK051.md) to read the lesson and see the code.
 
-## Lesson 1394: Assembler from Zero (Windows Edition) Course (Week 52: Chapter 39: Build your own heap (Part 1 of 2))
+## Lesson 1462: Assembler from Zero (Windows Edition) Course (Week 52: Chapter 39: Build your own heap (Part 1 of 2))
 This lesson will teach write a tiny heap in a dozen instructions, explain what lies in front of every room, cut free pieces and glue them together again, and say why games like to throw everything away at once.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK052/WEEK052.md) to read the lesson and see the code.
 
-## Lesson 1395: Assembler from Zero (Windows Edition) Course (Week 53: Chapter 39: Build your own heap (Part 2 of 2))
+## Lesson 1463: Assembler from Zero (Windows Edition) Course (Week 53: Chapter 39: Build your own heap (Part 2 of 2))
 This lesson will teach write a tiny heap in a dozen instructions, explain what lies in front of every room, cut free pieces and glue them together again, and say why games like to throw everything away at once.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK053/WEEK053.md) to read the lesson and see the code.
 
-## Lesson 1396: Assembler from Zero (Windows Edition) Course (Week 54: Chapter 40: Reading and writing files)
+## Lesson 1464: Assembler from Zero (Windows Edition) Course (Week 54: Chapter 40: Reading and writing files)
 This lesson will teach write data into a file and read it again, look into any file byte by byte, with your own tool, load a whole file, whatever its size is, and keep a high score, and load a level.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK054/WEEK054.md) to read the lesson and see the code.
 
-## Lesson 1397: Assembler from Zero (Windows Edition) Course (Week 55: Chapter 41: Linked lists, trees and hash tables (Part 1 of 2))
+## Lesson 1465: Assembler from Zero (Windows Edition) Course (Week 55: Chapter 41: Linked lists, trees and hash tables (Part 1 of 2))
 This lesson will teach build a chain in which nothing has to be moved, build a tree that is always sorted, turn a word into a place, and find it with one look, and choose the right form for your data.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK055/WEEK055.md) to read the lesson and see the code.
 
-## Lesson 1398: Assembler from Zero (Windows Edition) Course (Week 56: Chapter 41: Linked lists, trees and hash tables (Part 2 of 2))
+## Lesson 1466: Assembler from Zero (Windows Edition) Course (Week 56: Chapter 41: Linked lists, trees and hash tables (Part 2 of 2))
 This lesson will teach build a chain in which nothing has to be moved, build a tree that is always sorted, turn a word into a place, and find it with one look, and choose the right form for your data.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK056/WEEK056.md) to read the lesson and see the code.
 
-## Lesson 1399: Assembler from Zero (Windows Edition) Course (Week 57: Chapter 42: Sorting, searching and speed (Part 1 of 2))
+## Lesson 1467: Assembler from Zero (Windows Edition) Course (Week 57: Chapter 42: Sorting, searching and speed (Part 1 of 2))
 This lesson will teach sort a list in two very different ways, count the steps of a program and say how it grows, find a number among a million with twenty questions, and choose the right way for a game.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK057/WEEK057.md) to read the lesson and see the code.
 
-## Lesson 1400: Assembler from Zero (Windows Edition) Course (Week 58: Chapter 42: Sorting, searching and speed (Part 2 of 2))
+## Lesson 1468: Assembler from Zero (Windows Edition) Course (Week 58: Chapter 42: Sorting, searching and speed (Part 2 of 2))
 This lesson will teach sort a list in two very different ways, count the steps of a program and say how it grows, find a number among a million with twenty questions, and choose the right way for a game.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK058/WEEK058.md) to read the lesson and see the code.
 
-## Lesson 1401: Assembler from Zero (Windows Edition) Course (Week 59: Chapter 43: Numbers with a point, bit by bit (Part 1 of 2))
+## Lesson 1469: Assembler from Zero (Windows Edition) Course (Week 59: Chapter 43: Numbers with a point, bit by bit (Part 1 of 2))
 This lesson will teach cut a number with a point into sign, exponent and fraction, calculate with the xmm registers, say why ten times 0.1 is not 1, and convert between whole numbers and floats without surprises.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK059/WEEK059.md) to read the lesson and see the code.
 
-## Lesson 1402: Assembler from Zero (Windows Edition) Course (Week 60: Chapter 43: Numbers with a point, bit by bit (Part 2 of 2))
+## Lesson 1470: Assembler from Zero (Windows Edition) Course (Week 60: Chapter 43: Numbers with a point, bit by bit (Part 2 of 2))
 This lesson will teach cut a number with a point into sign, exponent and fraction, calculate with the xmm registers, say why ten times 0.1 is not 1, and convert between whole numbers and floats without surprises.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK060/WEEK060.md) to read the lesson and see the code.
 
-## Lesson 1403: Assembler from Zero (Windows Edition) Course (Week 61: Chapter 44: Many numbers at once: SSE (Part 1 of 2))
+## Lesson 1471: Assembler from Zero (Windows Edition) Course (Week 61: Chapter 44: Many numbers at once: SSE (Part 1 of 2))
 This lesson will teach add four numbers with one instruction, put data in memory so that the processor likes it, make a picture brighter without a single jump, and measure how much faster your program became.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK061/WEEK061.md) to read the lesson and see the code.
 
-## Lesson 1404: Assembler from Zero (Windows Edition) Course (Week 62: Chapter 44: Many numbers at once: SSE (Part 2 of 2))
+## Lesson 1472: Assembler from Zero (Windows Edition) Course (Week 62: Chapter 44: Many numbers at once: SSE (Part 2 of 2))
 This lesson will teach add four numbers with one instruction, put data in memory so that the processor likes it, make a picture brighter without a single jump, and measure how much faster your program became.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK062/WEEK062.md) to read the lesson and see the code.
 
-## Lesson 1405: Assembler from Zero (Windows Edition) Course (Week 63: Chapter 45: Several things at once: threads (Part 1 of 2))
+## Lesson 1473: Assembler from Zero (Windows Edition) Course (Week 63: Chapter 45: Several things at once: threads (Part 1 of 2))
 This lesson will teach start a second worker inside your program, see with your own eyes how steps get lost, protect data with one single instruction, and load a level while the game goes on.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK063/WEEK063.md) to read the lesson and see the code.
 
-## Lesson 1406: Assembler from Zero (Windows Edition) Course (Week 64: Chapter 45: Several things at once: threads (Part 2 of 2))
+## Lesson 1474: Assembler from Zero (Windows Edition) Course (Week 64: Chapter 45: Several things at once: threads (Part 2 of 2))
 This lesson will teach start a second worker inside your program, see with your own eyes how steps get lost, protect data with one single instruction, and load a level while the game goes on.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK064/WEEK064.md) to read the lesson and see the code.
 
-## Lesson 1407: Assembler from Zero (Windows Edition) Course (Week 65: Chapter 46: Inside a program file)
+## Lesson 1475: Assembler from Zero (Windows Edition) Course (Week 65: Chapter 46: Inside a program file)
 This lesson will teach read the first bytes of a program, say what the linker does, byte by byte, list the sections of your own program from inside, and follow the way from the file to the first instruction.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK065/WEEK065.md) to read the lesson and see the code.
 
-## Lesson 1408: Assembler from Zero (Windows Edition) Course (Week 66: Chapter 47: A window with raylib (Part 1 of 2))
+## Lesson 1476: Assembler from Zero (Windows Edition) Course (Week 66: Chapter 47: A window with raylib (Part 1 of 2))
 This lesson will teach open a window of your own, say what happens sixty times per second, mix any color out of three bytes, and draw a picture from a list in memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK066/WEEK066.md) to read the lesson and see the code.
 
-## Lesson 1409: Assembler from Zero (Windows Edition) Course (Week 67: Chapter 47: A window with raylib (Part 2 of 2))
+## Lesson 1477: Assembler from Zero (Windows Edition) Course (Week 67: Chapter 47: A window with raylib (Part 2 of 2))
 This lesson will teach open a window of your own, say what happens sixty times per second, mix any color out of three bytes, and draw a picture from a list in memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK067/WEEK067.md) to read the lesson and see the code.
 
-## Lesson 1410: Assembler from Zero (Windows Edition) Course (Week 68: Chapter 48: Time, keys and movement)
+## Lesson 1478: Assembler from Zero (Windows Edition) Course (Week 68: Chapter 48: Time, keys and movement)
 This lesson will teach move things with a speed in pixels per second, ask for keys in two different ways, use a timer for everything that needs a pause, and build a jump out of two additions.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK068/WEEK068.md) to read the lesson and see the code.
 
-## Lesson 1411: Assembler from Zero (Windows Edition) Course (Week 69: Chapter 49: Project: a 2D game (Part 1 of 2))
+## Lesson 1479: Assembler from Zero (Windows Edition) Course (Week 69: Chapter 49: Project: a 2D game (Part 1 of 2))
 This lesson will teach build a complete game out of small functions, make a map from letters, stop the player at walls, and let them slide along, and let guards walk, and end the game in the right way.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK069/WEEK069.md) to read the lesson and see the code.
 
-## Lesson 1412: Assembler from Zero (Windows Edition) Course (Week 70: Chapter 49: Project: a 2D game (Part 2 of 2))
+## Lesson 1480: Assembler from Zero (Windows Edition) Course (Week 70: Chapter 49: Project: a 2D game (Part 2 of 2))
 This lesson will teach build a complete game out of small functions, make a map from letters, stop the player at walls, and let them slide along, and let guards walk, and end the game in the right way.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK070/WEEK070.md) to read the lesson and see the code.
 
-## Lesson 1413: Assembler from Zero (Windows Edition) Course (Week 71: Chapter 50: The plan of the engine)
+## Lesson 1481: Assembler from Zero (Windows Edition) Course (Week 71: Chapter 50: The plan of the engine)
 This lesson will teach see the whole plan of a 3D engine on one page, split a program into several files that work together, write a script that builds everything with one command, and open a window with the first part of your engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK071/WEEK071.md) to read the lesson and see the code.
 
-## Lesson 1414: Assembler from Zero (Windows Edition) Course (Week 72: Chapter 51: Angles, sine and cosine from zero (Part 1 of 2))
+## Lesson 1482: Assembler from Zero (Windows Edition) Course (Week 72: Chapter 51: Angles, sine and cosine from zero (Part 1 of 2))
 This lesson will teach say every direction with one number, explain sine and cosine with a circle, calculate a sine with nothing but plus and times, and find the angle from an enemy to the player.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK072/WEEK072.md) to read the lesson and see the code.
 
-## Lesson 1415: Assembler from Zero (Windows Edition) Course (Week 73: Chapter 51: Angles, sine and cosine from zero (Part 2 of 2))
+## Lesson 1483: Assembler from Zero (Windows Edition) Course (Week 73: Chapter 51: Angles, sine and cosine from zero (Part 2 of 2))
 This lesson will teach say every direction with one number, explain sine and cosine with a circle, calculate a sine with nothing but plus and times, and find the angle from an enemy to the player.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK073/WEEK073.md) to read the lesson and see the code.
 
-## Lesson 1416: Assembler from Zero (Windows Edition) Course (Week 74: Chapter 52: Vectors: arrows made of numbers)
+## Lesson 1484: Assembler from Zero (Windows Edition) Course (Week 74: Chapter 52: Vectors: arrows made of numbers)
 This lesson will teach say what a vector is, and calculate with it, measure how long an arrow is, find out whether an enemy looks at you, and tell left from right with one multiplication more.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK074/WEEK074.md) to read the lesson and see the code.
 
-## Lesson 1417: Assembler from Zero (Windows Edition) Course (Week 75: Chapter 53: How 3D becomes a flat picture (Part 1 of 2))
+## Lesson 1485: Assembler from Zero (Windows Edition) Course (Week 75: Chapter 53: How 3D becomes a flat picture (Part 1 of 2))
 This lesson will teach explain why far things look small, with one division, turn a place on the map into a point on the screen, draw a cube and walk around it, and say what the graphics card gets from you.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK075/WEEK075.md) to read the lesson and see the code.
 
-## Lesson 1418: Assembler from Zero (Windows Edition) Course (Week 76: Chapter 53: How 3D becomes a flat picture (Part 2 of 2))
+## Lesson 1486: Assembler from Zero (Windows Edition) Course (Week 76: Chapter 53: How 3D becomes a flat picture (Part 2 of 2))
 This lesson will teach explain why far things look small, with one division, turn a place on the map into a point on the screen, draw a cube and walk around it, and say what the graphics card gets from you.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK076/WEEK076.md) to read the lesson and see the code.
 
-## Lesson 1419: Assembler from Zero (Windows Edition) Course (Week 77: Chapter 54: The WAD file and its lumps)
+## Lesson 1487: Assembler from Zero (Windows Edition) Course (Week 77: Chapter 54: The WAD file and its lumps)
 This lesson will teach say how a WAD file is built, byte by byte, read the directory of a WAD, turn a name into a single number, and compare it at once, and refuse files that lie to you.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK077/WEEK077.md) to read the lesson and see the code.
 
-## Lesson 1420: Assembler from Zero (Windows Edition) Course (Week 78: Chapter 55: The map: points, lines, sides and sectors (Part 1 of 2))
+## Lesson 1488: Assembler from Zero (Windows Edition) Course (Week 78: Chapter 55: The map: points, lines, sides and sectors (Part 1 of 2))
 This lesson will teach say what vertexes, linedefs, sidedefs, sectors and things are, read all five lists with one single function, draw a map from above, and let the map stand up.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK078/WEEK078.md) to read the lesson and see the code.
 
-## Lesson 1421: Assembler from Zero (Windows Edition) Course (Week 79: Chapter 55: The map: points, lines, sides and sectors (Part 2 of 2))
+## Lesson 1489: Assembler from Zero (Windows Edition) Course (Week 79: Chapter 55: The map: points, lines, sides and sectors (Part 2 of 2))
 This lesson will teach say what vertexes, linedefs, sidedefs, sectors and things are, read all five lists with one single function, draw a map from above, and let the map stand up.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK079/WEEK079.md) to read the lesson and see the code.
 
-## Lesson 1422: Assembler from Zero (Windows Edition) Course (Week 80: Chapter 56: Colors, patches and textures)
+## Lesson 1490: Assembler from Zero (Windows Edition) Course (Week 80: Chapter 56: Colors, patches and textures)
 This lesson will teach explain how 256 colors can be enough, paint a picture from columns and posts, put a wall picture together from patches, and send a picture to the graphics card.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK080/WEEK080.md) to read the lesson and see the code.
 
-## Lesson 1423: Assembler from Zero (Windows Edition) Course (Week 81: Chapter 57: Walls (Part 1 of 2))
+## Lesson 1491: Assembler from Zero (Windows Edition) Course (Week 81: Chapter 57: Walls (Part 1 of 2))
 This lesson will teach say what the graphics card wants to know about a corner, lay a picture on a wall, once or a hundred times, cut a line of the map into its three pieces, and open a door by changing one single number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK081/WEEK081.md) to read the lesson and see the code.
 
-## Lesson 1424: Assembler from Zero (Windows Edition) Course (Week 82: Chapter 57: Walls (Part 2 of 2))
+## Lesson 1492: Assembler from Zero (Windows Edition) Course (Week 82: Chapter 57: Walls (Part 2 of 2))
 This lesson will teach say what the graphics card wants to know about a corner, lay a picture on a wall, once or a hundred times, cut a line of the map into its three pieces, and open a door by changing one single number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK082/WEEK082.md) to read the lesson and see the code.
 
-## Lesson 1425: Assembler from Zero (Windows Edition) Course (Week 83: Chapter 58: Floors and ceilings (Part 1 of 2))
+## Lesson 1493: Assembler from Zero (Windows Edition) Course (Week 83: Chapter 58: Floors and ceilings (Part 1 of 2))
 This lesson will teach say what convex means, and why the card needs it, read a tree of cuts, cut a shape along a line, and ask in which room you are, and get the answer in a few steps.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK083/WEEK083.md) to read the lesson and see the code.
 
-## Lesson 1426: Assembler from Zero (Windows Edition) Course (Week 84: Chapter 58: Floors and ceilings (Part 2 of 2))
+## Lesson 1494: Assembler from Zero (Windows Edition) Course (Week 84: Chapter 58: Floors and ceilings (Part 2 of 2))
 This lesson will teach say what convex means, and why the card needs it, read a tree of cuts, cut a shape along a line, and ask in which room you are, and get the answer in a few steps.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK084/WEEK084.md) to read the lesson and see the code.
 
-## Lesson 1427: Assembler from Zero (Windows Edition) Course (Week 85: Chapter 59: Light and shaders)
+## Lesson 1495: Assembler from Zero (Windows Edition) Course (Week 85: Chapter 59: Light and shaders)
 This lesson will teach say what a graphics card is, and why it is so quick, write a small program for it, make far things dark and near ones bright, and build fog, night vision and flickering lamps.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK085/WEEK085.md) to read the lesson and see the code.
 
-## Lesson 1428: Assembler from Zero (Windows Edition) Course (Week 86: Chapter 60: Looking and walking)
+## Lesson 1496: Assembler from Zero (Windows Edition) Course (Week 86: Chapter 60: Looking and walking)
 This lesson will teach turn two keys into one number, walk forward and sideways from an angle, explain why games go too fast on a diagonal, and prevent it, and read the mouse.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK086/WEEK086.md) to read the lesson and see the code.
 
-## Lesson 1429: Assembler from Zero (Windows Edition) Course (Week 87: Chapter 61: Walls that stop you, and stairs)
+## Lesson 1497: Assembler from Zero (Windows Edition) Course (Week 87: Chapter 61: Walls that stop you, and stairs)
 This lesson will teach find the place on a wall that is nearest, say whether a body fits between a floor and a ceiling, slide along a wall instead of sticking to it, and let things fall like in reality.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK087/WEEK087.md) to read the lesson and see the code.
 
-## Lesson 1430: Assembler from Zero (Windows Edition) Course (Week 88: Chapter 62: Doors and lifts (Part 1 of 2))
+## Lesson 1498: Assembler from Zero (Windows Edition) Course (Week 88: Chapter 62: Doors and lifts (Part 1 of 2))
 This lesson will teach find what a straight line hits first, use the same function for hands, eyes and bullets, move doors and lifts with a small state machine, and run actions that somebody chose in the editor.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK088/WEEK088.md) to read the lesson and see the code.
 
-## Lesson 1431: Assembler from Zero (Windows Edition) Course (Week 89: Chapter 62: Doors and lifts (Part 2 of 2))
+## Lesson 1499: Assembler from Zero (Windows Edition) Course (Week 89: Chapter 62: Doors and lifts (Part 2 of 2))
 This lesson will teach find what a straight line hits first, use the same function for hands, eyes and bullets, move doors and lifts with a small state machine, and run actions that somebody chose in the editor.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK089/WEEK089.md) to read the lesson and see the code.
 
-## Lesson 1432: Assembler from Zero (Windows Edition) Course (Week 90: Chapter 63: Things: pictures that face you (Part 1 of 2))
+## Lesson 1500: Assembler from Zero (Windows Edition) Course (Week 90: Chapter 63: Things: pictures that face you (Part 1 of 2))
 This lesson will teach explain why a flat picture always faces you, describe all kinds of things in one table, choose one of eight pictures from two angles, and add things to a world while it runs.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK090/WEEK090.md) to read the lesson and see the code.
 
-## Lesson 1433: Assembler from Zero (Windows Edition) Course (Week 91: Chapter 63: Things: pictures that face you (Part 2 of 2))
+## Lesson 1501: Assembler from Zero (Windows Edition) Course (Week 91: Chapter 63: Things: pictures that face you (Part 2 of 2))
 This lesson will teach explain why a flat picture always faces you, describe all kinds of things in one table, choose one of eight pictures from two angles, and add things to a world while it runs.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK091/WEEK091.md) to read the lesson and see the code.
 
-## Lesson 1434: Assembler from Zero (Windows Edition) Course (Week 92: Chapter 64: A weapon)
+## Lesson 1502: Assembler from Zero (Windows Edition) Course (Week 92: Chapter 64: A weapon)
 This lesson will teach find out who is in the way of a bullet, describe weapons as rows of a table, make a weapon wait until it is ready, and draw flat pictures over the world.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK092/WEEK092.md) to read the lesson and see the code.
 
-## Lesson 1435: Assembler from Zero (Windows Edition) Course (Week 93: Chapter 65: An enemy that thinks (Part 1 of 2))
+## Lesson 1503: Assembler from Zero (Windows Edition) Course (Week 93: Chapter 65: An enemy that thinks (Part 1 of 2))
 This lesson will teach build a mind out of states, let somebody see, hear and forget, give the player a fair chance, and explain why simple rules look clever.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK093/WEEK093.md) to read the lesson and see the code.
 
-## Lesson 1436: Assembler from Zero (Windows Edition) Course (Week 94: Chapter 65: An enemy that thinks (Part 2 of 2))
+## Lesson 1504: Assembler from Zero (Windows Edition) Course (Week 94: Chapter 65: An enemy that thinks (Part 2 of 2))
 This lesson will teach build a mind out of states, let somebody see, hear and forget, give the player a fair chance, and explain why simple rules look clever.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK094/WEEK094.md) to read the lesson and see the code.
 
-## Lesson 1437: Assembler from Zero (Windows Edition) Course (Week 95: Chapter 66: Health, damage and the end of a level)
+## Lesson 1505: Assembler from Zero (Windows Edition) Course (Week 95: Chapter 66: Health, damage and the end of a level)
 This lesson will teach let the player take items, write numbers and text with pictures, begin, win, lose and repeat a level, and put the whole game into two calls.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK095/WEEK095.md) to read the lesson and see the code.
 
-## Lesson 1438: Assembler from Zero (Windows Edition) Course (Week 96: Chapter 67: Sound and music)
+## Lesson 1506: Assembler from Zero (Windows Edition) Course (Week 96: Chapter 67: Sound and music)
 This lesson will teach explain how a sound becomes a list of numbers, read a sound from a WAD, make a tone out of a sine, and play music without waiting for it.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK096/WEEK096.md) to read the lesson and see the code.
 
-## Lesson 1439: Assembler from Zero (Windows Edition) Course (Week 97: Chapter 68: A tour of the real FighterVex)
+## Lesson 1507: Assembler from Zero (Windows Edition) Course (Week 97: Chapter 68: A tour of the real FighterVex)
 This lesson will teach find your way in 23,000 lines of assembler, explain how a large map stays quick, say how four computers play in the same world, and read code that you didn’t write.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK097/WEEK097.md) to read the lesson and see the code.
 
-## Lesson 1440: Assembler from Zero (Windows Edition) Course (Week 98: Chapter 69: Ultimate Doom Builder, OTEX and Freedoom)
+## Lesson 1508: Assembler from Zero (Windows Edition) Course (Week 98: Chapter 69: Ultimate Doom Builder, OTEX and Freedoom)
 This lesson will teach say which program does what: editor, WADs, engine, set up Ultimate Doom Builder, find textures by their names, and explain what you may do with the work of others.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK098/WEEK098.md) to read the lesson and see the code.
 
-## Lesson 1441: Assembler from Zero (Windows Edition) Course (Week 99: Chapter 70: A first room)
+## Lesson 1509: Assembler from Zero (Windows Edition) Course (Week 99: Chapter 70: A first room)
 This lesson will teach draw a sector, set height, light and textures, set the start of the player, and play your own map in your own engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK099/WEEK099.md) to read the lesson and see the code.
 
-## Lesson 1442: Assembler from Zero (Windows Edition) Course (Week 100: Chapter 71: A second room, a door and stairs (Part 1 of 2))
+## Lesson 1510: Assembler from Zero (Windows Edition) Course (Week 100: Chapter 71: A second room, a door and stairs (Part 1 of 2))
 This lesson will teach connect two rooms, build a door with one command, build stairs that you can walk up, and cut a window into a wall.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK100/WEEK100.md) to read the lesson and see the code.
 
-## Lesson 1443: Assembler from Zero (Windows Edition) Course (Week 101: Chapter 71: A second room, a door and stairs (Part 2 of 2))
+## Lesson 1511: Assembler from Zero (Windows Edition) Course (Week 101: Chapter 71: A second room, a door and stairs (Part 2 of 2))
 This lesson will teach connect two rooms, build a door with one command, build stairs that you can walk up, and cut a window into a wall.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK101/WEEK101.md) to read the lesson and see the code.
 
-## Lesson 1444: Assembler from Zero (Windows Edition) Course (Week 102: Chapter 72: Items, an enemy, light and the exit (Part 1 of 2))
+## Lesson 1512: Assembler from Zero (Windows Edition) Course (Week 102: Chapter 72: Items, an enemy, light and the exit (Part 1 of 2))
 This lesson will teach place weapons, ammunition and health, place enemies so that a fight is fair, guide the player with light, and build the exit.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK102/WEEK102.md) to read the lesson and see the code.
 
-## Lesson 1445: Assembler from Zero (Windows Edition) Course (Week 103: Chapter 72: Items, an enemy, light and the exit (Part 2 of 2))
+## Lesson 1513: Assembler from Zero (Windows Edition) Course (Week 103: Chapter 72: Items, an enemy, light and the exit (Part 2 of 2))
 This lesson will teach place weapons, ammunition and health, place enemies so that a fight is fair, guide the player with light, and build the exit.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK103/WEEK103.md) to read the lesson and see the code.
 
-## Lesson 1446: Assembler from Zero (Windows Edition) Course (Week 104: Chapter 73: Testing the map in your own engine)
+## Lesson 1514: Assembler from Zero (Windows Edition) Course (Week 104: Chapter 73: Testing the map in your own engine)
 This lesson will teach test a map like a professional, start your engine from the editor, let a program of your own check a map, and see how far you have come.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZWE/blob/main/WEEK104/WEEK104.md) to read the lesson and see the code.
@@ -7525,522 +7868,522 @@ This lesson will teach test a map like a professional, start your engine from th
 
 # Assembler from Zero (Linux Edition) Course
 
-## Lesson 1447: Assembler from Zero (Linux Edition) Course (Week 1: Chapter 1: Your workshop)
+## Lesson 1515: Assembler from Zero (Linux Edition) Course (Week 1: Chapter 1: Your workshop)
 This lesson will teach install an assembler, a linker and an editor, use the terminal, turn a text file into a program and run it, and say what each tool does with your file.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK001/WEEK001.md) to read the lesson and see the code.
 
-## Lesson 1448: Assembler from Zero (Linux Edition) Course (Week 2: Chapter 2: Electricity and switches)
+## Lesson 1516: Assembler from Zero (Linux Edition) Course (Week 2: Chapter 2: Electricity and switches)
 This lesson will teach explain what electricity in a wire is, explain how a transistor works, down to the atoms, say what a bit is, and what it is not, and say why a computer uses exactly two states.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK002/WEEK002.md) to read the lesson and see the code.
 
-## Lesson 1449: Assembler from Zero (Linux Edition) Course (Week 3: Chapter 3: Binary: counting with two digits)
+## Lesson 1517: Assembler from Zero (Linux Edition) Course (Week 3: Chapter 3: Binary: counting with two digits)
 This lesson will teach read a binary number, write any number in binary, say how many numbers fit into 8, 16, 32 and 64 bits, and name the bits of a byte.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK003/WEEK003.md) to read the lesson and see the code.
 
-## Lesson 1450: Assembler from Zero (Linux Edition) Course (Week 4: Chapter 4: Hex: binary for people)
+## Lesson 1518: Assembler from Zero (Linux Edition) Course (Week 4: Chapter 4: Hex: binary for people)
 This lesson will teach read and write hex numbers, turn hex into binary without calculating, and read a dump of memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK004/WEEK004.md) to read the lesson and see the code.
 
-## Lesson 1451: Assembler from Zero (Linux Edition) Course (Week 5: Chapter 5: Gates: switches that decide (Part 1 of 2))
+## Lesson 1519: Assembler from Zero (Linux Edition) Course (Week 5: Chapter 5: Gates: switches that decide (Part 1 of 2))
 This lesson will teach build a NOT and a NAND gate from transistors, read the table of a gate, build AND, OR and XOR from nothing but NAND, and explain how a circuit chooses between two inputs.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK005/WEEK005.md) to read the lesson and see the code.
 
-## Lesson 1452: Assembler from Zero (Linux Edition) Course (Week 6: Chapter 5: Gates: switches that decide (Part 2 of 2))
+## Lesson 1520: Assembler from Zero (Linux Edition) Course (Week 6: Chapter 5: Gates: switches that decide (Part 2 of 2))
 This lesson will teach build a NOT and a NAND gate from transistors, read the table of a gate, build AND, OR and XOR from nothing but NAND, and explain how a circuit chooses between two inputs.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK006/WEEK006.md) to read the lesson and see the code.
 
-## Lesson 1453: Assembler from Zero (Linux Edition) Course (Week 7: Chapter 6: A machine that adds)
+## Lesson 1521: Assembler from Zero (Linux Edition) Course (Week 7: Chapter 6: A machine that adds)
 This lesson will teach add two binary numbers on paper, build a circuit that adds, explain what a carry is, and what happens when a number gets too large, and say what the ALU of a processor does.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK007/WEEK007.md) to read the lesson and see the code.
 
-## Lesson 1454: Assembler from Zero (Linux Edition) Course (Week 8: Chapter 7: A machine that remembers)
+## Lesson 1522: Assembler from Zero (Linux Edition) Course (Week 8: Chapter 7: A machine that remembers)
 This lesson will teach explain how two gates can hold a bit, explain what the clock of a processor does, and say what a register is made of.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK008/WEEK008.md) to read the lesson and see the code.
 
-## Lesson 1455: Assembler from Zero (Linux Edition) Course (Week 9: Chapter 8: Memory, byte by byte)
+## Lesson 1523: Assembler from Zero (Linux Edition) Course (Week 9: Chapter 8: Memory, byte by byte)
 This lesson will teach explain how main memory keeps a bit, explain how an address finds its byte, say in which order the bytes of a number lie in memory, and say why memory does not know what its bytes mean.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK009/WEEK009.md) to read the lesson and see the code.
 
-## Lesson 1456: Assembler from Zero (Linux Edition) Course (Week 10: Chapter 9: The processor, step by step (Part 1 of 2))
+## Lesson 1524: Assembler from Zero (Linux Edition) Course (Week 10: Chapter 9: The processor, step by step (Part 1 of 2))
 This lesson will teach name the parts of a processor and say what each one does, follow three real instructions byte by byte, name the sixteen registers, and explain what `rip`, `rsp` and the flags are for.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK010/WEEK010.md) to read the lesson and see the code.
 
-## Lesson 1457: Assembler from Zero (Linux Edition) Course (Week 11: Chapter 9: The processor, step by step (Part 2 of 2))
+## Lesson 1525: Assembler from Zero (Linux Edition) Course (Week 11: Chapter 9: The processor, step by step (Part 2 of 2))
 This lesson will teach name the parts of a processor and say what each one does, follow three real instructions byte by byte, name the sixteen registers, and explain what `rip`, `rsp` and the flags are for.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK011/WEEK011.md) to read the lesson and see the code.
 
-## Lesson 1458: Assembler from Zero (Linux Edition) Course (Week 12: Chapter 10: Why memory is slow and processors are fast)
+## Lesson 1526: Assembler from Zero (Linux Edition) Course (Week 12: Chapter 10: Why memory is slow and processors are fast)
 This lesson will teach explain why memory is slow and what a cache does, say what a cache line is, explain how a processor works on many instructions at once, and measure the speed of memory yourself.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK012/WEEK012.md) to read the lesson and see the code.
 
-## Lesson 1459: Assembler from Zero (Linux Edition) Course (Week 13: Chapter 11: Linux, memory and your program (Part 1 of 2))
+## Lesson 1527: Assembler from Zero (Linux Edition) Course (Week 13: Chapter 11: Linux, memory and your program (Part 1 of 2))
 This lesson will teach say what an operating system does and how a program asks it for something, turn an address of your program into a real place in memory, say what lies in the sections, on the stack and on the heap, and follow `push`, `pop`, `call` and `ret` in memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK013/WEEK013.md) to read the lesson and see the code.
 
-## Lesson 1460: Assembler from Zero (Linux Edition) Course (Week 14: Chapter 11: Linux, memory and your program (Part 2 of 2))
+## Lesson 1528: Assembler from Zero (Linux Edition) Course (Week 14: Chapter 11: Linux, memory and your program (Part 2 of 2))
 This lesson will teach say what an operating system does and how a program asks it for something, turn an address of your program into a real place in memory, say what lies in the sections, on the stack and on the heap, and follow `push`, `pop`, `call` and `ret` in memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK014/WEEK014.md) to read the lesson and see the code.
 
-## Lesson 1461: Assembler from Zero (Linux Edition) Course (Week 15: Chapter 12: Your first program (Part 1 of 2))
+## Lesson 1529: Assembler from Zero (Linux Edition) Course (Week 15: Chapter 12: Your first program (Part 1 of 2))
 This lesson will teach write a program, build it and run it, explain what `mov` and `ret` do, say which number stands in a box after every line, run a program one instruction at a time in the debugger, and read the messages of NASM and repair a broken program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK015/WEEK015.md) to read the lesson and see the code.
 
-## Lesson 1462: Assembler from Zero (Linux Edition) Course (Week 16: Chapter 12: Your first program (Part 2 of 2))
+## Lesson 1530: Assembler from Zero (Linux Edition) Course (Week 16: Chapter 12: Your first program (Part 2 of 2))
 This lesson will teach write a program, build it and run it, explain what `mov` and `ret` do, say which number stands in a box after every line, run a program one instruction at a time in the debugger, and read the messages of NASM and repair a broken program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK016/WEEK016.md) to read the lesson and see the code.
 
-## Lesson 1463: Assembler from Zero (Linux Edition) Course (Week 17: Chapter 13: Every register and all of its names)
+## Lesson 1531: Assembler from Zero (Linux Edition) Course (Week 17: Chapter 13: Every register and all of its names)
 This lesson will teach name all sixteen registers in every size, say which bits `rax`, `eax`, `ax`, `al` and `ah` mean, say what happens to the rest of a register when you write a part of it, and choose the right size for a number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK017/WEEK017.md) to read the lesson and see the code.
 
-## Lesson 1464: Assembler from Zero (Linux Edition) Course (Week 18: Chapter 14: How an instruction becomes bytes)
+## Lesson 1532: Assembler from Zero (Linux Edition) Course (Week 18: Chapter 14: How an instruction becomes bytes)
 This lesson will teach take the bytes of an instruction apart, read a ModRM byte and a REX byte, write a small program without NASM’s help, and explain why some instructions are shorter than others.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK018/WEEK018.md) to read the lesson and see the code.
 
-## Lesson 1465: Assembler from Zero (Linux Edition) Course (Week 19: Chapter 15: Adding and subtracting)
+## Lesson 1533: Assembler from Zero (Linux Edition) Course (Week 19: Chapter 15: Adding and subtracting)
 This lesson will teach add and subtract with registers and numbers, use `inc`, `dec` and `neg`, trace a program that calculates, and say what happens when a number leaves its box.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK019/WEEK019.md) to read the lesson and see the code.
 
-## Lesson 1466: Assembler from Zero (Linux Edition) Course (Week 20: Chapter 16: Numbers below zero)
+## Lesson 1534: Assembler from Zero (Linux Edition) Course (Week 20: Chapter 16: Numbers below zero)
 This lesson will teach explain how a computer stores numbers below zero, turn a number into its negative on paper, say which numbers fit into 8, 16, 32 and 64 bits with a sign, and use `neg`, `movsx` and `movzx`.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK020/WEEK020.md) to read the lesson and see the code.
 
-## Lesson 1467: Assembler from Zero (Linux Edition) Course (Week 21: Chapter 17: Flags: what the processor remembers about a result (Part 1 of 2))
+## Lesson 1535: Assembler from Zero (Linux Edition) Course (Week 21: Chapter 17: Flags: what the processor remembers about a result (Part 1 of 2))
 This lesson will teach name the four most important flags, say how each one is made from the gates, say which flags an addition or a subtraction sets, and explain the difference between carry and overflow.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK021/WEEK021.md) to read the lesson and see the code.
 
-## Lesson 1468: Assembler from Zero (Linux Edition) Course (Week 22: Chapter 17: Flags: what the processor remembers about a result (Part 2 of 2))
+## Lesson 1536: Assembler from Zero (Linux Edition) Course (Week 22: Chapter 17: Flags: what the processor remembers about a result (Part 2 of 2))
 This lesson will teach name the four most important flags, say how each one is made from the gates, say which flags an addition or a subtraction sets, and explain the difference between carry and overflow.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK022/WEEK022.md) to read the lesson and see the code.
 
-## Lesson 1469: Assembler from Zero (Linux Edition) Course (Week 23: Chapter 18: Looking inside with the debugger)
+## Lesson 1537: Assembler from Zero (Linux Edition) Course (Week 23: Chapter 18: Looking inside with the debugger)
 This lesson will teach start a program in the debugger, run it one instruction at a time, look at registers, flags, memory and the stack, and find the place where a program crashed.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK023/WEEK023.md) to read the lesson and see the code.
 
-## Lesson 1470: Assembler from Zero (Linux Edition) Course (Week 24: Chapter 19: Reading and writing memory (Part 1 of 2))
+## Lesson 1538: Assembler from Zero (Linux Edition) Course (Week 24: Chapter 19: Reading and writing memory (Part 1 of 2))
 This lesson will teach put numbers into memory with a name, read them, change them and write them back, say what the square brackets do, and choose between a register and memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK024/WEEK024.md) to read the lesson and see the code.
 
-## Lesson 1471: Assembler from Zero (Linux Edition) Course (Week 25: Chapter 19: Reading and writing memory (Part 2 of 2))
+## Lesson 1539: Assembler from Zero (Linux Edition) Course (Week 25: Chapter 19: Reading and writing memory (Part 2 of 2))
 This lesson will teach put numbers into memory with a name, read them, change them and write them back, say what the square brackets do, and choose between a register and memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK025/WEEK025.md) to read the lesson and see the code.
 
-## Lesson 1472: Assembler from Zero (Linux Edition) Course (Week 26: Chapter 20: Multiplying and dividing (Part 1 of 2))
+## Lesson 1540: Assembler from Zero (Linux Edition) Course (Week 26: Chapter 20: Multiplying and dividing (Part 1 of 2))
 This lesson will teach multiply with `imul`, divide with `div` and use what is left over, explain why `edx` must be prepared, and say why a division by zero ends your program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK026/WEEK026.md) to read the lesson and see the code.
 
-## Lesson 1473: Assembler from Zero (Linux Edition) Course (Week 27: Chapter 20: Multiplying and dividing (Part 2 of 2))
+## Lesson 1541: Assembler from Zero (Linux Edition) Course (Week 27: Chapter 20: Multiplying and dividing (Part 2 of 2))
 This lesson will teach multiply with `imul`, divide with `div` and use what is left over, explain why `edx` must be prepared, and say why a division by zero ends your program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK027/WEEK027.md) to read the lesson and see the code.
 
-## Lesson 1474: Assembler from Zero (Linux Edition) Course (Week 28: Chapter 21: Bits: and, or, xor, not and shifts (Part 1 of 2))
+## Lesson 1542: Assembler from Zero (Linux Edition) Course (Week 28: Chapter 21: Bits: and, or, xor, not and shifts (Part 1 of 2))
 This lesson will teach take single bits out of a number and put them in, use masks, multiply and divide with shifts, and store several small things in one number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK028/WEEK028.md) to read the lesson and see the code.
 
-## Lesson 1475: Assembler from Zero (Linux Edition) Course (Week 29: Chapter 21: Bits: and, or, xor, not and shifts (Part 2 of 2))
+## Lesson 1543: Assembler from Zero (Linux Edition) Course (Week 29: Chapter 21: Bits: and, or, xor, not and shifts (Part 2 of 2))
 This lesson will teach take single bits out of a number and put them in, use masks, multiply and divide with shifts, and store several small things in one number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK029/WEEK029.md) to read the lesson and see the code.
 
-## Lesson 1476: Assembler from Zero (Linux Edition) Course (Week 30: Chapter 22: Comparing and jumping (Part 1 of 2))
+## Lesson 1544: Assembler from Zero (Linux Edition) Course (Week 30: Chapter 22: Comparing and jumping (Part 1 of 2))
 This lesson will teach jump to another line, always or only sometimes, compare numbers with a sign and without one, write “if”, “else”, “and” and “or”, and keep a number between two limits.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK030/WEEK030.md) to read the lesson and see the code.
 
-## Lesson 1477: Assembler from Zero (Linux Edition) Course (Week 31: Chapter 22: Comparing and jumping (Part 2 of 2))
+## Lesson 1545: Assembler from Zero (Linux Edition) Course (Week 31: Chapter 22: Comparing and jumping (Part 2 of 2))
 This lesson will teach jump to another line, always or only sometimes, compare numbers with a sign and without one, write “if”, “else”, “and” and “or”, and keep a number between two limits.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK031/WEEK031.md) to read the lesson and see the code.
 
-## Lesson 1478: Assembler from Zero (Linux Edition) Course (Week 32: Chapter 23: Loops)
+## Lesson 1546: Assembler from Zero (Linux Edition) Course (Week 32: Chapter 23: Loops)
 This lesson will teach repeat a part of a program, say which four things every loop needs, count up, count down, and stop at something you don’t know before, and put one loop into another and draw a room.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK032/WEEK032.md) to read the lesson and see the code.
 
-## Lesson 1479: Assembler from Zero (Linux Edition) Course (Week 33: Chapter 24: The stack, byte by byte (Part 1 of 2))
+## Lesson 1547: Assembler from Zero (Linux Edition) Course (Week 33: Chapter 24: The stack, byte by byte (Part 1 of 2))
 This lesson will teach say exactly what `push` and `pop` do, byte by byte, use the stack to keep numbers safe and to turn an order around, make room on the stack for your own data, and explain what a stack overflow is.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK033/WEEK033.md) to read the lesson and see the code.
 
-## Lesson 1480: Assembler from Zero (Linux Edition) Course (Week 34: Chapter 24: The stack, byte by byte (Part 2 of 2))
+## Lesson 1548: Assembler from Zero (Linux Edition) Course (Week 34: Chapter 24: The stack, byte by byte (Part 2 of 2))
 This lesson will teach say exactly what `push` and `pop` do, byte by byte, use the stack to keep numbers safe and to turn an order around, make room on the stack for your own data, and explain what a stack overflow is.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK034/WEEK034.md) to read the lesson and see the code.
 
-## Lesson 1481: Assembler from Zero (Linux Edition) Course (Week 35: Chapter 25: Functions: call and ret)
+## Lesson 1549: Assembler from Zero (Linux Edition) Course (Week 35: Chapter 25: Functions: call and ret)
 This lesson will teach write a function and call it, follow the return address on the stack, give numbers to a function and get one back, and read every program of this book from the first line to the last.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK035/WEEK035.md) to read the lesson and see the code.
 
-## Lesson 1482: Assembler from Zero (Linux Edition) Course (Week 36: Chapter 26: Frames: where a function keeps its things (Part 1 of 2))
+## Lesson 1550: Assembler from Zero (Linux Edition) Course (Week 36: Chapter 26: Frames: where a function keeps its things (Part 1 of 2))
 This lesson will teach give a function room for its own numbers, use `rbp` as a fixed point, explain how one function can change the numbers of another one, and see how a list can destroy what lies next to it.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK036/WEEK036.md) to read the lesson and see the code.
 
-## Lesson 1483: Assembler from Zero (Linux Edition) Course (Week 37: Chapter 26: Frames: where a function keeps its things (Part 2 of 2))
+## Lesson 1551: Assembler from Zero (Linux Edition) Course (Week 37: Chapter 26: Frames: where a function keeps its things (Part 2 of 2))
 This lesson will teach give a function room for its own numbers, use `rbp` as a fixed point, explain how one function can change the numbers of another one, and see how a list can destroy what lies next to it.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK037/WEEK037.md) to read the lesson and see the code.
 
-## Lesson 1484: Assembler from Zero (Linux Edition) Course (Week 38: Chapter 27: The rules for calling Linux (Part 1 of 2))
+## Lesson 1552: Assembler from Zero (Linux Edition) Course (Week 38: Chapter 27: The rules for calling Linux (Part 1 of 2))
 This lesson will teach name the registers for the parameters, in the right order, say which registers a function may change, and which not, explain every number behind `sub rsp`, and call any function of the C library.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK038/WEEK038.md) to read the lesson and see the code.
 
-## Lesson 1485: Assembler from Zero (Linux Edition) Course (Week 39: Chapter 27: The rules for calling Linux (Part 2 of 2))
+## Lesson 1553: Assembler from Zero (Linux Edition) Course (Week 39: Chapter 27: The rules for calling Linux (Part 2 of 2))
 This lesson will teach name the registers for the parameters, in the right order, say which registers a function may change, and which not, explain every number behind `sub rsp`, and call any function of the C library.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK039/WEEK039.md) to read the lesson and see the code.
 
-## Lesson 1486: Assembler from Zero (Linux Edition) Course (Week 40: Chapter 28: Text on the screen)
+## Lesson 1554: Assembler from Zero (Linux Edition) Course (Week 40: Chapter 28: Text on the screen)
 This lesson will teach use the holes in the text of `printf`, write text without any library, straight to the system, find the length of a text, and write in color and draw with letters.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK040/WEEK040.md) to read the lesson and see the code.
 
-## Lesson 1487: Assembler from Zero (Linux Edition) Course (Week 41: Chapter 29: Input from the keyboard)
+## Lesson 1555: Assembler from Zero (Linux Edition) Course (Week 41: Chapter 29: Input from the keyboard)
 This lesson will teach tell the way of a key from your finger to your program, read numbers with `scanf`, and check if it worked, read a line of text without ever writing too much, and turn digits into a number by hand.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK041/WEEK041.md) to read the lesson and see the code.
 
-## Lesson 1488: Assembler from Zero (Linux Edition) Course (Week 42: Chapter 30: Functions that call themselves)
+## Lesson 1556: Assembler from Zero (Linux Edition) Course (Week 42: Chapter 30: Functions that call themselves)
 This lesson will teach explain how a function can call itself, find the smallest case and the smaller task, follow the way down and the way up on the stack, and say when recursion is a good idea, and when a loop is better.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK042/WEEK042.md) to read the lesson and see the code.
 
-## Lesson 1489: Assembler from Zero (Linux Edition) Course (Week 43: Chapter 31: Project: guess the number)
+## Lesson 1557: Assembler from Zero (Linux Edition) Course (Week 43: Chapter 31: Project: guess the number)
 This lesson will teach plan a program before you write it, make numbers that look like chance, build a game in small steps that always run, and find a number between 1 and 100 with seven questions.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK043/WEEK043.md) to read the lesson and see the code.
 
-## Lesson 1490: Assembler from Zero (Linux Edition) Course (Week 44: Chapter 32: Finding mistakes like a professional)
+## Lesson 1558: Assembler from Zero (Linux Edition) Course (Week 44: Chapter 32: Finding mistakes like a professional)
 This lesson will teach find a mistake with seven steps, and not by luck, stop a program exactly in the round that interests you, catch the instruction that changes a register, and write a program that tests your program.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK044/WEEK044.md) to read the lesson and see the code.
 
-## Lesson 1491: Assembler from Zero (Linux Edition) Course (Week 45: Chapter 33: Project: a text adventure (Part 1 of 2))
+## Lesson 1559: Assembler from Zero (Linux Edition) Course (Week 45: Chapter 33: Project: a text adventure (Part 1 of 2))
 This lesson will teach build a program with seven functions, store a whole world in tables, explain why a good engine knows nothing about the world, and make the world larger without touching the code.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK045/WEEK045.md) to read the lesson and see the code.
 
-## Lesson 1492: Assembler from Zero (Linux Edition) Course (Week 46: Chapter 33: Project: a text adventure (Part 2 of 2))
+## Lesson 1560: Assembler from Zero (Linux Edition) Course (Week 46: Chapter 33: Project: a text adventure (Part 2 of 2))
 This lesson will teach build a program with seven functions, store a whole world in tables, explain why a good engine knows nothing about the world, and make the world larger without touching the code.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK046/WEEK046.md) to read the lesson and see the code.
 
-## Lesson 1493: Assembler from Zero (Linux Edition) Course (Week 47: Chapter 34: Lists of numbers)
+## Lesson 1561: Assembler from Zero (Linux Edition) Course (Week 47: Chapter 34: Lists of numbers)
 This lesson will teach store many numbers in one list, and find each one with a calculation, choose the right step for bytes, words, dwords and qwords, walk through a list, search in it and insert something, and put a map with rows and columns into memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK047/WEEK047.md) to read the lesson and see the code.
 
-## Lesson 1494: Assembler from Zero (Linux Edition) Course (Week 48: Chapter 35: Text: ASCII, UTF-8 and UTF-16)
+## Lesson 1562: Assembler from Zero (Linux Edition) Course (Week 48: Chapter 35: Text: ASCII, UTF-8 and UTF-16)
 This lesson will teach explain ASCII, UTF-8 and UTF-16 bit by bit, change, compare and search texts, turn a number into text with your own function, and say how long a text is, and why there are two answers.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK048/WEEK048.md) to read the lesson and see the code.
 
-## Lesson 1495: Assembler from Zero (Linux Edition) Course (Week 49: Chapter 36: Structs: things with several parts)
+## Lesson 1563: Assembler from Zero (Linux Edition) Course (Week 49: Chapter 36: Structs: things with several parts)
 This lesson will teach put different data of one thing together, give names to distances, and let NASM count them, explain why a struct sometimes has empty bytes, and let every enemy have its own behavior.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK049/WEEK049.md) to read the lesson and see the code.
 
-## Lesson 1496: Assembler from Zero (Linux Edition) Course (Week 50: Chapter 37: Pages: asking Linux for memory)
+## Lesson 1564: Assembler from Zero (Linux Edition) Course (Week 50: Chapter 37: Pages: asking Linux for memory)
 This lesson will teach explain what an address really is, down to the memory chip, cut an address into its five parts, ask the system for memory and give it back, and write a function into memory while the program runs, and call it.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK050/WEEK050.md) to read the lesson and see the code.
 
-## Lesson 1497: Assembler from Zero (Linux Edition) Course (Week 51: Chapter 38: The heap)
+## Lesson 1565: Assembler from Zero (Linux Edition) Course (Week 51: Chapter 38: The heap)
 This lesson will teach ask for a room of any size while the program runs, say who owns a room, and when it must be given back, build a list that grows by itself, and recognize the four classic mistakes with memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK051/WEEK051.md) to read the lesson and see the code.
 
-## Lesson 1498: Assembler from Zero (Linux Edition) Course (Week 52: Chapter 39: Build your own heap (Part 1 of 2))
+## Lesson 1566: Assembler from Zero (Linux Edition) Course (Week 52: Chapter 39: Build your own heap (Part 1 of 2))
 This lesson will teach write a tiny heap in a dozen instructions, explain what lies in front of every room, cut free pieces and glue them together again, and say why games like to throw everything away at once.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK052/WEEK052.md) to read the lesson and see the code.
 
-## Lesson 1499: Assembler from Zero (Linux Edition) Course (Week 53: Chapter 39: Build your own heap (Part 2 of 2))
+## Lesson 1567: Assembler from Zero (Linux Edition) Course (Week 53: Chapter 39: Build your own heap (Part 2 of 2))
 This lesson will teach write a tiny heap in a dozen instructions, explain what lies in front of every room, cut free pieces and glue them together again, and say why games like to throw everything away at once.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK053/WEEK053.md) to read the lesson and see the code.
 
-## Lesson 1500: Assembler from Zero (Linux Edition) Course (Week 54: Chapter 40: Reading and writing files)
+## Lesson 1568: Assembler from Zero (Linux Edition) Course (Week 54: Chapter 40: Reading and writing files)
 This lesson will teach write data into a file and read it again, look into any file byte by byte, with your own tool, load a whole file, whatever its size is, and keep a high score, and load a level.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK054/WEEK054.md) to read the lesson and see the code.
 
-## Lesson 1501: Assembler from Zero (Linux Edition) Course (Week 55: Chapter 41: Linked lists, trees and hash tables (Part 1 of 2))
+## Lesson 1569: Assembler from Zero (Linux Edition) Course (Week 55: Chapter 41: Linked lists, trees and hash tables (Part 1 of 2))
 This lesson will teach build a chain in which nothing has to be moved, build a tree that is always sorted, turn a word into a place, and find it with one look, and choose the right form for your data.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK055/WEEK055.md) to read the lesson and see the code.
 
-## Lesson 1502: Assembler from Zero (Linux Edition) Course (Week 56: Chapter 41: Linked lists, trees and hash tables (Part 2 of 2))
+## Lesson 1570: Assembler from Zero (Linux Edition) Course (Week 56: Chapter 41: Linked lists, trees and hash tables (Part 2 of 2))
 This lesson will teach build a chain in which nothing has to be moved, build a tree that is always sorted, turn a word into a place, and find it with one look, and choose the right form for your data.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK056/WEEK056.md) to read the lesson and see the code.
 
-## Lesson 1503: Assembler from Zero (Linux Edition) Course (Week 57: Chapter 42: Sorting, searching and speed (Part 1 of 2))
+## Lesson 1571: Assembler from Zero (Linux Edition) Course (Week 57: Chapter 42: Sorting, searching and speed (Part 1 of 2))
 This lesson will teach sort a list in two very different ways, count the steps of a program and say how it grows, find a number among a million with twenty questions, and choose the right way for a game.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK057/WEEK057.md) to read the lesson and see the code.
 
-## Lesson 1504: Assembler from Zero (Linux Edition) Course (Week 58: Chapter 42: Sorting, searching and speed (Part 2 of 2))
+## Lesson 1572: Assembler from Zero (Linux Edition) Course (Week 58: Chapter 42: Sorting, searching and speed (Part 2 of 2))
 This lesson will teach sort a list in two very different ways, count the steps of a program and say how it grows, find a number among a million with twenty questions, and choose the right way for a game.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK058/WEEK058.md) to read the lesson and see the code.
 
-## Lesson 1505: Assembler from Zero (Linux Edition) Course (Week 59: Chapter 43: Numbers with a point, bit by bit (Part 1 of 2))
+## Lesson 1573: Assembler from Zero (Linux Edition) Course (Week 59: Chapter 43: Numbers with a point, bit by bit (Part 1 of 2))
 This lesson will teach cut a number with a point into sign, exponent and fraction, calculate with the xmm registers, say why ten times 0.1 is not 1, and convert between whole numbers and floats without surprises.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK059/WEEK059.md) to read the lesson and see the code.
 
-## Lesson 1506: Assembler from Zero (Linux Edition) Course (Week 60: Chapter 43: Numbers with a point, bit by bit (Part 2 of 2))
+## Lesson 1574: Assembler from Zero (Linux Edition) Course (Week 60: Chapter 43: Numbers with a point, bit by bit (Part 2 of 2))
 This lesson will teach cut a number with a point into sign, exponent and fraction, calculate with the xmm registers, say why ten times 0.1 is not 1, and convert between whole numbers and floats without surprises.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK060/WEEK060.md) to read the lesson and see the code.
 
-## Lesson 1507: Assembler from Zero (Linux Edition) Course (Week 61: Chapter 44: Many numbers at once: SSE (Part 1 of 2))
+## Lesson 1575: Assembler from Zero (Linux Edition) Course (Week 61: Chapter 44: Many numbers at once: SSE (Part 1 of 2))
 This lesson will teach add four numbers with one instruction, put data in memory so that the processor likes it, make a picture brighter without a single jump, and measure how much faster your program became.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK061/WEEK061.md) to read the lesson and see the code.
 
-## Lesson 1508: Assembler from Zero (Linux Edition) Course (Week 62: Chapter 44: Many numbers at once: SSE (Part 2 of 2))
+## Lesson 1576: Assembler from Zero (Linux Edition) Course (Week 62: Chapter 44: Many numbers at once: SSE (Part 2 of 2))
 This lesson will teach add four numbers with one instruction, put data in memory so that the processor likes it, make a picture brighter without a single jump, and measure how much faster your program became.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK062/WEEK062.md) to read the lesson and see the code.
 
-## Lesson 1509: Assembler from Zero (Linux Edition) Course (Week 63: Chapter 45: Several things at once: threads (Part 1 of 2))
+## Lesson 1577: Assembler from Zero (Linux Edition) Course (Week 63: Chapter 45: Several things at once: threads (Part 1 of 2))
 This lesson will teach start a second worker inside your program, see with your own eyes how steps get lost, protect data with one single instruction, and load a level while the game goes on.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK063/WEEK063.md) to read the lesson and see the code.
 
-## Lesson 1510: Assembler from Zero (Linux Edition) Course (Week 64: Chapter 45: Several things at once: threads (Part 2 of 2))
+## Lesson 1578: Assembler from Zero (Linux Edition) Course (Week 64: Chapter 45: Several things at once: threads (Part 2 of 2))
 This lesson will teach start a second worker inside your program, see with your own eyes how steps get lost, protect data with one single instruction, and load a level while the game goes on.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK064/WEEK064.md) to read the lesson and see the code.
 
-## Lesson 1511: Assembler from Zero (Linux Edition) Course (Week 65: Chapter 46: Inside a program file)
+## Lesson 1579: Assembler from Zero (Linux Edition) Course (Week 65: Chapter 46: Inside a program file)
 This lesson will teach read the first bytes of a program, say what the linker does, byte by byte, list the sections of your own program from inside, and follow the way from the file to the first instruction.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK065/WEEK065.md) to read the lesson and see the code.
 
-## Lesson 1512: Assembler from Zero (Linux Edition) Course (Week 66: Chapter 47: A window with raylib (Part 1 of 2))
+## Lesson 1580: Assembler from Zero (Linux Edition) Course (Week 66: Chapter 47: A window with raylib (Part 1 of 2))
 This lesson will teach open a window of your own, say what happens sixty times per second, mix any color out of three bytes, and draw a picture from a list in memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK066/WEEK066.md) to read the lesson and see the code.
 
-## Lesson 1513: Assembler from Zero (Linux Edition) Course (Week 67: Chapter 47: A window with raylib (Part 2 of 2))
+## Lesson 1581: Assembler from Zero (Linux Edition) Course (Week 67: Chapter 47: A window with raylib (Part 2 of 2))
 This lesson will teach open a window of your own, say what happens sixty times per second, mix any color out of three bytes, and draw a picture from a list in memory.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK067/WEEK067.md) to read the lesson and see the code.
 
-## Lesson 1514: Assembler from Zero (Linux Edition) Course (Week 68: Chapter 48: Time, keys and movement)
+## Lesson 1582: Assembler from Zero (Linux Edition) Course (Week 68: Chapter 48: Time, keys and movement)
 This lesson will teach move things with a speed in pixels per second, ask for keys in two different ways, use a timer for everything that needs a pause, and build a jump out of two additions.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK068/WEEK068.md) to read the lesson and see the code.
 
-## Lesson 1515: Assembler from Zero (Linux Edition) Course (Week 69: Chapter 49: Project: a 2D game (Part 1 of 2))
+## Lesson 1583: Assembler from Zero (Linux Edition) Course (Week 69: Chapter 49: Project: a 2D game (Part 1 of 2))
 This lesson will teach build a complete game out of small functions, make a map from letters, stop the player at walls, and let them slide along, and let guards walk, and end the game in the right way.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK069/WEEK069.md) to read the lesson and see the code.
 
-## Lesson 1516: Assembler from Zero (Linux Edition) Course (Week 70: Chapter 49: Project: a 2D game (Part 2 of 2))
+## Lesson 1584: Assembler from Zero (Linux Edition) Course (Week 70: Chapter 49: Project: a 2D game (Part 2 of 2))
 This lesson will teach build a complete game out of small functions, make a map from letters, stop the player at walls, and let them slide along, and let guards walk, and end the game in the right way.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK070/WEEK070.md) to read the lesson and see the code.
 
-## Lesson 1517: Assembler from Zero (Linux Edition) Course (Week 71: Chapter 50: The plan of the engine)
+## Lesson 1585: Assembler from Zero (Linux Edition) Course (Week 71: Chapter 50: The plan of the engine)
 This lesson will teach see the whole plan of a 3D engine on one page, split a program into several files that work together, write a script that builds everything with one command, and open a window with the first part of your engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK071/WEEK071.md) to read the lesson and see the code.
 
-## Lesson 1518: Assembler from Zero (Linux Edition) Course (Week 72: Chapter 51: Angles, sine and cosine from zero (Part 1 of 2))
+## Lesson 1586: Assembler from Zero (Linux Edition) Course (Week 72: Chapter 51: Angles, sine and cosine from zero (Part 1 of 2))
 This lesson will teach say every direction with one number, explain sine and cosine with a circle, calculate a sine with nothing but plus and times, and find the angle from an enemy to the player.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK072/WEEK072.md) to read the lesson and see the code.
 
-## Lesson 1519: Assembler from Zero (Linux Edition) Course (Week 73: Chapter 51: Angles, sine and cosine from zero (Part 2 of 2))
+## Lesson 1587: Assembler from Zero (Linux Edition) Course (Week 73: Chapter 51: Angles, sine and cosine from zero (Part 2 of 2))
 This lesson will teach say every direction with one number, explain sine and cosine with a circle, calculate a sine with nothing but plus and times, and find the angle from an enemy to the player.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK073/WEEK073.md) to read the lesson and see the code.
 
-## Lesson 1520: Assembler from Zero (Linux Edition) Course (Week 74: Chapter 52: Vectors: arrows made of numbers)
+## Lesson 1588: Assembler from Zero (Linux Edition) Course (Week 74: Chapter 52: Vectors: arrows made of numbers)
 This lesson will teach say what a vector is, and calculate with it, measure how long an arrow is, find out whether an enemy looks at you, and tell left from right with one multiplication more.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK074/WEEK074.md) to read the lesson and see the code.
 
-## Lesson 1521: Assembler from Zero (Linux Edition) Course (Week 75: Chapter 53: How 3D becomes a flat picture (Part 1 of 2))
+## Lesson 1589: Assembler from Zero (Linux Edition) Course (Week 75: Chapter 53: How 3D becomes a flat picture (Part 1 of 2))
 This lesson will teach explain why far things look small, with one division, turn a place on the map into a point on the screen, draw a cube and walk around it, and say what the graphics card gets from you.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK075/WEEK075.md) to read the lesson and see the code.
 
-## Lesson 1522: Assembler from Zero (Linux Edition) Course (Week 76: Chapter 53: How 3D becomes a flat picture (Part 2 of 2))
+## Lesson 1590: Assembler from Zero (Linux Edition) Course (Week 76: Chapter 53: How 3D becomes a flat picture (Part 2 of 2))
 This lesson will teach explain why far things look small, with one division, turn a place on the map into a point on the screen, draw a cube and walk around it, and say what the graphics card gets from you.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK076/WEEK076.md) to read the lesson and see the code.
 
-## Lesson 1523: Assembler from Zero (Linux Edition) Course (Week 77: Chapter 54: The WAD file and its lumps)
+## Lesson 1591: Assembler from Zero (Linux Edition) Course (Week 77: Chapter 54: The WAD file and its lumps)
 This lesson will teach say how a WAD file is built, byte by byte, read the directory of a WAD, turn a name into a single number, and compare it at once, and refuse files that lie to you.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK077/WEEK077.md) to read the lesson and see the code.
 
-## Lesson 1524: Assembler from Zero (Linux Edition) Course (Week 78: Chapter 55: The map: points, lines, sides and sectors (Part 1 of 2))
+## Lesson 1592: Assembler from Zero (Linux Edition) Course (Week 78: Chapter 55: The map: points, lines, sides and sectors (Part 1 of 2))
 This lesson will teach say what vertexes, linedefs, sidedefs, sectors and things are, read all five lists with one single function, draw a map from above, and let the map stand up.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK078/WEEK078.md) to read the lesson and see the code.
 
-## Lesson 1525: Assembler from Zero (Linux Edition) Course (Week 79: Chapter 55: The map: points, lines, sides and sectors (Part 2 of 2))
+## Lesson 1593: Assembler from Zero (Linux Edition) Course (Week 79: Chapter 55: The map: points, lines, sides and sectors (Part 2 of 2))
 This lesson will teach say what vertexes, linedefs, sidedefs, sectors and things are, read all five lists with one single function, draw a map from above, and let the map stand up.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK079/WEEK079.md) to read the lesson and see the code.
 
-## Lesson 1526: Assembler from Zero (Linux Edition) Course (Week 80: Chapter 56: Colors, patches and textures)
+## Lesson 1594: Assembler from Zero (Linux Edition) Course (Week 80: Chapter 56: Colors, patches and textures)
 This lesson will teach explain how 256 colors can be enough, paint a picture from columns and posts, put a wall picture together from patches, and send a picture to the graphics card.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK080/WEEK080.md) to read the lesson and see the code.
 
-## Lesson 1527: Assembler from Zero (Linux Edition) Course (Week 81: Chapter 57: Walls (Part 1 of 2))
+## Lesson 1595: Assembler from Zero (Linux Edition) Course (Week 81: Chapter 57: Walls (Part 1 of 2))
 This lesson will teach say what the graphics card wants to know about a corner, lay a picture on a wall, once or a hundred times, cut a line of the map into its three pieces, and open a door by changing one single number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK081/WEEK081.md) to read the lesson and see the code.
 
-## Lesson 1528: Assembler from Zero (Linux Edition) Course (Week 82: Chapter 57: Walls (Part 2 of 2))
+## Lesson 1596: Assembler from Zero (Linux Edition) Course (Week 82: Chapter 57: Walls (Part 2 of 2))
 This lesson will teach say what the graphics card wants to know about a corner, lay a picture on a wall, once or a hundred times, cut a line of the map into its three pieces, and open a door by changing one single number.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK082/WEEK082.md) to read the lesson and see the code.
 
-## Lesson 1529: Assembler from Zero (Linux Edition) Course (Week 83: Chapter 58: Floors and ceilings (Part 1 of 2))
+## Lesson 1597: Assembler from Zero (Linux Edition) Course (Week 83: Chapter 58: Floors and ceilings (Part 1 of 2))
 This lesson will teach say what convex means, and why the card needs it, read a tree of cuts, cut a shape along a line, and ask in which room you are, and get the answer in a few steps.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK083/WEEK083.md) to read the lesson and see the code.
 
-## Lesson 1530: Assembler from Zero (Linux Edition) Course (Week 84: Chapter 58: Floors and ceilings (Part 2 of 2))
+## Lesson 1598: Assembler from Zero (Linux Edition) Course (Week 84: Chapter 58: Floors and ceilings (Part 2 of 2))
 This lesson will teach say what convex means, and why the card needs it, read a tree of cuts, cut a shape along a line, and ask in which room you are, and get the answer in a few steps.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK084/WEEK084.md) to read the lesson and see the code.
 
-## Lesson 1531: Assembler from Zero (Linux Edition) Course (Week 85: Chapter 59: Light and shaders)
+## Lesson 1599: Assembler from Zero (Linux Edition) Course (Week 85: Chapter 59: Light and shaders)
 This lesson will teach say what a graphics card is, and why it is so quick, write a small program for it, make far things dark and near ones bright, and build fog, night vision and flickering lamps.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK085/WEEK085.md) to read the lesson and see the code.
 
-## Lesson 1532: Assembler from Zero (Linux Edition) Course (Week 86: Chapter 60: Looking and walking)
+## Lesson 1600: Assembler from Zero (Linux Edition) Course (Week 86: Chapter 60: Looking and walking)
 This lesson will teach turn two keys into one number, walk forward and sideways from an angle, explain why games go too fast on a diagonal, and prevent it, and read the mouse.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK086/WEEK086.md) to read the lesson and see the code.
 
-## Lesson 1533: Assembler from Zero (Linux Edition) Course (Week 87: Chapter 61: Walls that stop you, and stairs)
+## Lesson 1601: Assembler from Zero (Linux Edition) Course (Week 87: Chapter 61: Walls that stop you, and stairs)
 This lesson will teach find the place on a wall that is nearest, say whether a body fits between a floor and a ceiling, slide along a wall instead of sticking to it, and let things fall like in reality.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK087/WEEK087.md) to read the lesson and see the code.
 
-## Lesson 1534: Assembler from Zero (Linux Edition) Course (Week 88: Chapter 62: Doors and lifts (Part 1 of 2))
+## Lesson 1602: Assembler from Zero (Linux Edition) Course (Week 88: Chapter 62: Doors and lifts (Part 1 of 2))
 This lesson will teach find what a straight line hits first, use the same function for hands, eyes and bullets, move doors and lifts with a small state machine, and run actions that somebody chose in the editor.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK088/WEEK088.md) to read the lesson and see the code.
 
-## Lesson 1535: Assembler from Zero (Linux Edition) Course (Week 89: Chapter 62: Doors and lifts (Part 2 of 2))
+## Lesson 1603: Assembler from Zero (Linux Edition) Course (Week 89: Chapter 62: Doors and lifts (Part 2 of 2))
 This lesson will teach find what a straight line hits first, use the same function for hands, eyes and bullets, move doors and lifts with a small state machine, and run actions that somebody chose in the editor.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK089/WEEK089.md) to read the lesson and see the code.
 
-## Lesson 1536: Assembler from Zero (Linux Edition) Course (Week 90: Chapter 63: Things: pictures that face you (Part 1 of 2))
+## Lesson 1604: Assembler from Zero (Linux Edition) Course (Week 90: Chapter 63: Things: pictures that face you (Part 1 of 2))
 This lesson will teach explain why a flat picture always faces you, describe all kinds of things in one table, choose one of eight pictures from two angles, and add things to a world while it runs.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK090/WEEK090.md) to read the lesson and see the code.
 
-## Lesson 1537: Assembler from Zero (Linux Edition) Course (Week 91: Chapter 63: Things: pictures that face you (Part 2 of 2))
+## Lesson 1605: Assembler from Zero (Linux Edition) Course (Week 91: Chapter 63: Things: pictures that face you (Part 2 of 2))
 This lesson will teach explain why a flat picture always faces you, describe all kinds of things in one table, choose one of eight pictures from two angles, and add things to a world while it runs.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK091/WEEK091.md) to read the lesson and see the code.
 
-## Lesson 1538: Assembler from Zero (Linux Edition) Course (Week 92: Chapter 64: A weapon)
+## Lesson 1606: Assembler from Zero (Linux Edition) Course (Week 92: Chapter 64: A weapon)
 This lesson will teach find out who is in the way of a bullet, describe weapons as rows of a table, make a weapon wait until it is ready, and draw flat pictures over the world.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK092/WEEK092.md) to read the lesson and see the code.
 
-## Lesson 1539: Assembler from Zero (Linux Edition) Course (Week 93: Chapter 65: An enemy that thinks (Part 1 of 2))
+## Lesson 1607: Assembler from Zero (Linux Edition) Course (Week 93: Chapter 65: An enemy that thinks (Part 1 of 2))
 This lesson will teach build a mind out of states, let somebody see, hear and forget, give the player a fair chance, and explain why simple rules look clever.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK093/WEEK093.md) to read the lesson and see the code.
 
-## Lesson 1540: Assembler from Zero (Linux Edition) Course (Week 94: Chapter 65: An enemy that thinks (Part 2 of 2))
+## Lesson 1608: Assembler from Zero (Linux Edition) Course (Week 94: Chapter 65: An enemy that thinks (Part 2 of 2))
 This lesson will teach build a mind out of states, let somebody see, hear and forget, give the player a fair chance, and explain why simple rules look clever.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK094/WEEK094.md) to read the lesson and see the code.
 
-## Lesson 1541: Assembler from Zero (Linux Edition) Course (Week 95: Chapter 66: Health, damage and the end of a level)
+## Lesson 1609: Assembler from Zero (Linux Edition) Course (Week 95: Chapter 66: Health, damage and the end of a level)
 This lesson will teach let the player take items, write numbers and text with pictures, begin, win, lose and repeat a level, and put the whole game into two calls.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK095/WEEK095.md) to read the lesson and see the code.
 
-## Lesson 1542: Assembler from Zero (Linux Edition) Course (Week 96: Chapter 67: Sound and music)
+## Lesson 1610: Assembler from Zero (Linux Edition) Course (Week 96: Chapter 67: Sound and music)
 This lesson will teach explain how a sound becomes a list of numbers, read a sound from a WAD, make a tone out of a sine, and play music without waiting for it.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK096/WEEK096.md) to read the lesson and see the code.
 
-## Lesson 1543: Assembler from Zero (Linux Edition) Course (Week 97: Chapter 68: A tour of the real FighterVex)
+## Lesson 1611: Assembler from Zero (Linux Edition) Course (Week 97: Chapter 68: A tour of the real FighterVex)
 This lesson will teach find your way in 23,000 lines of assembler, explain how a large map stays quick, say how four computers play in the same world, and read code that you didn’t write.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK097/WEEK097.md) to read the lesson and see the code.
 
-## Lesson 1544: Assembler from Zero (Linux Edition) Course (Week 98: Chapter 69: Ultimate Doom Builder, OTEX and Freedoom)
+## Lesson 1612: Assembler from Zero (Linux Edition) Course (Week 98: Chapter 69: Ultimate Doom Builder, OTEX and Freedoom)
 This lesson will teach say which program does what: editor, WADs, engine, set up Ultimate Doom Builder, find textures by their names, and explain what you may do with the work of others.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK098/WEEK098.md) to read the lesson and see the code.
 
-## Lesson 1545: Assembler from Zero (Linux Edition) Course (Week 99: Chapter 70: A first room)
+## Lesson 1613: Assembler from Zero (Linux Edition) Course (Week 99: Chapter 70: A first room)
 This lesson will teach draw a sector, set height, light and textures, set the start of the player, and play your own map in your own engine.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK099/WEEK099.md) to read the lesson and see the code.
 
-## Lesson 1546: Assembler from Zero (Linux Edition) Course (Week 100: Chapter 71: A second room, a door and stairs (Part 1 of 2))
+## Lesson 1614: Assembler from Zero (Linux Edition) Course (Week 100: Chapter 71: A second room, a door and stairs (Part 1 of 2))
 This lesson will teach connect two rooms, build a door with one command, build stairs that you can walk up, and cut a window into a wall.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK100/WEEK100.md) to read the lesson and see the code.
 
-## Lesson 1547: Assembler from Zero (Linux Edition) Course (Week 101: Chapter 71: A second room, a door and stairs (Part 2 of 2))
+## Lesson 1615: Assembler from Zero (Linux Edition) Course (Week 101: Chapter 71: A second room, a door and stairs (Part 2 of 2))
 This lesson will teach connect two rooms, build a door with one command, build stairs that you can walk up, and cut a window into a wall.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK101/WEEK101.md) to read the lesson and see the code.
 
-## Lesson 1548: Assembler from Zero (Linux Edition) Course (Week 102: Chapter 72: Items, an enemy, light and the exit (Part 1 of 2))
+## Lesson 1616: Assembler from Zero (Linux Edition) Course (Week 102: Chapter 72: Items, an enemy, light and the exit (Part 1 of 2))
 This lesson will teach place weapons, ammunition and health, place enemies so that a fight is fair, guide the player with light, and build the exit.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK102/WEEK102.md) to read the lesson and see the code.
 
-## Lesson 1549: Assembler from Zero (Linux Edition) Course (Week 103: Chapter 72: Items, an enemy, light and the exit (Part 2 of 2))
+## Lesson 1617: Assembler from Zero (Linux Edition) Course (Week 103: Chapter 72: Items, an enemy, light and the exit (Part 2 of 2))
 This lesson will teach place weapons, ammunition and health, place enemies so that a fight is fair, guide the player with light, and build the exit.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK103/WEEK103.md) to read the lesson and see the code.
 
-## Lesson 1550: Assembler from Zero (Linux Edition) Course (Week 104: Chapter 73: Testing the map in your own engine)
+## Lesson 1618: Assembler from Zero (Linux Edition) Course (Week 104: Chapter 73: Testing the map in your own engine)
 This lesson will teach test a map like a professional, start your engine with any map, let a program of your own check a map, and see how far you have come.
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK104/WEEK104.md) to read the lesson and see the code.
