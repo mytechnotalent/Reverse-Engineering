@@ -96,6 +96,7 @@ Assembled by @0xInfection (Twitter)
 
 ## FighterVex Windows Game Engine [HERE](https://mytechnotalent.itch.io/fightervex-windows-game-engine)
 ## FighterVex Linux Game Engine [HERE](https://mytechnotalent.itch.io/fightervex-linux-game-engine)
+## FighterVex-A Game Engine [HERE](https://github.com/mytechnotalent/FighterVex-A)
 
 <br>
 
