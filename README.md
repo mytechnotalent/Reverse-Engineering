@@ -11,11 +11,13 @@ FREE EMBEDDED HACKING COURSE PROMO [HERE](https://www.youtube.com/watch?v=aD7X9s
 
 <br>
 
-# Today's Tutorial [December 31, 2026]
-## Lesson 398: RP2350 ARM Assembler Course (Chapter 28: gpio.s Part 2, delay.s, and coprocessor.s — Output Control and Timing)
-This lesson will teach output control and timing within the MCU.
+# Today's Tutorial [January 1, 2027]
+## Lesson 1: x86 Course (Part 1: Goals)
+This lesson will teach the basic concepts of malware reverse engineering and graduate to an entry-level basic examination of Assembly Language.
 
--> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-28.md) to read the lesson and see the code.
+<a href="https://www.youtube.com/shorts/LYodRbQxDfE"><img src="https://i.ytimg.com/vi/LYodRbQxDfE/oardefault.jpg" width="300"></a>
+
+-> Click [HERE](https://www.youtube.com/shorts/LYodRbQxDfE) to watch the Short.
 
 <br>
 
