@@ -33,50 +33,6 @@ Assembled by @0xInfection (Twitter)
 
 <br>
 
-# Ghidra Plugins
-## G-AVR [HERE](https://github.com/mytechnotalent/G-AVR)
-## G-Pulley [HERE](https://github.com/mytechnotalent/G-Pulley)
-
-<br>
-
-# Cryptography
-## The Ouroboros Engine [HERE](https://github.com/mytechnotalent/ouroboros)
-
-<br>
-
-# Radio
-## MeshCore Bare RP2350 [HERE](https://github.com/mytechnotalent/meshcore-bare-rp2350)
-## MeshCare Bare ESP32S3 [HERE](https://github.com/mytechnotalent/meshcore-bare-esp32s3)
-## MeshCore Bare [HERE](https://github.com/mytechnotalent/meshcore-bare)
-## MeshCore Sniffer [HERE](https://github.com/mytechnotalent/meshcore-sniffer)
-
-<br>
-
-# Network
-## Turbo Scanner [HERE](https://github.com/mytechnotalent/turbo-scanner)
-## Turbo Attack [HERE](https://github.com/mytechnotalent/turbo-attack)
-
-<br>
-
-# Windows Hacking
-## Hacking Windows [HERE](https://github.com/mytechnotalent/Hacking-Windows)
-## Windows Process Lifecycle [HERE](https://github.com/mytechnotalent/windows-process-lifecycle)
-## Windows Kernel Debugging [HERE](https://github.com/mytechnotalent/windows-kernel-debugging)
-## Windows Indirect Syscall [HERE](https://github.com/mytechnotalent/wis)
-
-<br>
-
-# MAC/Linux Hacking
-## Core Dump RE [HERE](https://github.com/mytechnotalent/Core-Dump-RE)
-
-<br>
-
-# IoT Hacking
-## IIA [HERE](https://github.com/mytechnotalent/IIA)
-## RE-Flock [HERE](https://github.com/mytechnotalent/re-flock)
-
-<br>
-
 # DC540 CTF's
 ## DC540 Hacking Challenge 0x00001 [HERE](https://github.com/mytechnotalent/dc540-0x00001)
 ## DC540 Hacking Challenge 0x00002 [MicroPython CTF] [HERE](https://github.com/mytechnotalent/dc540-0x00002)
@@ -89,23 +45,6 @@ Assembled by @0xInfection (Twitter)
 ## DC540 Hacking Challenge 0x00008 [UNKNOWN CTF] [HERE](https://github.com/mytechnotalent/dc540-0x00008)
 ## DC540 Hacking Challenge 0x00009 [Windows CTF] [HERE](https://github.com/mytechnotalent/dc540-0x00009)
 ## DC540 Hacking Challenge 0x0000a [Assembler CTF] [HERE](https://github.com/mytechnotalent/dc540-0x0000a)
-
-<br>
-
-# STEM
-
-## Python For Kids [HERE](https://github.com/mytechnotalent/Python-For-Kids)
-## Python Zero To Hero [HERE](https://github.com/mytechnotalent/python_zero_to_hero)
-
-<br>
-
-# AI
-
-## Reverse Engineering a Neural Network [HERE](https://github.com/mytechnotalent/RENN)
-## MicroGPT [HERE](https://github.com/mytechnotalent/MicroGPT)
-## Mechanistic Interpretability [HERE](https://github.com/mytechnotalent/mechanistic_interpretability)
-## REA [HERE](https://github.com/mytechnotalent/rea)
-## Minimal Harness [HERE](https://github.com/mytechnotalent/minimal-harness)
 
 <br>
 
