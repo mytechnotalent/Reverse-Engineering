@@ -161,8 +161,7 @@ Assembled by @0xInfection (Twitter)
 <br>
 
 # PWADs (Patch WADs)
-
-TBD
+-> Click [HERE](pwads.md) to see the PWADs.
 
 <br>
 
