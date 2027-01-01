@@ -8392,5 +8392,20 @@ This lesson will teach test a map like a professional, start your engine with an
 
 -> Click [HERE](https://github.com/mytechnotalent/AFZLE/blob/main/WEEK104/WEEK104.md) to read the lesson and see the code.
 
+<br>
+
+# Game Engine
+
+## FighterVex Windows Game Engine [HERE](https://mytechnotalent.itch.io/fightervex-windows-game-engine)
+## FighterVex Linux Game Engine [HERE](https://mytechnotalent.itch.io/fightervex-linux-game-engine)
+
+<br>
+
+# PWADs (Patch WADs)
+
+TBD
+
+<br>
+
 # License
 [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0)
